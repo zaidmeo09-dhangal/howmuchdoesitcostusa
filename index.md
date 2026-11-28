@@ -202,7 +202,7 @@ schema: |
       <div class="service-row">
         <span class="s-num">03</span>
         <div><h3><a href="{{ '/fence-cost-calculator/' | relative_url }}" style="color:#191C25;">Fence</a></h3><p>150 ft wood privacy fence</p></div>
-        <div class="s-price"><b>$3,335</b><span>Typical</span></div>
+        <div class="s-price"><b>$5,250</b><span>Typical</span></div>
         <a class="circle-btn" href="{{ '/fence-cost-calculator/' | relative_url }}" aria-label="Fence Cost Calculator">&rarr;</a>
       </div>
       <div class="service-row">
@@ -323,7 +323,7 @@ schema: |
           <span class="pill">Fence</span>
         </div>
         <div class="work-body">
-          <div class="work-text"><h3>Fence</h3><p class="work-price">Typical $3,335</p></div>
+          <div class="work-text"><h3>Fence</h3><p class="work-price">Typical $5,250</p></div>
           <a class="circle-btn" href="{{ '/fence-cost-calculator/' | relative_url }}" aria-label="Fence Cost Calculator">&rarr;</a>
         </div>
       </div>
@@ -599,7 +599,7 @@ schema: |
         <tbody>
           <tr><td>Movers, 2-bedroom local move</td><td>$843</td><td>$1,240</td><td>$1,637</td></tr>
           <tr><td>Roof replacement, 1,800 sq ft asphalt</td><td>$7,528</td><td>$9,180</td><td>$11,475</td></tr>
-          <tr><td>Fence, 150 ft wood privacy</td><td>$2,100</td><td>$3,335</td><td>$5,400</td></tr>
+          <tr><td>Fence, 150 ft wood privacy</td><td>$3,310</td><td>$5,250</td><td>$8,510</td></tr>
           <tr><td>Oil change, full synthetic</td><td>$45</td><td>$75</td><td>$140</td></tr>
           <tr><td>Central AC, 2.5 ton system</td><td>$5,200</td><td>$6,800</td><td>$9,500</td></tr>
           <tr><td>Car wrap, sedan full wrap</td><td>$2,500</td><td>$3,500</td><td>$5,500</td></tr>
@@ -651,7 +651,7 @@ schema: |
         <div class="guide-body">
           <div class="cat">Guide</div>
           <h3>How Much Does a Fence Cost?</h3>
-          <p class="guide-price">$2,100 - $5,400</p>
+          <p class="guide-price">$3,000 - $7,500</p>
           <p>Wood, vinyl, and chain link prices by fence length.</p>
           <a class="guide-link" href="{{ '/blog/how-much-does-a-fence-cost/' | relative_url }}">Read the guide &rarr;</a>
         </div>
