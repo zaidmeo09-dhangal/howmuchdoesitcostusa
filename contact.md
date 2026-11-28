@@ -110,7 +110,7 @@ schema: |
       <ul class="calc-links-grid">
         <li><a href="{{ '/movers-cost-calculator/' | relative_url }}">Movers Cost Calculator</a>: a typical 2-bedroom local move costs about $1,240, in a range of $843 to $1,637.</li>
         <li><a href="{{ '/roof-replacement-cost-calculator/' | relative_url }}">Roof Replacement Cost Calculator</a>: a typical 1,800 sq ft asphalt roof costs about $9,180, in a range of $7,528 to $11,475.</li>
-        <li><a href="{{ '/fence-cost-calculator/' | relative_url }}">Fence Cost Calculator</a>: a typical 150 ft wood privacy fence costs about $3,335, in a range of $2,100 to $5,400.</li>
+        <li><a href="{{ '/fence-cost-calculator/' | relative_url }}">Fence Cost Calculator</a>: a typical 150 ft wood privacy fence costs about $5,250, in a range of $3,310 to $8,510.</li>
         <li><a href="{{ '/oil-change-cost-calculator/' | relative_url }}">Oil Change Cost Calculator</a>: a typical full synthetic oil change costs about $75, in a range of $45 to $140.</li>
         <li><a href="{{ '/central-ac-installation-cost-calculator/' | relative_url }}">Central AC Installation Cost Calculator</a>: a typical 2.5 ton system costs about $6,800, in a range of $5,200 to $9,500.</li>
         <li><a href="{{ '/car-wrap-cost-calculator/' | relative_url }}">Car Wrap Cost Calculator</a>: a typical sedan full wrap costs about $3,500, in a range of $2,500 to $5,500.</li>
