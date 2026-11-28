@@ -84,7 +84,7 @@ schema: |
       <span class="tool-num">03</span>
       <div class="tool-body">
         <h3>Fence Cost Calculator</h3>
-        <p class="tool-price">Typical $3,335</p>
+        <p class="tool-price">Typical $5,250</p>
         <span class="pill-btn">Get your price &rarr;</span>
       </div>
     </a>
