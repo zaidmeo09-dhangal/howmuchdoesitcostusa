@@ -266,7 +266,7 @@ schema: |
         <img class="mini-photo" src="{{ '/assets/images/fence-card.webp' | relative_url }}" alt="Wooden fence and gate beside a stone path in a sunny backyard" loading="lazy">
         <div class="mini-body">
           <h3>Fence Cost Calculator</h3>
-          <p class="mini-price">Typical $3,335</p>
+          <p class="mini-price">Typical $5,250</p>
           <span class="pill-btn">Get your price &rarr;</span>
         </div>
       </a>
