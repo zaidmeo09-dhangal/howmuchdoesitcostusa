@@ -278,7 +278,7 @@ schema: |
     </table>
   </div>
 
-  <p>For a 1 bedroom apartment, movers cost about $950 typical for a local move. Select 1 bedroom in the calculator above to see the low and high sample range for your distance.</p>
+  <p>For a 1 bedroom apartment, movers cost about $950 typical for a local move. Select 1 bedroom in the calculator above to see the low and high sample range for your distance. For the full breakdown, read <a href="{{ '/blog/how-much-do-movers-cost-for-a-1-bedroom-apartment/' | relative_url }}">how much do movers cost for a 1 bedroom apartment</a>.</p>
 
   <div class="eyebrow"><span class="e-icon">&#10003;</span> Cost by distance</div>
   <h2>Average cost of movers by distance</h2>
