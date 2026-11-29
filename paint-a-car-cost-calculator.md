@@ -50,7 +50,7 @@ schema: |
             "name": "How much does it cost to paint a car?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "A typical quality repaint for a sedan costs about $3,500, with a sample range of $1,500 to $10,000 by quality. Basic single coat costs $1,500 to $2,499, standard quality $2,500 to $4,999, and show quality $5,000 to $10,000."
+              "text": "For a sedan, a typical quality repaint runs about $3,500, within a sample range of $1,500 to $10,000 by quality. A basic single coat runs $1,500 to $2,499, standard quality runs $2,500 to $4,999, and show quality runs $5,000 to $10,000."
             }
           },
           {
@@ -58,7 +58,7 @@ schema: |
             "name": "How long does car paint last?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "About 5 to 10 years with care. Garage parking, regular washing, and wax help paint last longer, while sun, salt, and harsh chemicals wear it out faster."
+              "text": "About 5 to 10 years with care. Parking in a garage, washing often, and waxing help paint last longer, while sun, salt, and harsh chemicals wear it out faster."
             }
           },
           {
@@ -66,15 +66,15 @@ schema: |
             "name": "How long does it take to paint a car?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "About 3 to 7 days for most repaints. A basic job takes 1 to 2 days, a midtier job 3 to 5 days, and a premium or custom job 1 to 2 weeks."
+              "text": "Most repaints take about 3 to 7 days. A basic job takes 1 to 2 days, a midtier job takes 3 to 5 days, and a premium or custom job takes 1 to 2 weeks."
             }
           },
           {
             "@type": "Question",
-            "name": "How much extra does a color change paint job cost?",
+            "name": "What extra does a color change add to a paint job?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "A color change adds 15 to 25 percent, and 20 to 40 percent for a full color change. On a $3,500 repaint that is $525 to $875 extra at 15 to 25 percent, for $4,025 to $4,375, and up to $1,400 extra at 40 percent, for $4,900."
+              "text": "Changing the color adds 15 to 25 percent, and a full color change adds 20 to 40 percent. On a $3,500 repaint, that means $525 to $875 extra at 15 to 25 percent, for $4,025 to $4,375, and up to $1,400 extra at 40 percent, for $4,900."
             }
           },
           {
@@ -82,23 +82,23 @@ schema: |
             "name": "Should I wrap instead of paint?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "A wrap is cheaper and reversible, paint lasts longer. A vinyl wrap suits a color change or a short term look, while paint suits a car you plan to keep for many years."
+              "text": "A wrap costs less and can be removed, while paint lasts longer. A vinyl wrap suits a short term color change, while paint suits a car you plan to keep for many years. See the full comparison in the guide."
             }
           },
           {
             "@type": "Question",
-            "name": "How much does a car wrap cost compared with paint?",
+            "name": "How does a car wrap price compare with paint?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "A sedan full wrap costs about $3,500, with a sample range of $2,500 to $5,500, against $1,500 to $10,000 for a repaint by quality. A wrap is cheaper and reversible, paint lasts longer."
+              "text": "A sedan full wrap runs about $3,500, with a sample range of $2,500 to $5,500, against $1,500 to $10,000 for a repaint by quality. A wrap costs less and can be removed, while paint lasts longer."
             }
           },
           {
             "@type": "Question",
-            "name": "Is a $4,000 repaint worth it on an $8,000 car?",
+            "name": "Would a $4,000 repaint pay off on an $8,000 car?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "A $4,000 repaint, about the mid-tier sedan benchmark per Kelley Blue Book, is 50 percent of an $8,000 car, 20 percent of a $20,000 car, and 10 percent of a $40,000 car. Judge it by that share, not by the price alone."
+              "text": "A $4,000 repaint, about the mid-tier sedan benchmark per Kelley Blue Book, equals 50 percent of an $8,000 car, 20 percent of a $20,000 car, and 10 percent of a $40,000 car. Weigh it by that share, not by the price alone."
             }
           },
           {
@@ -106,7 +106,7 @@ schema: |
             "name": "What is included in a paint job?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Prep, primer, paint, and clear coat are included in most quotes. Masking and a basic polish are usually included too, but rust repair and dent repair are often priced apart."
+              "text": "Most quotes cover prep, primer, paint, and clear coat. Masking and a basic polish usually come with the job too, but rust repair and dent repair are often priced apart."
             }
           },
           {
@@ -114,7 +114,7 @@ schema: |
             "name": "Does paint affect resale value?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "A good repaint can help, a bad one can hurt. A clean, even paint job in a common color helps a sale, while runs, overspray, and a poor color match lower what a buyer will pay."
+              "text": "A good repaint can help a sale, while a bad one can hurt it. An even, clean paint job in a common color helps the sale, while runs, overspray, and a poor color match cut what a buyer will pay."
             }
           },
           {
@@ -122,7 +122,7 @@ schema: |
             "name": "When should I repaint my car?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Repaint when the paint has faded, cracked, or peeled, or after damage or rust that needs bodywork first. A basic job takes 1 to 2 days, a midtier job 3 to 5 days, and a premium or custom job 1 to 2 weeks."
+              "text": "Repaint once the paint has faded, cracked, or peeled, or after damage or rust that needs bodywork first. A basic job takes 1 to 2 days, a midtier job takes 3 to 5 days, and a premium or custom job takes 1 to 2 weeks."
             }
           }
         ]
@@ -136,7 +136,7 @@ schema: |
     <nav class="breadcrumb"><a href="{{ '/' | relative_url }}">Home</a> / <a href="{{ '/tools/' | relative_url }}">Tools</a> / <span aria-current="page">Paint a Car Cost Calculator</span></nav>
     <div class="hero-badge"><span class="hero-badge-dot"></span>Free Calculator</div>
     <h1>How Much Does It Cost to <span class="accent">Paint</span> a Car? Calculator</h1>
-    <p class="hero-copy">A typical quality repaint for a sedan in the USA costs about $3,500, with a sample range of $1,500 to $10,000 by quality.</p>
+    <p class="hero-copy">For a sedan, a typical quality repaint runs about $3,500 in the USA, within a sample range of $1,500 to $10,000 by quality.</p>
     <div class="hero-actions">
       <a class="btn btn-primary" href="{{ '/blog/how-much-does-it-cost-to-paint-a-car/' | relative_url }}">Read the Guide</a>
       <a class="btn btn-secondary" href="{{ '/tools/' | relative_url }}">All Calculators</a>
@@ -146,9 +146,9 @@ schema: |
 <section class="wrap">
   <p class="page-byline">By <strong>How Much Does It Cost USA Team</strong> <span class="byline-dot" aria-hidden="true">|</span> Updated November 21, 2026</p>
   <div class="answer">
-    <p id="answerIntro">A typical quality repaint for a sedan in the USA costs about $3,500, with a sample range of $1,500 to $10,000 by quality.</p>
-    <p class="note">All prices on this page are sample estimated USA ranges, not quotes.</p>
-  <p>How much does it cost to paint a car? The short answer is about $3,500 for a typical quality repaint of a sedan, with a sample range of $1,500 to $10,000 by quality. The same question comes up as how much does it cost to get a car painted and how much does it cost to repaint an entire car, and the answer is the same range: basic single coat $1,500 to $2,499, standard quality $2,500 to $4,999, and show quality $5,000 to $10,000.</p>
+    <p id="answerIntro">For a sedan, a typical quality repaint runs about $3,500 in the USA, within a sample range of $1,500 to $10,000 by quality.</p>
+    <p class="note">The figures on this page are sample estimated USA ranges, not quotes.</p>
+  <p>How much does it cost to paint a car? In short, a typical quality sedan repaint runs about $3,500, with a sample range of $1,500 to $10,000 by quality. The same question comes up as how much does it cost to get a car painted and how much does it cost to repaint an entire car, and the answer is the same range: a basic single coat runs $1,500 to $2,499, standard quality runs $2,500 to $4,999, and show quality runs $5,000 to $10,000.</p>
   <p>Use the paint a car cost calculator below to price your own car by size, paint quality, and job scope before you ask shops for quotes.</p>
   </div>
   <div class="trust-row">
@@ -168,7 +168,7 @@ schema: |
         <option value="5250">SUV</option>
         <option value="5250">Truck</option>
       </select>
-      <p class="hint">AAA prices a small car repaint at $2,000 to $3,500 and an SUV or truck repaint at $3,500 to $7,000.</p>
+      <p class="hint">AAA puts a small car repaint at $2,000 to $3,500 and an SUV or truck repaint at $3,500 to $7,000.</p>
     </div>
     <div class="calc-field">
       <label for="paintQuality">Paint quality</label>
@@ -177,7 +177,7 @@ schema: |
         <option value="1" selected>Standard</option>
         <option value="2.143">Show (premium)</option>
       </select>
-      <p class="hint">Basic single coat costs $1,500 to $2,499, standard quality $2,500 to $4,999, and show quality $5,000 to $10,000, with typical prices of $2,000, $3,500, and $7,500 for a sedan.</p>
+      <p class="hint">A basic single coat runs $1,500 to $2,499, standard quality runs $2,500 to $4,999, and show quality runs $5,000 to $10,000, with typical sedan prices of $2,000, $3,500, and $7,500.</p>
     </div>
     <div class="calc-field">
       <label for="jobScope">Job scope</label>
@@ -254,12 +254,12 @@ schema: |
     <div class="adv-card">
       <div class="adv-icon">$</div>
       <h3>Vehicle size</h3>
-      <p>Bigger cars need more paint and more labor. A sedan costs less to paint than an SUV or a truck, because there is less surface to prep, prime, and paint.</p>
+      <p>Larger vehicles use more paint and take more hours. Painting a sedan costs less than painting an SUV or a truck, since there is less surface to prep, prime, and paint.</p>
     </div>
     <div class="adv-card">
       <div class="adv-icon">&#10003;</div>
       <h3>Paint quality</h3>
-      <p>Better paint costs more, and some colors cost more than others. Metallic and pearl colors need extra coats, and a color change costs more than painting the same color again. Basic single coat is the cheapest tier, standard quality suits most daily drivers, and show quality is the dearest tier.</p>
+      <p>Higher grade paint carries a higher price, and some colors carry a higher price than others. Metallic and pearl finishes take extra coats, and switching colors costs more than repainting in the same shade. Basic single coat is the cheapest tier, standard quality suits most daily drivers, and show quality is the dearest tier.</p>
     </div>
     <div class="adv-card">
       <div class="adv-icon">&#9733;</div>
@@ -269,22 +269,22 @@ schema: |
     <div class="adv-card">
       <div class="adv-icon">&#9873;</div>
       <h3>Prep work needed</h3>
-      <p>Prep is where most of the labor goes. Sanding, rust repair, and dent repair all add hours, and a car with faded paint, chips, and dents costs more to prep than a car in good shape. Prep can exceed half the bill, per CARFAX, so on a $3,500 repaint that is more than $1,750 of prep.</p>
+      <p>Most of the labor sits in the prep stage. Sanding, rust repair, and dent repair each add hours, and prepping a car with faded paint, chips, and dents costs more than prepping a car in good shape. Per CARFAX, prep can pass half the bill, so on a $3,500 repaint that is more than $1,750 of prep.</p>
     </div>
     <div class="adv-card">
       <div class="adv-icon">$</div>
       <h3>Paint system</h3>
-      <p>Single-stage paint mixes color and gloss in one coat and fades in 5 to 8 years. Base and clear coat paint lays color first and clear coat second and lasts 10 to 15 plus years. Tri-coat or pearl paint adds 15 to 25 percent to the price.</p>
+      <p>Single-stage paint puts color and gloss in one coat, and it fades in 5 to 8 years. With base and clear coat, color goes on first and clear coat second, and the finish lasts 10 to 15 plus years. A tri-coat or pearl finish adds 15 to 25 percent.</p>
     </div>
     <div class="adv-card">
       <div class="adv-icon">&#10003;</div>
       <h3>Color change</h3>
-      <p>A color change costs more than the same color again because the shop must paint the parts you see when a door, hood, or trunk is open: door jambs, the engine bay, and the trunk channels. A color change adds 15 to 25 percent, and 20 to 40 percent for a full color change.</p>
+      <p>A new color costs more than the same color again, since the shop has to paint the parts that show when a door, hood, or trunk is open: door jambs, the engine bay, and the trunk channels. Changing the color adds 15 to 25 percent, and a full color change adds 20 to 40 percent.</p>
     </div>
     <div class="adv-card">
       <div class="adv-icon">&#9733;</div>
       <h3>Shop location and reputation</h3>
-      <p>Labor rates vary across the USA, and big cities usually cost more than small towns for the same job. A shop with a strong reputation and a paint booth also charges more than a low cost shop.</p>
+      <p>Rates for labor differ across the USA, and a big city usually charges more than a small town for the same job. A well regarded shop with a paint booth also charges more than a low cost shop.</p>
     </div>
   </div>
 
@@ -328,11 +328,11 @@ schema: |
 
   <div class="eyebrow"><span class="e-icon">&#10003;</span> Color change</div>
   <h2>Color change cost</h2>
-  <p>A color change adds 15 to 25 percent, and 20 to 40 percent for a full color change. On a $3,500 repaint, plus 15 percent is $3,500 x 0.15 = $525, for $4,025, plus 25 percent is $3,500 x 0.25 = $875, for $4,375, and plus 40 percent is $3,500 x 0.40 = $1,400, for $4,900. Ask whether jambs, engine bay, and trunk channels are in the quote before you agree to a price.</p>
+  <p>Changing the color adds 15 to 25 percent, and a full color change adds 20 to 40 percent. Worked out on a $3,500 repaint: add 15 percent, $3,500 x 0.15 = $525, for $4,025; add 25 percent, $3,500 x 0.25 = $875, for $4,375; and add 40 percent, $3,500 x 0.40 = $1,400, for $4,900. Check that jambs, the engine bay, and the trunk channels are covered in the quote before you agree to a price.</p>
 
   <div class="eyebrow"><span class="e-icon">&#10003;</span> Wrap vs paint</div>
   <h2>Paint vs wrap vs paint protection film</h2>
-  <p>Paint lasts longer, and a wrap is cheaper and reversible. Choose paint if you plan to keep the car for many years and want the finish to last 10 to 15 plus years with a base and clear coat system. Choose a wrap if you want a color change for a short time, or you want to protect the paint underneath and undo the change later.</p>
+  <p>Paint outlasts a wrap, while a wrap costs less and can be removed. Pick paint when you plan to keep the car for many years and want a base and clear coat finish that lasts 10 to 15 plus years. Pick a wrap when you want a short term color change, or you want to shield the paint underneath and reverse the change later.</p>
   <p class="table-hint">Swipe to see the Typical cost column &rarr;</p>
   <div class="table-wrap">
     <table class="cost-table">
@@ -351,7 +351,7 @@ schema: |
 
   <div class="eyebrow"><span class="e-icon">&#10003;</span> Cost per year</div>
   <h2>Cost per year by finish life</h2>
-  <p>A dearer paint job can cost less per year if it lasts longer. Base and clear coat paint lasts 10 to 15 plus years, while single-stage paint fades in 5 to 8 years. On a standard $3,500 repaint with base and clear coat, the cost is $350 a year over 10 years and about $233 a year over 15 years. On a basic $2,000 repaint with single-stage paint, the cost is $400 a year over 5 years and $250 a year over 8 years. On a show quality $7,500 repaint, the cost is $750 a year over 10 years and $500 a year over 15 years. The per year math favors the longer lasting paint system, even when the upfront price is higher, so compare the finish life, not just the quote.</p>
+  <p>A dearer paint job can work out cheaper per year when it lasts longer. A base and clear coat finish lasts 10 to 15 plus years, while a single-stage finish fades in 5 to 8 years. Take a standard $3,500 repaint with base and clear coat: that works out at $350 a year over 10 years and about $233 a year over 15 years. Take a basic $2,000 repaint with single-stage paint: that works out at $400 a year over 5 years and $250 a year over 8 years. Take a show quality $7,500 repaint: that works out at $750 a year over 10 years and $500 a year over 15 years. Year by year, the longer lasting paint system wins, even when its upfront price is higher, so weigh the finish life, not just the quote.</p>
   <p class="table-hint">Swipe to see the Cost per year column &rarr;</p>
   <div class="table-wrap">
     <table class="cost-table">
@@ -373,12 +373,12 @@ schema: |
     <div>
       <h3>What is included</h3>
       <ul class="checklist">
-        <li>Prep and sanding</li>
+        <li>Surface prep and sanding</li>
         <li>Primer</li>
-        <li>Base paint in your chosen color</li>
+        <li>Base coat in your chosen color</li>
         <li>Clear coat</li>
         <li>Masking of glass, trim, and tires</li>
-        <li>Basic polish after the paint cures</li>
+        <li>A basic polish once the paint has cured</li>
       </ul>
     </div>
     <div>
@@ -402,7 +402,7 @@ schema: |
 
   <div class="eyebrow"><span class="e-icon">&#10003;</span> Your quote</div>
   <h2>How shops build your quote</h2>
-  <p>Labor hours drive the vehicle size gap. A sedan takes 30 to 40 labor hours and an SUV or truck takes 55 to 75 labor hours, at $40 to $120 per hour. That gives sedan labor of 30 x $40 = $1,200 at the low end to 40 x $120 = $4,800 at the high end, and SUV or truck labor of 55 x $40 = $2,200 to 75 x $120 = $9,000. Prep comes first and is most of the bill: wash and strip, sanding, dent and rust repair, masking, primer, and sanding the primer smooth before any color goes on. A quote that skips a stage is not the same job at a lower price, it is a smaller job. When you compare quotes, ask each shop for an itemized quote that lists the prep stages, whether trim is removed or masked, the paint system, the number of coats of base and clear coat, and the warranty, so you compare the same job, not just the same total.</p>
+  <p>The gap between vehicle sizes comes down to labor hours. A sedan needs 30 to 40 labor hours, and an SUV or truck needs 55 to 75 labor hours, at $40 to $120 per hour. That works out as sedan labor of 30 x $40 = $1,200 at the low end to 40 x $120 = $4,800 at the high end, and SUV or truck labor of 55 x $40 = $2,200 to 75 x $120 = $9,000. Prep comes first and is most of the bill: wash and strip, sanding, dent and rust repair, masking, primer, and sanding the primer smooth before any color goes on. A quote that leaves out a stage is a smaller job, not the same job at a lower price. When you compare quotes, ask each shop for an itemized quote that lists the prep stages, whether trim is removed or masked, the paint system, the number of coats of base and clear coat, and the warranty, so you compare the same job, not just the same total.</p>
 
   <div class="eyebrow"><span class="e-icon">&#10003;</span> Checklist</div>
   <h2>Hiring a pro checklist</h2>
@@ -425,7 +425,7 @@ schema: |
 
   <div class="eyebrow"><span class="e-icon">&#10003;</span> Sources</div>
   <h2>References</h2>
-  <p>Our estimates use public US cost data as a guide. Labor cost context comes from the US Bureau of Labor Statistics, and car paint and material prices come from Home Depot and Lowes. Paint prices in this page also use Kelley Blue Book, AAA, and CARFAX. All prices on this page are sample estimated USA ranges, not quotes.</p>
+  <p>Our estimates draw on public US cost data as a guide. Labor cost context comes from the US Bureau of Labor Statistics, while car paint and material prices come from Home Depot and Lowes. Paint prices in this page also use Kelley Blue Book, AAA, and CARFAX. The figures on this page are sample estimated USA ranges, not quotes.</p>
   <div class="refs">
   <p><a href="https://www.bls.gov/" target="_blank" rel="noopener">US Bureau of Labor Statistics</a> <span class="ref-note">labor cost data</span></p>
   <p><a href="https://www.homedepot.com/" target="_blank" rel="noopener">Home Depot</a> <span class="ref-note">car paint prices</span></p>
@@ -452,43 +452,43 @@ schema: |
   <h2>Frequently asked questions</h2>
   <details class="faq">
     <summary>How much does it cost to paint a car?</summary>
-    <p>A typical quality repaint for a sedan costs about $3,500, with a sample range of $1,500 to $10,000 by quality. Basic single coat costs $1,500 to $2,499, standard quality $2,500 to $4,999, and show quality $5,000 to $10,000.</p>
+    <p>For a sedan, a typical quality repaint runs about $3,500, within a sample range of $1,500 to $10,000 by quality. A basic single coat runs $1,500 to $2,499, standard quality runs $2,500 to $4,999, and show quality runs $5,000 to $10,000.</p>
   </details>
   <details class="faq">
     <summary>How long does car paint last?</summary>
-    <p>About 5 to 10 years with care. Garage parking, regular washing, and wax help paint last longer, while sun, salt, and harsh chemicals wear it out faster.</p>
+    <p>About 5 to 10 years with care. Parking in a garage, washing often, and waxing help paint last longer, while sun, salt, and harsh chemicals wear it out faster.</p>
   </details>
   <details class="faq">
     <summary>How long does it take to paint a car?</summary>
-    <p>About 3 to 7 days for most repaints. A basic job takes 1 to 2 days, a midtier job 3 to 5 days, and a premium or custom job 1 to 2 weeks.</p>
+    <p>Most repaints take about 3 to 7 days. A basic job takes 1 to 2 days, a midtier job takes 3 to 5 days, and a premium or custom job takes 1 to 2 weeks.</p>
   </details>
   <details class="faq">
-    <summary>How much extra does a color change paint job cost?</summary>
-    <p>A color change adds 15 to 25 percent, and 20 to 40 percent for a full color change. On a $3,500 repaint that is $525 to $875 extra at 15 to 25 percent, for $4,025 to $4,375, and up to $1,400 extra at 40 percent, for $4,900.</p>
+    <summary>What extra does a color change add to a paint job?</summary>
+    <p>Changing the color adds 15 to 25 percent, and a full color change adds 20 to 40 percent. On a $3,500 repaint, that means $525 to $875 extra at 15 to 25 percent, for $4,025 to $4,375, and up to $1,400 extra at 40 percent, for $4,900.</p>
   </details>
   <details class="faq">
     <summary>Should I wrap instead of paint?</summary>
-    <p>A wrap is cheaper and reversible, paint lasts longer. A vinyl wrap suits a color change or a short term look, while paint suits a car you plan to keep for many years.</p>
+    <p>A wrap costs less and can be removed, while paint lasts longer. A vinyl wrap suits a short term color change, while paint suits a car you plan to keep for many years. See the full comparison in the <a href="{{ '/blog/how-much-does-it-cost-to-paint-a-car/' | relative_url }}">guide</a>.</p>
   </details>
   <details class="faq">
-    <summary>How much does a car wrap cost compared with paint?</summary>
-    <p>A sedan full wrap costs about $3,500, with a sample range of $2,500 to $5,500, against $1,500 to $10,000 for a repaint by quality. A wrap is cheaper and reversible, paint lasts longer.</p>
+    <summary>How does a car wrap price compare with paint?</summary>
+    <p>A sedan full wrap runs about $3,500, with a sample range of $2,500 to $5,500, against $1,500 to $10,000 for a repaint by quality. A wrap costs less and can be removed, while paint lasts longer.</p>
   </details>
   <details class="faq">
-    <summary>Is a $4,000 repaint worth it on an $8,000 car?</summary>
-    <p>A $4,000 repaint, about the mid-tier sedan benchmark per Kelley Blue Book, is 50 percent of an $8,000 car, 20 percent of a $20,000 car, and 10 percent of a $40,000 car. Judge it by that share, not by the price alone.</p>
+    <summary>Would a $4,000 repaint pay off on an $8,000 car?</summary>
+    <p>A $4,000 repaint, about the mid-tier sedan benchmark per Kelley Blue Book, equals 50 percent of an $8,000 car, 20 percent of a $20,000 car, and 10 percent of a $40,000 car. Weigh it by that share, not by the price alone.</p>
   </details>
   <details class="faq">
     <summary>What is included in a paint job?</summary>
-    <p>Prep, primer, paint, and clear coat are included in most quotes. Masking and a basic polish are usually included too, but rust repair and dent repair are often priced apart.</p>
+    <p>Most quotes cover prep, primer, paint, and clear coat. Masking and a basic polish usually come with the job too, but rust repair and dent repair are often priced apart.</p>
   </details>
   <details class="faq">
     <summary>Does paint affect resale value?</summary>
-    <p>A good repaint can help, a bad one can hurt. A clean, even paint job in a common color helps a sale, while runs, overspray, and a poor color match lower what a buyer will pay.</p>
+    <p>A good repaint can help a sale, while a bad one can hurt it. An even, clean paint job in a common color helps the sale, while runs, overspray, and a poor color match cut what a buyer will pay.</p>
   </details>
   <details class="faq">
     <summary>When should I repaint my car?</summary>
-    <p>Repaint when the paint has faded, cracked, or peeled, or after damage or rust that needs bodywork first. A basic job takes 1 to 2 days, a midtier job 3 to 5 days, and a premium or custom job 1 to 2 weeks.</p>
+    <p>Repaint once the paint has faded, cracked, or peeled, or after damage or rust that needs bodywork first. A basic job takes 1 to 2 days, a midtier job takes 3 to 5 days, and a premium or custom job takes 1 to 2 weeks.</p>
   </details>
 </section>
 <section class="cta-wrap">
