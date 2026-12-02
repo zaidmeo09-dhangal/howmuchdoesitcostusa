@@ -433,7 +433,7 @@ schema: |
       </tbody>
     </table>
   </div>
-  <p>Chain link is the cheapest fence per foot, and wood privacy is the cheapest full privacy fence up front. Vinyl costs the most to install here, but it needs no staining and sealing, so the $142 to $378 fence stain cost at the wood default is $0 for vinyl and chain link. Your material choice sets both the up front price and the long term upkeep.</p>
+  <p>Chain link is the cheapest fence per foot, and wood privacy is the cheapest full privacy fence up front. Vinyl costs the most to install here, but it needs no staining and sealing, so the $142 to $378 fence stain cost at the wood default is $0 for vinyl and chain link. Your material choice sets both the up front price and the long term upkeep. A pool fence follows the same pricing at 4 ft height with a self-closing gate. Read <a href="{{ '/blog/how-much-does-a-pool-fence-cost/' | relative_url }}">how much does a pool fence cost</a> for the pool prices and the safety code rules.</p>
 
   <div class="eyebrow"><span class="e-icon">&#10003;</span> Cost by length</div>
   <h2>Fence cost by length</h2>
