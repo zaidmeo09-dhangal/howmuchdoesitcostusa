@@ -350,7 +350,7 @@ Painting the door jambs, the engine bay, and the trunk costs extra, because the 
 
 ## Cost to paint a car hood or door
 
-<p>This guide does not publish a separate price for a hood or a door. How much does it cost to paint a car hood and how much does it cost to paint a car door both depend on the size of the panel, the paint system, and the color match, and a panel price is set by the prep that panel needs, not by the full repaint range. For scale, a full repaint costs $1,500 to $10,000 by quality, with a standard sedan repaint about $3,500. Ask the shop to price the hood or the door as its own line, with the coats listed, before you agree to a price.</p>
+<p>A hood has its own price, separate from a full repaint. Read <a href="{{ '/blog/how-much-does-it-cost-to-paint-a-car-hood/' | relative_url }}">how much does it cost to paint a car hood</a> for the hood-only ranges: a professional repaint is about $300 to $1,000, and a hood that needs stripping or repair costs $1,000 to $1,500 or more. How much does it cost to paint a car door depends on the same factors: the size of the panel, the paint system, and the color match, and a panel price is set by the prep that panel needs, not by the full repaint range. For scale, a full repaint costs $1,500 to $10,000 by quality, with a standard sedan repaint about $3,500. Ask the shop to price the hood or the door as its own line, with the coats listed, before you agree to a price.</p>
 
 ## Frequently asked questions
 
