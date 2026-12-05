@@ -84,7 +84,7 @@ schema: |
             "name": "How much do piano movers cost?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Angi reports $260 to $580 to move a piano. The price depends on the piano type, the stairs, and the distance."
+              "text": "Angi reports $200 to $1,000 to move a piano, with an average of $400. The price depends on the piano type, the stairs, and the distance."
             }
           },
           {
@@ -205,7 +205,7 @@ schema: |
 
 ## Specialty item costs
 
-<p>Some items need a specialist crew or extra equipment, and they are priced on top of the main move. Piano movers cost $260 to $580, per Angi, and the other ranges below are from Angi too. For the full breakdown, read <a href="{{ '/blog/how-much-do-piano-movers-cost/' | relative_url }}">how much do piano movers cost</a>.</p>
+<p>Some items need a specialist crew or extra equipment, and they are priced on top of the main move. Piano movers cost $200 to $1,000, per Angi, with an average of $400, and the other ranges below are from Angi too. For the full breakdown, read <a href="{{ '/blog/how-much-do-piano-movers-cost/' | relative_url }}">how much do piano movers cost</a>.</p>
 
 <p class="table-hint">Swipe to see the range &rarr;</p>
   <div class="table-wrap">
@@ -215,7 +215,7 @@ schema: |
 <tr><th>Item</th><th>Cost range</th></tr>
 </thead>
 <tbody>
-<tr><td>Piano</td><td>$260 to $580</td></tr>
+<tr><td>Piano</td><td>$200 to $1,000</td></tr>
 <tr><td>Pool table</td><td>$375 to $1,500</td></tr>
 <tr><td>Hot tub</td><td>$300 to $1,200</td></tr>
 <tr><td>Car</td><td>$1,000 to $2,000</td></tr>
@@ -384,7 +384,7 @@ Packing, storage, and specialty items such as pianos, safes, and pool tables add
 
 ## Common mistakes that raise the bill
 
-<p>Most surprise charges come from things the mover did not know about when the quote was written. A home that is not packed when the crew arrives adds paid hours. Stairs, a long walk from the truck, and no elevator add time and labor. Specialty items such as pianos, safes, and pool tables need extra equipment, and they are priced on top of the main move: a piano costs $260 to $580, a pool table $375 to $1,500, a hot tub $300 to $1,200, and a car $1,000 to $2,000, per Angi. Packing, storage, and full-value protection also add to the bill, so decide what you need before you ask for quotes, and get every extra charge listed in writing. A quote that leaves out packing, stairs, or a piano is not cheaper, it is incomplete.</p>
+<p>Most surprise charges come from things the mover did not know about when the quote was written. A home that is not packed when the crew arrives adds paid hours. Stairs, a long walk from the truck, and no elevator add time and labor. Specialty items such as pianos, safes, and pool tables need extra equipment, and they are priced on top of the main move: a piano costs $200 to $1,000, a pool table $375 to $1,500, a hot tub $300 to $1,200, and a car $1,000 to $2,000, per Angi. Packing, storage, and full-value protection also add to the bill, so decide what you need before you ask for quotes, and get every extra charge listed in writing. A quote that leaves out packing, stairs, or a piano is not cheaper, it is incomplete.</p>
 
 ## Costs people forget to budget
 
@@ -401,7 +401,7 @@ Packing, storage, and specialty items such as pianos, safes, and pool tables add
 <details class="faq"><summary>Are moving quotes binding?</summary><p>Some quotes are binding and some are not, so ask for a binding quote in writing before you sign. A binding quote lists the price, the crew size, and what is included.</p></details>
 <details class="faq"><summary>What costs extra?</summary><p>Packing, storage, stairs, long carries, and specialty items such as pianos and safes usually cost extra. Ask each mover to list every extra charge in the written quote.</p></details>
 <details class="faq"><summary>How can I save on a move?</summary><p>Move mid-week, declutter first, and pack yourself. Get 3 written quotes and compare the full price, not just the hourly rate.</p></details>
-<details class="faq"><summary>How much do piano movers cost?</summary><p>Angi reports $260 to $580 to move a piano. The price depends on the piano type, the stairs, and the distance.</p></details>
+<details class="faq"><summary>How much do piano movers cost?</summary><p>Angi reports $200 to $1,000 to move a piano, with an average of $400. The price depends on the piano type, the stairs, and the distance.</p></details>
 <details class="faq"><summary>How much do movers charge per pound for a long distance move?</summary><p>Angi reports $0.50 to $0.80 per pound and FindMoversNow reports $0.55 to $0.90 per pound, so a combined range of $0.50 to $0.90 per pound covers both sources.</p></details>
 <details class="faq"><summary>How much does a local move cost for a studio?</summary><p>A studio local move costs about $750, with a long distance estimate of $1,575 for 100 to 500 miles, at about 2.1 times the local price.</p></details>
 <details class="faq"><summary>Do movers charge extra for stairs and long carries?</summary><p>Many movers do charge extra for stairs, long carries, and no elevator access. Tell each mover about stairs, narrow halls, and parking limits before you accept a quote, so the price covers the real job.</p></details>
