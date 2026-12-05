@@ -333,7 +333,7 @@ schema: |
     <div class="adv-card">
       <div class="adv-icon">$</div>
       <h3>Extra services</h3>
-      <p>Packing, unpacking, storage, and moving pianos or safes are usually priced separately. Piano movers cost $260 to $580, per Angi, so ask for the piano as its own line item on the quote. Ask for each extra as its own line item so you can compare quotes fairly. If the move is into a home you just bought, price the roof too with the <a href="{{ '/roof-replacement-cost-calculator/' | relative_url }}">Roof Replacement Cost Calculator</a>, so the move and the roof do not land in the same month unplanned.</p>
+      <p>Packing, unpacking, storage, and moving pianos or safes are usually priced separately. Piano movers cost $260 to $580, per Angi, so ask for the piano as its own line item on the quote. For the full breakdown, read <a href="{{ '/blog/how-much-do-piano-movers-cost/' | relative_url }}">how much do piano movers cost</a>. Ask for each extra as its own line item so you can compare quotes fairly. If the move is into a home you just bought, price the roof too with the <a href="{{ '/roof-replacement-cost-calculator/' | relative_url }}">Roof Replacement Cost Calculator</a>, so the move and the roof do not land in the same month unplanned.</p>
     </div>
     <div class="adv-card">
       <div class="adv-icon">&#10003;</div>
