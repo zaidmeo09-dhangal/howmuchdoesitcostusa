@@ -205,7 +205,7 @@ schema: |
 
 ## Specialty item costs
 
-<p>Some items need a specialist crew or extra equipment, and they are priced on top of the main move. Piano movers cost $260 to $580, per Angi, and the other ranges below are from Angi too.</p>
+<p>Some items need a specialist crew or extra equipment, and they are priced on top of the main move. Piano movers cost $260 to $580, per Angi, and the other ranges below are from Angi too. For the full breakdown, read <a href="{{ '/blog/how-much-do-piano-movers-cost/' | relative_url }}">how much do piano movers cost</a>.</p>
 
 <p class="table-hint">Swipe to see the range &rarr;</p>
   <div class="table-wrap">
