@@ -248,7 +248,7 @@ schema: |
 
 ## Piano as part of a household move
 
-<p>Most pianos move as one item inside a bigger household move, and the piano is priced apart from the main move. This Old House puts the piano add-on at $150 to $350 on top of standard moving fees, with concert grands costing more. Our own movers guide lists the piano at $260 to $580, per an older Angi page, and that older band sits inside the current Angi range of $200 to $1,000, so the two figures do not contradict each other, the newer one is simply wider.</p>
+<p>Most pianos move as one item inside a bigger household move, and the piano is priced apart from the main move. This Old House puts the piano add-on at $150 to $350 on top of standard moving fees, with concert grands costing more. Our own movers guide lists the same current Angi range of $200 to $1,000, so the figures agree.</p>
 
 <p>Read <a href="{{ '/blog/how-much-do-movers-cost/' | relative_url }}">how much do movers cost</a> for the full method behind the main move, including the weight math, the hourly rates, and the 110 percent rule. If the move is a 1 bedroom apartment with a piano in it, read <a href="{{ '/blog/how-much-do-movers-cost-for-a-1-bedroom-apartment/' | relative_url }}">how much do movers cost for a 1 bedroom apartment</a> for the apartment prices, and add the piano as its own line item on top of that quote. In every case, ask for the piano as its own line item on the written quote, so the piano price and the household price can be compared separately.</p>
 
