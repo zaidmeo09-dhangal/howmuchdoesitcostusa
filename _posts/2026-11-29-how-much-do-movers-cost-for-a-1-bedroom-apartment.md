@@ -205,7 +205,7 @@ schema: |
 
 ### Packing and specialty items
 
-<p>Packing is the most requested add-on: <a href="https://www.thisoldhouse.com/moving/cost-to-move-a-one-bedroom-house" target="_blank" rel="noopener">This Old House</a> reports that 34% of respondents in its 2025 moving survey bought packing services, followed by packing supplies at 30% and unpacking at 21%. <a href="https://www.angi.com/articles/cost-to-move-1-bedroom-apartment.htm" target="_blank" rel="noopener">Angi</a> puts professional packing for a 1-bedroom move at $200 to $400 for a local move and about $1,000 for a long-distance move, and packing supplies at about $150 if you pack yourself. Specialty items are priced on top: a piano costs $260 to $590, a pool table $375 to $1,500, and a car $1,000 to $2,000, per Angi. Storage between homes costs $20 to $450 per month, per Angi.</p>
+<p>Packing is the most requested add-on: <a href="https://www.thisoldhouse.com/moving/cost-to-move-a-one-bedroom-house" target="_blank" rel="noopener">This Old House</a> reports that 34% of respondents in its 2025 moving survey bought packing services, followed by packing supplies at 30% and unpacking at 21%. <a href="https://www.angi.com/articles/cost-to-move-1-bedroom-apartment.htm" target="_blank" rel="noopener">Angi</a> puts professional packing for a 1-bedroom move at $200 to $400 for a local move and about $1,000 for a long-distance move, and packing supplies at about $150 if you pack yourself. Specialty items are priced on top: a piano costs $200 to $1,000, a pool table $375 to $1,500, and a car $1,000 to $2,000, per Angi. Storage between homes costs $20 to $450 per month, per Angi.</p>
 
 ## What is included and what is not included
 
