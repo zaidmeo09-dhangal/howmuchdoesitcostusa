@@ -22,8 +22,10 @@ schema: |
         "headline": "How Much Do Movers Cost? Local and Long-Distance Prices",
         "description": "How much do movers cost? See local and long-distance prices by home size, what affects the cost, and how to save money on your next move in the USA.",
         "author": {
-          "@type": "Organization",
-          "name": "How Much Does It Cost USA"
+          "@type": "Person",
+          "name": "Daniel Carter",
+          "jobTitle": "Cost Researcher",
+          "url": "https://howmuchdoesitcostusa.com/about/"
         },
         "publisher": {
           "@type": "Organization",
