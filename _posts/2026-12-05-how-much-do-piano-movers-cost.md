@@ -348,11 +348,11 @@ schema: |
 
 <p>Headline piano prices in this guide come from Angi, updated October 14, 2026, with HomeGuide as the second source. Sample typical prices come from the site calculator. All prices are sample estimated USA ranges, not quotes.</p>
 <div class="refs">
-<p><a href="https://www.angi.com/articles/piano-moving-cost.htm" target="_blank" rel="noopener">Angi</a> <span class="ref-note">how much does it cost to move a piano, updated October 14, 2026</span></p>
-<p><a href="https://homeguide.com/costs/piano-moving-cost" target="_blank" rel="noopener">HomeGuide</a> <span class="ref-note">2026 piano moving costs, local and long distance, updated April 5, 2023</span></p>
-<p><a href="https://www.thisoldhouse.com/moving/best-piano-movers" target="_blank" rel="noopener">This Old House</a> <span class="ref-note">best piano movers 2026, piano add-on $150 to $350, updated November 11, 2026</span></p>
-<p><a href="https://www.homeadvisor.com/cost/storage-and-organization/move-furniture/" target="_blank" rel="noopener">HomeAdvisor</a> <span class="ref-note">furniture moving cost, specialty items and room-to-room piano prices</span></p>
-<p><a href="https://www.fmcsa.dot.gov" target="_blank" rel="noopener">FMCSA</a> <span class="ref-note">110 percent rule, 49 CFR 375.405</span></p>
+<p><a href="https://www.angi.com/articles/piano-moving-cost.htm" target="_blank" rel="noopener">Angi: how much does it cost to move a piano</a> <span class="ref-note">updated October 14, 2026</span></p>
+<p><a href="https://homeguide.com/costs/piano-moving-cost" target="_blank" rel="noopener">HomeGuide: 2026 piano moving costs</a> <span class="ref-note">local and long distance, updated April 5, 2023</span></p>
+<p><a href="https://www.thisoldhouse.com/moving/best-piano-movers" target="_blank" rel="noopener">This Old House: best piano movers 2026</a> <span class="ref-note">piano add-on $150 to $350, updated November 11, 2026</span></p>
+<p><a href="https://www.homeadvisor.com/cost/storage-and-organization/move-furniture/" target="_blank" rel="noopener">HomeAdvisor: furniture moving cost</a> <span class="ref-note">specialty items and room-to-room piano prices</span></p>
+<p><a href="https://www.fmcsa.dot.gov" target="_blank" rel="noopener">FMCSA: 110 percent rule</a> <span class="ref-note">49 CFR 375.405</span></p>
 </div>
 
 ## Compare with other moving projects
