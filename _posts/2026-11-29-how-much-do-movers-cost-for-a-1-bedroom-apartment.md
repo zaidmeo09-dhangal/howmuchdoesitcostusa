@@ -291,10 +291,10 @@ schema: |
 
 <p>Headline price ranges in this guide come from Angi and This Old House, checked live on November 29, 2026. Sample typical prices come from the site calculator. All prices are sample estimated USA ranges, not quotes.</p>
 <div class="refs">
-<p><a href="https://www.angi.com/articles/cost-to-move-1-bedroom-apartment.htm" target="_blank" rel="noopener">Angi</a> <span class="ref-note">1 bedroom apartment moving cost, local and long-distance, weight, packing, tipping</span></p>
-<p><a href="https://www.angi.com/articles/how-much-does-it-cost-hire-movers.htm" target="_blank" rel="noopener">Angi</a> <span class="ref-note">movers cost, hourly rates, access, storage, permits, truck rental</span></p>
-<p><a href="https://www.thisoldhouse.com/moving/cost-to-move-a-one-bedroom-house" target="_blank" rel="noopener">This Old House</a> <span class="ref-note">1-bedroom move quotes for Boston local and Boston to Atlanta, add-ons, survey</span></p>
-<p><a href="https://www.fmcsa.dot.gov" target="_blank" rel="noopener">FMCSA</a> <span class="ref-note">federal mover rules, including the 110 percent rule in 49 CFR 375.405</span></p>
+<p><a href="https://www.angi.com/articles/cost-to-move-1-bedroom-apartment.htm" target="_blank" rel="noopener">Angi: 1 bedroom apartment moving cost</a> <span class="ref-note">local and long-distance, weight, packing, tipping</span></p>
+<p><a href="https://www.angi.com/articles/how-much-does-it-cost-hire-movers.htm" target="_blank" rel="noopener">Angi: movers cost</a> <span class="ref-note">hourly rates, access, storage, permits, truck rental</span></p>
+<p><a href="https://www.thisoldhouse.com/moving/cost-to-move-a-one-bedroom-house" target="_blank" rel="noopener">This Old House: 1-bedroom move quotes for Boston local and Boston to Atlanta</a> <span class="ref-note">add-ons, survey</span></p>
+<p><a href="https://www.fmcsa.dot.gov" target="_blank" rel="noopener">FMCSA: federal mover rules</a> <span class="ref-note">including the 110 percent rule in 49 CFR 375.405</span></p>
 </div>
 
 ## Compare with other home projects
