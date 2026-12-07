@@ -483,6 +483,7 @@ section.wrap.contact-form-section { padding-top: 12px; }
 .post .post-avatar { display: inline-flex; align-items: center; justify-content: center; width: 44px; height: 44px; border-radius: 12px; flex: none; background: #F05A30; color: #FFFFFF; font-family: 'Poppins', sans-serif; font-size: 24px; font-weight: 800; }
 .post .post-byline-text { display: flex; flex-direction: column; gap: 2px; }
 .post .post-author { font-weight: 800; font-size: 15px; color: #191C25; }
+.post .post-byline .post-role { font-size: 14px; font-weight: 600; color: #5B6472; }
 .post .post-byline .post-date { background: transparent; border: none; padding: 0; margin: 0; font-size: 14px; font-weight: 600; color: #5B6472; }
 .post h2 { font-size: clamp(26px, 3.4vw, 32px); letter-spacing: -.02em; margin: 56px 0 18px; padding-top: 32px; border-top: 1px solid #EDEDED; position: relative; }
 .post-body .eyebrow + h2 { margin-top: 14px; }
