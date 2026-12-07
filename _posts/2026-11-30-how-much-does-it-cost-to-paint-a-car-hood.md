@@ -307,7 +307,7 @@ schema: |
 
 ## Compare with other car projects
 
-<p>If the whole car needs paint as well as the hood, read <a href="{{ '/blog/how-much-does-it-cost-to-paint-a-car/' | relative_url }}">how much does it cost to paint a car</a> for the full method. If you would rather change the look without paint, a vinyl wrap is the usual alternative.</p>
+<p>If the whole car needs paint as well as the hood, read <a href="{{ '/blog/how-much-does-it-cost-to-paint-a-car/' | relative_url }}">how much does it cost to paint a car</a> for the full method. A door is priced the same way, panel by panel: a standard professional repaint is about $300 to $700. Read <a href="{{ '/blog/how-much-does-it-cost-to-paint-a-car-door/' | relative_url }}">how much does it cost to paint a car door</a> for the door-only ranges. If you would rather change the look without paint, a vinyl wrap is the usual alternative.</p>
 
 ## Related links
 
