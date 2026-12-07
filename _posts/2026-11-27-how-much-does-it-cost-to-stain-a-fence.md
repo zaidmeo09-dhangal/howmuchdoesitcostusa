@@ -98,7 +98,7 @@ schema: |
 ---
 
 <div class="answer">
-<p><strong>Direct answer:</strong> A professional fence staining job in the USA averages $1,700 to $1,900, with most homeowners spending $750 to $4,250. Per linear foot, staining costs $3 to $14 for one side. Doing it yourself costs far less: stain runs $20 to $50 per gallon, and a typical 150 ft fence needs 3 to 5 gallons for one side. <a href="https://www.angi.com/articles/cost-to-stain-a-fence.htm" target="_blank" rel="noopener">Angi</a> puts the national average at $1,900, while HomeAdvisor puts it at $1,700. If you are pricing a new fence as well, use the <a href="{{ '/fence-cost-calculator/' | relative_url }}">Fence Cost Calculator</a> to price the build itself.</p>
+<p><strong>Direct answer:</strong> A professional fence staining job in the USA averages $1,700 to $1,900, with most homeowners spending $750 to $4,250. Per linear foot, staining costs $3 to $14 for one side. Doing it yourself costs far less: stain runs $20 to $50 per gallon, and a typical 150 ft fence needs 3 to 5 gallons for one side. <a href="https://www.angi.com/articles/cost-to-stain-a-fence.htm" target="_blank" rel="noopener">Angi</a> puts the national average at $1,900, while <a href="https://www.homeadvisor.com/cost/painting/paint-stain-fence/" target="_blank" rel="noopener">HomeAdvisor</a> puts it at $1,700. If you are pricing a new fence as well, use the <a href="{{ '/fence-cost-calculator/' | relative_url }}">Fence Cost Calculator</a> to price the build itself.</p>
 <p class="note">All prices on this page are sample estimated USA ranges, not quotes. Your real price depends on your fence length, height, type, and condition, and on whether you stain one side or both.</p>
 </div>
 
@@ -165,13 +165,13 @@ schema: |
 </table>
 </div>
 
-<p class="note">Angi and HomeAdvisor figures are 2026 data. Fixr figures are from January 2025 and cover painting and staining together, which is why its per foot range runs lower. The three sources agree on the shape of the job: a typical pro project lands near $1,700 to $2,000, with a wide range around it.</p>
+<p class="note">Angi and HomeAdvisor figures are 2026 data. <a href="https://www.fixr.com/costs/paint-fence" target="_blank" rel="noopener">Fixr</a> figures are from January 2025 and cover painting and staining together, which is why its per foot range runs lower. The three sources agree on the shape of the job: a typical pro project lands near $1,700 to $2,000, with a wide range around it.</p>
 
 <p>To convert between the two units, multiply length by height to get square feet for one side. A 150 ft fence at 6 ft high is 900 sq ft for one side, or 1,800 sq ft for both sides. At $1 to $3 per square foot, per HomeAdvisor, one side is $900 to $2,700, which sits inside the $450 to $2,100 per-foot range at the low end and above it at the high end, because per square foot rates vary with prep and fence type. When a quote looks high, ask whether it is for one side or both, and how many coats it includes.</p>
 
 ## Cost by fence type
 
-<p>The fence type sets how much surface a pro must cover and how fiddly the work is. Simple flat fences are cheapest to stain. Designs with boards on both faces, or with lattice and scrollwork, take far longer. <a href="https://www.homeadvisor.com/cost/painting/paint-stain-fence/" target="_blank" rel="noopener">HomeAdvisor</a> publishes these per linear foot ranges.</p>
+<p>The fence type sets how much surface a pro must cover and how fiddly the work is. Simple flat fences are cheapest to stain. Designs with boards on both faces, or with lattice and scrollwork, take far longer. HomeAdvisor publishes these per linear foot ranges.</p>
 
 <p class="table-hint">Swipe to see the Notes column &rarr;</p>
   <div class="table-wrap">
@@ -327,15 +327,6 @@ Pros work best in cool, low-wind weather, per Angi, so regions with harsh winter
 <details class="faq"><summary>How long does fence stain last?</summary><p>Stain lasts 1 to 8 years, per HomeAdvisor, and Fixr puts it at 3 to 4 years. Paint lasts longer, at 5 to 10 years, per HomeAdvisor.</p></details>
 <details class="faq"><summary>When should you stain a new fence?</summary><p>Wait about 6 to 8 weeks after installation so the wood dries, per HomeAdvisor. Staining too soon stops the stain from soaking in properly.</p></details>
 <details class="faq"><summary>Should you stain both sides of a fence?</summary><p>Yes, stain both sides when you can, per HomeAdvisor. Both sides cost about 80% more than one side, per Angi, and the extra coat protects the wood from weather on both faces.</p></details>
-
-## References
-
-<p>Headline price ranges in this guide come from Angi, HomeAdvisor, and Fixr, checked live on November 27, 2026. All prices are sample estimated USA ranges, not quotes.</p>
-<div class="refs">
-<p><a href="https://www.angi.com/articles/cost-to-stain-a-fence.htm" target="_blank" rel="noopener">Angi: fence staining cost</a> <span class="ref-note">average and per linear foot</span></p>
-<p><a href="https://www.homeadvisor.com/cost/painting/paint-stain-fence/" target="_blank" rel="noopener">HomeAdvisor: fence painting and staining cost by length and type</a></p>
-<p><a href="https://www.fixr.com/costs/paint-fence" target="_blank" rel="noopener">Fixr: fence painting and staining cost per foot and per square foot</a></p>
-</div>
 
 ## Compare with other home projects
 
