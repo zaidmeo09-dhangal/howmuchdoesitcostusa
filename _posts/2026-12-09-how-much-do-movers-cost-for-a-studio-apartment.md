@@ -127,7 +127,7 @@ schema: |
 
 ## Studio apartment moving cost by distance
 
-<p>Distance sets the price more than anything else for a studio move. A local move is priced by the hour, while a long-distance move is priced by distance and weight. The table below shows our sample prices by distance band next to the Angi ranges and the <a href="https://www.angi.com/articles/how-much-does-it-cost-hire-movers/wa/seattle" target="_blank" rel="noopener">Angi</a> Seattle studio figures. Neither Angi nor <a href="https://www.thisoldhouse.com/moving/moving-costs" target="_blank" rel="noopener">This Old House</a> publishes a dedicated studio price page, so the Angi column uses the closest published bands.</p>
+<p>Distance sets the price more than anything else for a studio move. A local move is priced by the hour, while a long-distance move is priced by distance and weight. The table below shows our sample prices by distance band next to the Angi ranges and the Angi Seattle studio figures. Neither Angi nor <a href="https://www.thisoldhouse.com/moving/moving-costs" target="_blank" rel="noopener">This Old House</a> publishes a dedicated studio price page, so the Angi column uses the closest published bands.</p>
 
 <p class="table-hint">Swipe to see the price by distance &rarr;</p>
   <div class="table-wrap">
@@ -188,7 +188,7 @@ schema: |
 
 ## Full-service movers vs container vs rental truck
 
-<p>A studio is small enough that the choice of method changes the price by hundreds, not thousands, but the choice still matters. Full-service movers do everything: they load, drive, and unload. A container is dropped off, you load it yourself, and the company drives it. A rental truck is cheapest in cash and costs the most in time and effort: you load, drive, and unload, and you pay fuel, tolls, and parking on top of the rental. The table below uses the <a href="https://www.angi.com/articles/move-out-state-cost.htm" target="_blank" rel="noopener">Angi</a> out-of-state method figures for long-distance moves and the <a href="https://www.thisoldhouse.com/moving/cost-to-move-a-one-bedroom-house" target="_blank" rel="noopener">This Old House</a> Boston quotes for the container.</p>
+<p>A studio is small enough that the choice of method changes the price by hundreds, not thousands, but the choice still matters. Full-service movers do everything: they load, drive, and unload. A container is dropped off, you load it yourself, and the company drives it. A rental truck is cheapest in cash and costs the most in time and effort: you load, drive, and unload, and you pay fuel, tolls, and parking on top of the rental. The table below uses the Angi out-of-state method figures for long-distance moves and the This Old House Boston quotes for the container.</p>
 
 <p class="table-hint">Swipe to compare the three methods &rarr;</p>
   <div class="table-wrap">
@@ -293,19 +293,6 @@ schema: |
 <details class="faq"><summary>Should I tip movers for a studio apartment?</summary><p>Tipping is not required. Angi suggests 10% to 20% of the final bill, which is $75 to $150 on a $750 move. At $4 to $5 per hour per mover, 2 movers over 3 hours is $24 to $30.</p></details>
 <details class="faq"><summary>Is it cheaper to hire movers or rent a truck for a studio apartment?</summary><p>Yes, a truck is cheaper in cash. A local truck rental runs $20 to $30 a day for a 10 to 12 foot truck plus $0.99 a mile, against about $750 typical for full-service movers. The movers do all the work, which is what the extra money buys.</p></details>
 <details class="faq"><summary>Do movers charge a minimum fee for a studio apartment?</summary><p>Most local movers set a 2 to 3 hour minimum, so a studio that loads in under the minimum still pays for it. Ask for the minimum hours on the written quote before you book.</p></details>
-
-## References
-
-<p>Headline moving prices in this guide come from Angi, updated September 17, 2026, with This Old House as the second source. Sample typical prices come from the site calculator. All prices are sample estimated USA ranges, not quotes.</p>
-<div class="refs">
-<p><a href="https://www.angi.com/articles/how-much-does-it-cost-hire-movers.htm" target="_blank" rel="noopener">Angi: how much do movers cost</a> <span class="ref-note">updated September 17, 2026</span></p>
-<p><a href="https://www.angi.com/articles/move-out-state-cost.htm" target="_blank" rel="noopener">Angi: how much does it cost to move out of state</a> <span class="ref-note">updated October 23, 2026</span></p>
-<p><a href="https://www.angi.com/articles/how-much-does-it-cost-hire-movers/wa/seattle" target="_blank" rel="noopener">Angi: how much do movers cost in Seattle, WA</a> <span class="ref-note">updated August 9, 2026</span></p>
-<p><a href="https://www.angi.com/articles/piano-moving-cost.htm" target="_blank" rel="noopener">Angi: piano moving cost</a> <span class="ref-note">updated October 14, 2026</span></p>
-<p><a href="https://www.thisoldhouse.com/moving/moving-costs" target="_blank" rel="noopener">This Old House: moving costs 2026 guide</a> <span class="ref-note">2025 survey of 1,000 customers</span></p>
-<p><a href="https://www.thisoldhouse.com/moving/cost-to-move-a-one-bedroom-house" target="_blank" rel="noopener">This Old House: the cost to move a one-bedroom house 2026</a> <span class="ref-note">updated November 11, 2026</span></p>
-<p><a href="https://www.fmcsa.dot.gov" target="_blank" rel="noopener">FMCSA: 110 percent rule</a> <span class="ref-note">49 CFR 375.405</span></p>
-</div>
 
 ## Compare with other moving projects
 
