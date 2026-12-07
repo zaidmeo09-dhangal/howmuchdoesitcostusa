@@ -24,8 +24,10 @@ schema: |
         "description": "How much do movers cost for a 1 bedroom apartment in the USA? A local move is about $950 typical. See prices by distance, hourly rates, and saving tips.",
         "image": "https://howmuchdoesitcostusa.com/assets/images/blog/movers-1-bedroom-apartment-cost/feature.webp",
         "author": {
-          "@type": "Organization",
-          "name": "How Much Does It Cost USA"
+          "@type": "Person",
+          "name": "Daniel Carter",
+          "jobTitle": "Cost Researcher",
+          "url": "https://howmuchdoesitcostusa.com/about/"
         },
         "publisher": {
           "@type": "Organization",
