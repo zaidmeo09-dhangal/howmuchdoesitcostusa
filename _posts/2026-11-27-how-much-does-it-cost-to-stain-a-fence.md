@@ -24,8 +24,10 @@ schema: |
         "description": "How much does it cost to stain a fence in the USA? A pro job averages $1,700 to $1,900. See prices by fence length, DIY costs, and how to compare quotes.",
         "image": "https://howmuchdoesitcostusa.com/assets/images/blog/stain-a-fence-cost/feature.webp",
         "author": {
-          "@type": "Organization",
-          "name": "How Much Does It Cost USA"
+          "@type": "Person",
+          "name": "Daniel Carter",
+          "jobTitle": "Cost Researcher",
+          "url": "https://howmuchdoesitcostusa.com/about/"
         },
         "publisher": {
           "@type": "Organization",
