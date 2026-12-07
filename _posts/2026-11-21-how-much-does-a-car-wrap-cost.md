@@ -22,8 +22,10 @@ schema: |
         "headline": "How Much Does It Cost to Wrap a Car? Full Price Guide",
         "description": "How much does it cost to wrap a car? A sedan full wrap costs about $3,500. See prices by vehicle size and finish, plus how to hire a good wrap shop.",
         "author": {
-          "@type": "Organization",
-          "name": "How Much Does It Cost USA"
+          "@type": "Person",
+          "name": "Daniel Carter",
+          "jobTitle": "Cost Researcher",
+          "url": "https://howmuchdoesitcostusa.com/about/"
         },
         "publisher": {
           "@type": "Organization",
