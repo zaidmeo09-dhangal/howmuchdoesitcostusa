@@ -100,6 +100,34 @@ schema: |
 <section class="section alt">
   <div class="section-wrap">
     <div class="section-head">
+      <p class="eyebrow">Who Writes This</p>
+      <h2>Written by Daniel Carter, our cost researcher</h2>
+      <p class="section-copy">Daniel Carter is the pen name of the lead researcher behind How Much Does It Cost USA. He reads the published price data for every job on this site, checks each figure against named public sources before it goes live, and updates a page when its source changes its prices. The work is research, not guesswork, and it is the same method behind every calculator and guide here.</p>
+    </div>
+    <div class="cards-grid">
+      <div class="info-card">
+        <h3>Reads the sources first</h3>
+        <p>Every price starts from published US data: Angi, HomeAdvisor, This Old House, the US Bureau of Labor Statistics, HUD, and retailer pricing from Home Depot and Lowes.</p>
+      </div>
+      <div class="info-card">
+        <h3>Checks every figure</h3>
+        <p>No number goes live unchecked. Ranges are compared across sources, disagreements are shown with their source and scope, and nothing is merged into a single invented figure.</p>
+      </div>
+      <div class="info-card">
+        <h3>Updates when prices move</h3>
+        <p>When a source updates its prices, the page follows. The piano moving range was updated the same week Angi revised its page, and the fence calculator was realigned when its guide was re-verified.</p>
+      </div>
+      <div class="info-card">
+        <h3>Independent of the sellers</h3>
+        <p>Daniel does not sell the services priced here and takes no payment from the companies named in the guides, so the numbers stay independent of any quote or sales call.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section alt">
+  <div class="section-wrap">
+    <div class="section-head">
       <p class="eyebrow">Who We Help</p>
       <h2>Built for people comparing options and checking prices</h2>
       <p class="section-copy">The tools support quick price checks across home, car and moving jobs.</p>
