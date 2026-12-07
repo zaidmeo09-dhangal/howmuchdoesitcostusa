@@ -24,8 +24,10 @@ schema: |
         "description": "How much does it cost to paint a car door in the USA? A professional repaint is about $300 to $700. See prices by paint type, damage, and DIY costs.",
         "image": "https://howmuchdoesitcostusa.com/assets/images/blog/paint-a-car-door-cost/feature.webp",
         "author": {
-          "@type": "Organization",
-          "name": "How Much Does It Cost USA"
+          "@type": "Person",
+          "name": "Daniel Carter",
+          "jobTitle": "Cost Researcher",
+          "url": "https://howmuchdoesitcostusa.com/about/"
         },
         "publisher": {
           "@type": "Organization",
