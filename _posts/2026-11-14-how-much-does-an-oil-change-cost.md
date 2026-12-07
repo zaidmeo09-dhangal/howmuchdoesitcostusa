@@ -395,7 +395,7 @@ A shop may add a new air filter, a cabin filter, a tire rotation, or a fluid top
 
 <p>Price ranges in this guide come from SoFi, citing Kelley Blue Book, and from MotorTriage, with typical prices from HowMuchDoesThatCost and ARI invoice data. All prices are sample estimated USA ranges, not quotes.</p>
 <div class="refs">
-<p><a href="https://www.sofi.com/learn/content/average-cost-oil-change/" target="_blank" rel="noopener">SoFi</a> <span class="ref-note">oil change cost by oil type, citing Kelley Blue Book</span></p>
+<p><a href="https://www.sofi.com/learn/content/average-cost-oil-change/" target="_blank" rel="noopener">SoFi: oil change cost by oil type</a> <span class="ref-note">citing Kelley Blue Book</span></p>
 </div>
 
 ## Compare with other car costs
