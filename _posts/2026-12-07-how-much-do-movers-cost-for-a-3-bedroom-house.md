@@ -24,8 +24,10 @@ schema: |
         "description": "How much do movers cost for a 3 bedroom house in the USA? A local move is about $1,750 typical. See prices by distance, hourly rates, and saving tips.",
         "image": "https://howmuchdoesitcostusa.com/assets/images/blog/movers-3-bedroom-house-cost/feature.webp",
         "author": {
-          "@type": "Organization",
-          "name": "How Much Does It Cost USA"
+          "@type": "Person",
+          "name": "Daniel Carter",
+          "jobTitle": "Cost Researcher",
+          "url": "https://howmuchdoesitcostusa.com/about/"
         },
         "publisher": {
           "@type": "Organization",
