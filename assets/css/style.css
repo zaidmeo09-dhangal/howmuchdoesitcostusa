@@ -460,7 +460,7 @@ section.wrap.contact-form-section { padding-top: 12px; }
 .chip-list a:hover { text-decoration: none; border-color: #F05A30; color: #F05A30; }
 .refs { margin: 16px 0 0; }
 .refs p { margin: 0 0 10px; font-size: 15px; }
-.refs a { color: #F05A30; font-weight: 700; text-decoration: none; }
+.refs a { color: #F05A30; font-weight: 600; text-decoration: none; }
 .refs a:hover { text-decoration: underline; text-underline-offset: 3px; }
 .refs .ref-note { color: #5B6472; font-size: 14px; }
 .related-grid { margin-top: 16px; }
@@ -542,7 +542,7 @@ section.wrap.contact-form-section { padding-top: 12px; }
 .post details.faq p { margin: 0 0 18px; padding-top: 14px; border-top: 1px solid #EDEDED; font-size: 16px; line-height: 1.7; color: #191C25; }
 .post .refs { border-top: 1px solid #EDEDED; padding-top: 18px; margin-top: 8px; max-width: 860px; }
 .post .refs p { font-size: 15px; color: #5B6472; line-height: 1.7; }
-.post .refs a { font-weight: 700; }
+.post .refs a { font-weight: 600; }
 .post .related-grid { margin-top: 20px; }
 .post .related-card { padding: 24px; }
 .post .related-card h3 { font-size: 20px; margin: 14px 0 8px; }
