@@ -468,10 +468,10 @@ Shop labor rates vary by city and cost of living, the same way any skilled trade
 
 <p>Prices on this page are sample estimated USA ranges from the Car Wrap Cost Calculator, not quotes. Labor cost context comes from the US Bureau of Labor Statistics, and vinyl and supply prices from Home Depot and Lowes. All prices on this page are sample estimated USA ranges, not quotes.</p>
 <div class="refs">
-<p><a href="https://www.bls.gov/" target="_blank" rel="noopener">US Bureau of Labor Statistics</a> <span class="ref-note">labor cost data</span></p>
-<p><a href="https://www.autoblog.com/features/thinking-about-wrapping-your-car-heres-what-you-need-to-know-about-cost-and-care" target="_blank" rel="noopener">Autoblog</a> <span class="ref-note">wrap lifespan, three to seven years; sedan wrap range</span></p>
-<p><a href="https://www.homedepot.com/" target="_blank" rel="noopener">Home Depot</a> <span class="ref-note">vinyl and supply prices</span></p>
-<p><a href="https://www.lowes.com/" target="_blank" rel="noopener">Lowes</a> <span class="ref-note">vinyl and supply prices</span></p>
+<p><a href="https://www.bls.gov/" target="_blank" rel="noopener">US Bureau of Labor Statistics: labor cost data</a></p>
+<p><a href="https://www.autoblog.com/features/thinking-about-wrapping-your-car-heres-what-you-need-to-know-about-cost-and-care" target="_blank" rel="noopener">Autoblog: wrap lifespan</a> <span class="ref-note">three to seven years; sedan wrap range</span></p>
+<p><a href="https://www.homedepot.com/" target="_blank" rel="noopener">Home Depot: vinyl and supply prices</a></p>
+<p><a href="https://www.lowes.com/" target="_blank" rel="noopener">Lowes: vinyl and supply prices</a></p>
 </div>
 
 ## Related links
