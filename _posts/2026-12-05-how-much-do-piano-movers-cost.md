@@ -24,8 +24,10 @@ schema: |
         "description": "How much do piano movers cost in the USA? A local move averages $400, most jobs $200 to $1,000. See prices by piano type, stairs, and distance.",
         "image": "https://howmuchdoesitcostusa.com/assets/images/blog/piano-movers-cost/feature.webp",
         "author": {
-          "@type": "Organization",
-          "name": "How Much Does It Cost USA"
+          "@type": "Person",
+          "name": "Daniel Carter",
+          "jobTitle": "Cost Researcher",
+          "url": "https://howmuchdoesitcostusa.com/about/"
         },
         "publisher": {
           "@type": "Organization",
