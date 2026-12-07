@@ -296,7 +296,7 @@ Pros work best in cool, low-wind weather, per Angi, so regions with harsh winter
 </table>
 </div>
 
-<p class="note">Paint lasts longer, but it costs more up front because of the primer and the extra coat, and recoating means stripping the old paint first. Stain is cheaper to apply and easier to refresh, which is why most wood fences are stained rather than painted. If you are pricing a full exterior paint job as well, read <a href="{{ '/blog/how-much-does-it-cost-to-paint-a-house/' | relative_url }}">how much it costs to paint a house</a>.</p>
+<p class="note">Paint lasts longer, but it costs more up front because of the primer and the extra coat, and recoating means stripping the old paint first. Stain is cheaper to apply and easier to refresh, which is why most wood fences are stained rather than painted. A pool fence is a different job again, because it must be at least 4 ft high with a self-closing, self-latching gate. Read <a href="{{ '/blog/how-much-does-a-pool-fence-cost/' | relative_url }}">how much does a pool fence cost</a> before you price one. If you are pricing a full exterior paint job as well, read <a href="{{ '/blog/how-much-does-it-cost-to-paint-a-house/' | relative_url }}">how much it costs to paint a house</a>.</p>
 
 ## When to stain a fence
 
