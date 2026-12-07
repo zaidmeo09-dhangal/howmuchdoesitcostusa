@@ -278,6 +278,8 @@ schema: |
     </table>
   </div>
 
+  <p>For a studio apartment, movers cost about $750 typical for a local move. Select Studio in the calculator above to see the low and high sample range for your distance. For the full breakdown, read <a href="{{ '/blog/how-much-do-movers-cost-for-a-studio-apartment/' | relative_url }}">how much do movers cost for a studio apartment</a>.</p>
+
   <p>For a 1 bedroom apartment, movers cost about $950 typical for a local move. Select 1 bedroom in the calculator above to see the low and high sample range for your distance. For the full breakdown, read <a href="{{ '/blog/how-much-do-movers-cost-for-a-1-bedroom-apartment/' | relative_url }}">how much do movers cost for a 1 bedroom apartment</a>.</p>
 
   <p>For a 3-bedroom house, movers cost about $1,750 typical for a local move. Select 3 bedrooms in the calculator above to see the low and high sample range for your distance. For the full breakdown, read <a href="{{ '/blog/how-much-do-movers-cost-for-a-3-bedroom-house/' | relative_url }}">how much do movers cost for a 3 bedroom house</a>.</p>
