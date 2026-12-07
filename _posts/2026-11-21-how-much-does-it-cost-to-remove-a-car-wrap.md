@@ -324,7 +324,3 @@ schema: |
 <details class="faq"><summary>How much does it cost to remove a wrap and rewrap a car?</summary><p>When the same shop removes the old wrap and installs the new one, removal is often discounted to $200 to $500. You still pay the full price of the new wrap on top of that.</p></details>
 <details class="faq"><summary>Is car wrap removal free with a new wrap?</summary><p>Usually not. Some shops discount removal to $200 to $500 or fold it into a rewrap package, but free removal is rare, so ask for the removal line in writing before you agree.</p></details>
 <details class="faq"><summary>Is PPF removal different from vinyl wrap removal?</summary><p>Yes. Paint protection film is a different product from a vinyl color wrap, with thicker film and different adhesive, and shops price its removal separately. No standard published price range exists for PPF removal, so get a separate quote for it.</p></details>
-
-## References
-
-<p>The detailed price tables on this page were synthesized from niche wrap sites (APG, WrapPriceGuide, Wrappered, CarWrapHub, and NJ Vinyl Wrapz), which converge on the same ranges. These sites are named here as plain text, with no links, per our sourcing rule. The typical $500 to $1,500 full-vehicle removal range is also stated by Autoblog, linked in the direct answer above. All prices on this page are typical USA shop ranges, not quotes.</p>
