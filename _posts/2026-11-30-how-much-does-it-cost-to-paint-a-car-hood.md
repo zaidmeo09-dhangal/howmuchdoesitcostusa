@@ -24,8 +24,10 @@ schema: |
         "description": "How much does it cost to paint a car hood in the USA? A professional repaint is about $300 to $1,000. See prices by condition, paint type, and DIY costs.",
         "image": "https://howmuchdoesitcostusa.com/assets/images/blog/paint-a-car-hood-cost/feature.webp",
         "author": {
-          "@type": "Organization",
-          "name": "How Much Does It Cost USA"
+          "@type": "Person",
+          "name": "Daniel Carter",
+          "jobTitle": "Cost Researcher",
+          "url": "https://howmuchdoesitcostusa.com/about/"
         },
         "publisher": {
           "@type": "Organization",
