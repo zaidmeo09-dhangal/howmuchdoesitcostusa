@@ -473,11 +473,11 @@ Check these five things before anyone digs. A property survey costs $200 to $545
 
 <p>Headline price ranges in this guide come from HomeAdvisor and HomeGuide, with height and grade rows from RemodelCalculators and labor context from the US Bureau of Labor Statistics. All prices are sample estimated USA ranges, not quotes.</p>
 <div class="refs">
-<p><a href="https://www.homeadvisor.pro/cost/fencing/install-a-fence/" target="_blank" rel="noopener">HomeAdvisor</a> <span class="ref-note">fence installation cost by material</span></p>
-<p><a href="https://homeguide.com/costs/fence-installation-cost" target="_blank" rel="noopener">HomeGuide</a> <span class="ref-note">fence installation cost by material</span></p>
-<p><a href="https://www.angi.com/articles/how-much-does-fence-installation-cost.htm?mf_ct_campaign=msn-feed" target="_blank" rel="noopener">Angi</a> <span class="ref-note">fence installation cost, removal and permits</span></p>
-<p><a href="https://remodelcalculators.com/fence-cost" target="_blank" rel="noopener">RemodelCalculators</a> <span class="ref-note">fence cost by material and height</span></p>
-<p><a href="https://www.bls.gov/" target="_blank" rel="noopener">US Bureau of Labor Statistics</a> <span class="ref-note">fence erector wage data</span></p>
+<p><a href="https://www.homeadvisor.pro/cost/fencing/install-a-fence/" target="_blank" rel="noopener">HomeAdvisor: fence installation cost by material</a></p>
+<p><a href="https://homeguide.com/costs/fence-installation-cost" target="_blank" rel="noopener">HomeGuide: fence installation cost by material</a></p>
+<p><a href="https://www.angi.com/articles/how-much-does-fence-installation-cost.htm?mf_ct_campaign=msn-feed" target="_blank" rel="noopener">Angi: fence installation cost</a> <span class="ref-note">removal and permits</span></p>
+<p><a href="https://remodelcalculators.com/fence-cost" target="_blank" rel="noopener">RemodelCalculators: fence cost by material and height</a></p>
+<p><a href="https://www.bls.gov/" target="_blank" rel="noopener">US Bureau of Labor Statistics: fence erector wage data</a></p>
 </div>
 
 ## Compare with other home projects
