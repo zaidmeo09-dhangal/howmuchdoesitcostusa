@@ -372,12 +372,12 @@ Painting the door jambs, the engine bay, and the trunk costs extra, because the 
 
 <p>Our estimates use public US cost data as a guide. Labor cost context comes from the US Bureau of Labor Statistics, and car paint and material prices come from Home Depot and Lowes. Paint prices in this guide also use Kelley Blue Book, CARFAX, and AAA. All prices on this page are sample estimated USA ranges, not quotes.</p>
 <div class="refs">
-<p><a href="https://www.bls.gov/" target="_blank" rel="noopener">US Bureau of Labor Statistics</a> <span class="ref-note">labor cost data</span></p>
-<p><a href="https://www.homedepot.com/" target="_blank" rel="noopener">Home Depot</a> <span class="ref-note">car paint prices</span></p>
-<p><a href="https://www.lowes.com/" target="_blank" rel="noopener">Lowes</a> <span class="ref-note">car paint prices</span></p>
-<p><a href="https://www.kbb.com/car-advice/cost-to-paint-car/" target="_blank" rel="noopener">Kelley Blue Book</a> <span class="ref-note">cost to paint a car by tier, updated June 10, 2026</span></p>
-<p><a href="https://www.aaa.com/autorepair/articles/www.aaa/how-much-does-it-cost-to-paint-a-car" target="_blank" rel="noopener">AAA</a> <span class="ref-note">cost to paint a car by tier, finish, and vehicle size</span></p>
-<p><a href="https://www.carfax.com/maintenance/car-paint-job-cost" target="_blank" rel="noopener">CARFAX</a> <span class="ref-note">cost to paint a car by tier and finish</span></p>
+<p><a href="https://www.bls.gov/" target="_blank" rel="noopener">US Bureau of Labor Statistics: labor cost data</a></p>
+<p><a href="https://www.homedepot.com/" target="_blank" rel="noopener">Home Depot: car paint prices</a></p>
+<p><a href="https://www.lowes.com/" target="_blank" rel="noopener">Lowes: car paint prices</a></p>
+<p><a href="https://www.kbb.com/car-advice/cost-to-paint-car/" target="_blank" rel="noopener">Kelley Blue Book: cost to paint a car by tier</a> <span class="ref-note">updated June 10, 2026</span></p>
+<p><a href="https://www.aaa.com/autorepair/articles/www.aaa/how-much-does-it-cost-to-paint-a-car" target="_blank" rel="noopener">AAA: cost to paint a car by tier</a> <span class="ref-note">finish, and vehicle size</span></p>
+<p><a href="https://www.carfax.com/maintenance/car-paint-job-cost" target="_blank" rel="noopener">CARFAX: cost to paint a car by tier and finish</a></p>
 </div>
 
 ## Related links
