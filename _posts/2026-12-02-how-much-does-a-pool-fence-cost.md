@@ -335,9 +335,9 @@ schema: |
 
 <p>Headline pool fence prices in this guide come from Angi, updated October 12, 2026, with HomeGuide installed figures shown separately where the two sources differ. Safety code rules come from the U.S. Consumer Product Safety Commission. Sample typical prices come from the site calculator. All prices are sample estimated USA ranges, not quotes.</p>
 <div class="refs">
-<p><a href="https://www.angi.com/articles/pool-fence-cost.htm" target="_blank" rel="noopener">Angi</a> <span class="ref-note">pool fence cost, average $4,000, range $1,500 to $10,000, updated October 12, 2026</span></p>
-<p><a href="https://homeguide.com/costs/pool-fence-cost" target="_blank" rel="noopener">HomeGuide</a> <span class="ref-note">pool fence cost installed, average $7,800, updated February 3, 2026</span></p>
-<p><a href="https://www.cpsc.gov/s3fs-public/pdfs/blk_media_SafetyBarrierGuidelinesResPools.pdf" target="_blank" rel="noopener">U.S. Consumer Product Safety Commission</a> <span class="ref-note">Safety Barrier Guidelines for Residential Pools</span></p>
+<p><a href="https://www.angi.com/articles/pool-fence-cost.htm" target="_blank" rel="noopener">Angi: pool fence cost</a> <span class="ref-note">average $4,000, range $1,500 to $10,000, updated October 12, 2026</span></p>
+<p><a href="https://homeguide.com/costs/pool-fence-cost" target="_blank" rel="noopener">HomeGuide: pool fence cost installed</a> <span class="ref-note">average $7,800, updated February 3, 2026</span></p>
+<p><a href="https://www.cpsc.gov/s3fs-public/pdfs/blk_media_SafetyBarrierGuidelinesResPools.pdf" target="_blank" rel="noopener">U.S. Consumer Product Safety Commission: Safety Barrier Guidelines for Residential Pools</a></p>
 </div>
 
 ## Compare with other home projects
