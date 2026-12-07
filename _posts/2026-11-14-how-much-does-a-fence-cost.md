@@ -188,7 +188,7 @@ schema: |
 </table>
 </div>
 
-<p class="note">Headline ranges are from HomeAdvisor and HomeGuide. Totals are the per foot price times 150 ft. For wood, $20 times 150 equals $3,000 and $50 times 150 equals $7,500. The typical 150 ft wood total of $5,250 uses the midpoint rate of $35 per foot, which matches the $5,250 average HomeAdvisor gives for a 150 ft wood fence.</p>
+<p class="note">Headline ranges are from <a href="https://www.homeadvisor.pro/cost/fencing/install-a-fence/" target="_blank" rel="noopener">HomeAdvisor</a> and <a href="https://homeguide.com/costs/fence-installation-cost" target="_blank" rel="noopener">HomeGuide</a>. Totals are the per foot price times 150 ft. For wood, $20 times 150 equals $3,000 and $50 times 150 equals $7,500. The typical 150 ft wood total of $5,250 uses the midpoint rate of $35 per foot, which matches the $5,250 average HomeAdvisor gives for a 150 ft wood fence.</p>
 
 <p>A 6-foot privacy fence costs about $35 per foot typical for wood, in a sample range of $20 to $50 per foot installed, so a 150 ft wood privacy fence costs about $5,250 typical. Chain link costs $9 to $30 per foot installed, with $19.50 typical, so 200 ft of chain link fence costs $1,800 to $6,000, with $3,900 typical, from 200 times $19.50.</p>
 
@@ -212,7 +212,7 @@ Flat, clear ground is the cheapest to build on. Slopes, rocks, tree roots, and w
 
 ### Gates and posts
 
-Every gate adds material, hardware, and labor, at a sample price of $150 to $600 per walk gate, per RemodelCalculators. Wider posts, metal posts, and decorative post caps also add to the total.
+Every gate adds material, hardware, and labor, at a sample price of $150 to $600 per walk gate, per <a href="https://remodelcalculators.com/fence-cost" target="_blank" rel="noopener">RemodelCalculators</a>. Wider posts, metal posts, and decorative post caps also add to the total.
 
 ## Worked example: a 200 ft wood fence
 
@@ -258,7 +258,7 @@ BuilderMuse works through a 200 ft wood fence with two walk gates, old fence rem
 </table>
 </div>
 
-<p class="note">Totals are the per foot price times 150 ft. Most rows use RemodelCalculators height and grade rows, so the 6 ft privacy rows differ from the headline ranges above: wood privacy 6 ft is $15 to $45 and vinyl privacy 6 ft is $25 to $60, which Angi also gives for vinyl privacy. Composite and wrought iron use the HomeAdvisor and HomeGuide ranges. For height changes, going from 4 ft to 6 ft adds about 30 to 50 percent per foot, per Quotsey, and 8 ft adds about 25 to 35 percent over 6 ft, per BuilderMuse.</p>
+<p class="note">Totals are the per foot price times 150 ft. Most rows use RemodelCalculators height and grade rows, so the 6 ft privacy rows differ from the headline ranges above: wood privacy 6 ft is $15 to $45 and vinyl privacy 6 ft is $25 to $60, which <a href="https://www.angi.com/articles/how-much-does-fence-installation-cost.htm" target="_blank" rel="noopener">Angi</a> also gives for vinyl privacy. Composite and wrought iron use the HomeAdvisor and HomeGuide ranges. For height changes, going from 4 ft to 6 ft adds about 30 to 50 percent per foot, per Quotsey, and 8 ft adds about 25 to 35 percent over 6 ft, per BuilderMuse.</p>
 
 ## Whole fence cost by material and length
 
@@ -370,7 +370,7 @@ The cheapest fence to install is not always the cheapest to own. RemodelCalculat
 
 ## DIY vs hiring a pro
 
-Labor runs $10 to $30 per linear foot and is about half the job, per Quotsey, so doing it yourself can save real money on a long fence. BuilderMuse puts labor at about $1,600 on an average project, roughly half the total. The median wage for fence erectors is $23.07 per hour, or $47,980 per year, per the US Bureau of Labor Statistics, May 2025. A DIY build still needs post hole digging, concrete setting, level panels, and a call to 811 before digging, which is free. Hire a pro if the ground is sloped or rocky, the fence is over 6 ft, or the boundary is disputed, because fixing a crooked or misplaced fence costs more than building it right the first time.
+Labor runs $10 to $30 per linear foot and is about half the job, per Quotsey, so doing it yourself can save real money on a long fence. BuilderMuse puts labor at about $1,600 on an average project, roughly half the total. The median wage for fence erectors is $23.07 per hour, or $47,980 per year, per the <a href="https://www.bls.gov/" target="_blank" rel="noopener">US Bureau of Labor Statistics</a>, May 2025. A DIY build still needs post hole digging, concrete setting, level panels, and a call to 811 before digging, which is free. Hire a pro if the ground is sloped or rocky, the fence is over 6 ft, or the boundary is disputed, because fixing a crooked or misplaced fence costs more than building it right the first time.
 
 ## Before you build
 
@@ -468,17 +468,6 @@ Check these five things before anyone digs. A property survey costs $200 to $545
 <details class="faq"><summary>How much does a chain link fence cost?</summary><p>Chain link costs $9 to $30 per foot installed, with $19.50 typical, so a 150 ft chain link fence costs $1,350 to $4,500, with $2,925 typical.</p></details>
 <details class="faq"><summary>How much does a wood fence cost?</summary><p>Wood costs $20 to $50 per foot installed, with $35 typical, so a 150 ft wood privacy fence costs $3,000 to $7,500, with about $5,250 typical.</p></details>
 <details class="faq"><summary>How much does it cost to replace a fence?</summary><p>Replacement costs $30 to $80 per linear foot, per RemodelCalculators, against $20 to $60 per linear foot for a new fence, because replacement adds removal at $3 to $7 per foot. On a 150 ft fence, removal alone is $450 to $1,050.</p></details>
-
-## References
-
-<p>Headline price ranges in this guide come from HomeAdvisor and HomeGuide, with height and grade rows from RemodelCalculators and labor context from the US Bureau of Labor Statistics. All prices are sample estimated USA ranges, not quotes.</p>
-<div class="refs">
-<p><a href="https://www.homeadvisor.pro/cost/fencing/install-a-fence/" target="_blank" rel="noopener">HomeAdvisor: fence installation cost by material</a></p>
-<p><a href="https://homeguide.com/costs/fence-installation-cost" target="_blank" rel="noopener">HomeGuide: fence installation cost by material</a></p>
-<p><a href="https://www.angi.com/articles/how-much-does-fence-installation-cost.htm?mf_ct_campaign=msn-feed" target="_blank" rel="noopener">Angi: fence installation cost</a> <span class="ref-note">removal and permits</span></p>
-<p><a href="https://remodelcalculators.com/fence-cost" target="_blank" rel="noopener">RemodelCalculators: fence cost by material and height</a></p>
-<p><a href="https://www.bls.gov/" target="_blank" rel="noopener">US Bureau of Labor Statistics: fence erector wage data</a></p>
-</div>
 
 ## Compare with other home projects
 
