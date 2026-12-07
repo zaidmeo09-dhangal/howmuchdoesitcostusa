@@ -172,11 +172,11 @@ schema: |
 </table>
 </div>
 
-<p class="note">AAA prices a small car repaint at $2,000 to $3,500 and an SUV or truck repaint at $3,500 to $7,000. CARFAX prices a low-end professional job at $1,200 to $2,200, a midlevel job at $3,500 to $5,000, and a high-end job at $7,000 to $15,000. The ranges differ because each source draws the tier lines in a different place, so compare the prep and paint listed in a quote, not the tier name alone.</p>
+<p class="note"><a href="https://www.aaa.com/autorepair/articles/www.aaa/how-much-does-it-cost-to-paint-a-car" target="_blank" rel="noopener">AAA</a> prices a small car repaint at $2,000 to $3,500 and an SUV or truck repaint at $3,500 to $7,000. <a href="https://www.carfax.com/maintenance/car-paint-job-cost" target="_blank" rel="noopener">CARFAX</a> prices a low-end professional job at $1,200 to $2,200, a midlevel job at $3,500 to $5,000, and a high-end job at $7,000 to $15,000. The ranges differ because each source draws the tier lines in a different place, so compare the prep and paint listed in a quote, not the tier name alone.</p>
 
 ## Why the sources disagree: KBB vs CARFAX
 
-<p>Kelley Blue Book and CARFAX do not agree on the tier prices, and neither is wrong, they split the market differently. Kelley Blue Book prices basic at $1,000 to $1,500, mid at $2,000 to $5,000, and high at $5,000 to $10,000 plus, with a mid-tier sedan benchmark of about $4,000. CARFAX prices a low-end professional job at $1,200 to $2,200, a midlevel job at $3,500 to $5,000, and a high-end job at $7,000 to $15,000.</p>
+<p><a href="https://www.kbb.com/car-advice/cost-to-paint-car/" target="_blank" rel="noopener">Kelley Blue Book</a> and CARFAX do not agree on the tier prices, and neither is wrong, they split the market differently. Kelley Blue Book prices basic at $1,000 to $1,500, mid at $2,000 to $5,000, and high at $5,000 to $10,000 plus, with a mid-tier sedan benchmark of about $4,000. CARFAX prices a low-end professional job at $1,200 to $2,200, a midlevel job at $3,500 to $5,000, and a high-end job at $7,000 to $15,000.</p>
 
 ## What you are buying: prep stages and paint systems
 
@@ -367,18 +367,6 @@ Painting the door jambs, the engine bay, and the trunk costs extra, because the 
 <details class="faq"><summary>When should I repaint my car?</summary><p>Repaint when the paint has faded, cracked, or peeled, or after damage or rust that needs bodywork first. A basic job takes 1 to 2 days, a midtier job 3 to 5 days, and a premium or custom job 1 to 2 weeks.</p></details>
 <details class="faq"><summary>What is the cost to tri-coat paint a car bumper?</summary><p>This guide does not publish a separate bumper price. Tri-coat is a premium 3-stage finish that costs more than a standard bumper respray, because it adds a pearl coat between the base coat and the clear coat. For scale, a full repaint costs $1,500 to $10,000 by quality, with a standard sedan repaint about $3,500, and tri-coat paint adds 15 to 25 percent to the price. Ask the shop to price the bumper as its own line.</p></details>
 <details class="faq"><summary>How much does it cost to get a car painted?</summary><p>A typical quality repaint for a sedan costs about $3,500, with a sample range of $1,500 to $10,000 by quality. Basic single coat costs $1,500 to $2,499, standard quality $2,500 to $4,999, and show quality $5,000 to $10,000.</p></details>
-
-## References
-
-<p>Our estimates use public US cost data as a guide. Labor cost context comes from the US Bureau of Labor Statistics, and car paint and material prices come from Home Depot and Lowes. Paint prices in this guide also use Kelley Blue Book, CARFAX, and AAA. All prices on this page are sample estimated USA ranges, not quotes.</p>
-<div class="refs">
-<p><a href="https://www.bls.gov/" target="_blank" rel="noopener">US Bureau of Labor Statistics: labor cost data</a></p>
-<p><a href="https://www.homedepot.com/" target="_blank" rel="noopener">Home Depot: car paint prices</a></p>
-<p><a href="https://www.lowes.com/" target="_blank" rel="noopener">Lowes: car paint prices</a></p>
-<p><a href="https://www.kbb.com/car-advice/cost-to-paint-car/" target="_blank" rel="noopener">Kelley Blue Book: cost to paint a car by tier</a> <span class="ref-note">updated June 10, 2026</span></p>
-<p><a href="https://www.aaa.com/autorepair/articles/www.aaa/how-much-does-it-cost-to-paint-a-car" target="_blank" rel="noopener">AAA: cost to paint a car by tier</a> <span class="ref-note">finish, and vehicle size</span></p>
-<p><a href="https://www.carfax.com/maintenance/car-paint-job-cost" target="_blank" rel="noopener">CARFAX: cost to paint a car by tier and finish</a></p>
-</div>
 
 ## Related links
 
