@@ -190,13 +190,13 @@ schema: |
 
 <p class="note">For a studio apartment, movers cost about $750 typical for a local move, with a long distance estimate of $1,575 for 100 to 500 miles. For the full studio breakdown, including hourly rates and the container and truck comparison, read <a href="{{ '/blog/how-much-do-movers-cost-for-a-studio-apartment/' | relative_url }}">how much do movers cost for a studio apartment</a>. Long distance costs about 2.1 times the local price in these sample ranges. For example, $1,240 times 2.1 equals $2,604 for a 2-bedroom move of 100 to 500 miles. For a 1 bedroom apartment, movers cost about $950 typical for a local move, with a long distance estimate of $1,995 for 100 to 500 miles. For the full 1-bedroom breakdown, including hourly rates and the container and truck comparison, read <a href="{{ '/blog/how-much-do-movers-cost-for-a-1-bedroom-apartment/' | relative_url }}">how much do movers cost for a 1 bedroom apartment</a>. For a 3-bedroom house, movers cost about $1,750 typical for a local move, with a long distance estimate of $3,675 for 100 to 500 miles. For the full 3-bedroom breakdown, read <a href="{{ '/blog/how-much-do-movers-cost-for-a-3-bedroom-house/' | relative_url }}">how much do movers cost for a 3 bedroom house</a>.</p>
 
-<p>Survey data tells a similar story. <a href="https://www.angi.com/articles/how-much-does-it-cost-hire-movers.htm" target="_blank" rel="noopener">Angi</a> reports a national average of $1,694, with most people paying $875 to $2,546 for a local move, based on 6,434 verified projects. A This Old House 2025 survey of 1,000 customers found a local average of $1,489, a long distance average of $3,129, and an overall average of $3,020.</p>
+<p>Survey data tells a similar story. <a href="https://www.angi.com/articles/how-much-does-it-cost-hire-movers.htm" target="_blank" rel="noopener">Angi</a> reports a national average of $1,694, with most people paying $875 to $2,546 for a local move, based on 6,434 verified projects. A <a href="https://www.thisoldhouse.com/moving/moving-costs" target="_blank" rel="noopener">This Old House</a> 2025 survey of 1,000 customers found a local average of $1,489, a long distance average of $3,129, and an overall average of $3,020.</p>
 
 <figure><img src="/assets/images/blog/movers-cost/movers-carrying-boxes.webp" alt="Two professional movers carrying cardboard boxes in a bright room during a move" width="1200" height="800" loading="lazy"></figure>
 
 ## Long distance cost by weight
 
-<p>Long distance movers often price by weight as well as distance. <a href="https://www.angi.com/articles/how-much-does-it-cost-hire-movers.htm" target="_blank" rel="noopener">Angi</a> reports $0.50 to $0.80 per pound, and FindMoversNow reports $0.55 to $0.90 per pound, so a combined range of $0.50 to $0.90 per pound covers both sources. The worked line below uses that combined range.</p>
+<p>Long distance movers often price by weight as well as distance. Angi reports $0.50 to $0.80 per pound, and FindMoversNow reports $0.55 to $0.90 per pound, so a combined range of $0.50 to $0.90 per pound covers both sources. The worked line below uses that combined range.</p>
 
 <ul>
 <li>7,000 pounds at $0.50 per pound = $3,500</li>
@@ -243,7 +243,7 @@ schema: |
 </table>
 </div>
 
-<p>Released value at $0.60 per pound comes from <a href="https://www.angi.com/articles/how-much-does-it-cost-hire-movers.htm" target="_blank" rel="noopener">Angi</a>, and the 1% to 2% full-value figure comes from FreightWaves. The $60 and $500 to $1,000 figures are arithmetic from those rates: 100 x $0.60 = $60, and 1% of $50,000 = $500 while 2% of $50,000 = $1,000.</p>
+<p>Released value at $0.60 per pound comes from Angi, and the 1% to 2% full-value figure comes from FreightWaves. The $60 and $500 to $1,000 figures are arithmetic from those rates: 100 x $0.60 = $60, and 1% of $50,000 = $500 while 2% of $50,000 = $1,000.</p>
 
 ## Binding vs non-binding vs not-to-exceed estimates
 
@@ -414,10 +414,6 @@ Packing, storage, and specialty items such as pianos, safes, and pool tables add
 <details class="faq"><summary>How much do professional movers cost?</summary><p>Professional movers cost about $1,240 typical for a 2-bedroom local move, with a sample range of $843 to $1,637. A long distance move of 100 to 500 miles costs about 2.1 times the local price, so about $2,604 for the same home.</p></details>
 
 <details class="faq"><summary>How much do movers cost for a 2 bedroom apartment?</summary><p>Movers cost about $1,240 typical for a 2 bedroom apartment local move, with a sample range of $843 to $1,637. That is the same as the 2-bedroom figure in the table above, because the calculator prices by bedrooms and distance.</p></details>
-
-## References
-
-<p>Mover averages on this page come from <a href="https://www.angi.com/articles/how-much-does-it-cost-hire-movers.htm" target="_blank" rel="noopener">Angi</a>, FreightWaves, FindMoversNow, and This Old House. All other prices on this page are sample estimated USA ranges, not quotes.</p>
 
 ## Related links
 
