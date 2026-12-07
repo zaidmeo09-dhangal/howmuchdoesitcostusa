@@ -161,7 +161,7 @@ schema: |
 <ul>
 <li>A typical exterior paint job for a 1,800 sq ft home costs about $4,200, with a sample range of $2,800 to $6,800.</li>
 <li>Exterior painting costs $2.33 per sq ft of floor area, and interior painting costs $1.85 per sq ft, so the same 1,800 sq ft home costs about $3,350 interior.</li>
-<li>Exterior painting costs $1.50 to $4 per square foot, per Angi.</li>
+<li>Exterior painting costs $1.50 to $4 per square foot, per <a href="https://www.angi.com/articles/cost-paint-interior-and-exterior.htm" target="_blank" rel="noopener">Angi</a>.</li>
 <li>Repaint your house exterior every 5 to 10 years, by climate and paint quality.</li>
 <li>A paint job takes about 3 to 5 days for an average home, and labor is 70 to 90 percent of the total.</li>
 </ul>
@@ -469,16 +469,6 @@ Two coats cost more than one and usually look better and last longer. A color ch
 <details class="faq"><summary>How much does it cost to paint a brick house?</summary><p>Brick costs $1.50 to $2.50 per sq ft, per Angi. The total depends on the size of the home and the prep the brick needs, because rough brick takes more paint than smooth siding.</p></details>
 <details class="faq"><summary>How much does it cost to paint a 2,000 sq ft house?</summary><p>A 2,000 sq ft home costs about $4,650 typical exterior, with a sample range of $3,100 to $7,530, and about $3,700 typical interior.</p></details>
 <details class="faq"><summary>What is the best time of year to paint a house?</summary><p>Spring and fall are the best seasons for exterior painting in most of the USA, because the weather is dry and mild.</p></details>
-
-## References
-
-<p>Painting prices on this page come from <a href="https://www.angi.com/articles/cost-paint-interior-and-exterior.htm" target="_blank" rel="noopener">Angi</a>. Labor cost context comes from the US Bureau of Labor Statistics, and paint and primer prices from Home Depot and Lowes. All prices on this page are sample estimated USA ranges, not quotes.</p>
-<div class="refs">
-<p><a href="https://www.angi.com/articles/cost-paint-interior-and-exterior.htm" target="_blank" rel="noopener">Angi: interior and exterior painting cost</a></p>
-<p><a href="https://www.bls.gov/" target="_blank" rel="noopener">US Bureau of Labor Statistics: labor cost data</a></p>
-<p><a href="https://www.homedepot.com/" target="_blank" rel="noopener">Home Depot: paint and primer prices</a></p>
-<p><a href="https://www.lowes.com/" target="_blank" rel="noopener">Lowes: paint and primer prices</a></p>
-</div>
 
 ## Other exterior costs
 
