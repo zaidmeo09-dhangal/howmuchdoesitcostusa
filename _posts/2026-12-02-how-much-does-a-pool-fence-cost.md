@@ -24,8 +24,10 @@ schema: |
         "description": "How much does a pool fence cost in the USA? A typical install is about $4,000, with a range of $1,500 to $10,000. See prices by material and length.",
         "image": "https://howmuchdoesitcostusa.com/assets/images/blog/pool-fence-cost/feature.webp",
         "author": {
-          "@type": "Organization",
-          "name": "How Much Does It Cost USA"
+          "@type": "Person",
+          "name": "Daniel Carter",
+          "jobTitle": "Cost Researcher",
+          "url": "https://howmuchdoesitcostusa.com/about/"
         },
         "publisher": {
           "@type": "Organization",
