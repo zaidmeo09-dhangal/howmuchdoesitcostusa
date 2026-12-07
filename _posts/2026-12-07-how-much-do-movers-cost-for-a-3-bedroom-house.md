@@ -299,9 +299,9 @@ schema: |
 
 <p>Headline moving prices in this guide come from Angi, updated September 17, 2026, with This Old House as the second source. Sample typical prices come from the site calculator. All prices are sample estimated USA ranges, not quotes.</p>
 <div class="refs">
-<p><a href="https://www.angi.com/articles/how-much-does-it-cost-hire-movers.htm" target="_blank" rel="noopener">Angi</a> <span class="ref-note">how much do movers cost, updated September 17, 2026</span></p>
-<p><a href="https://www.thisoldhouse.com/moving/cost-to-move-a-three-bedroom-house" target="_blank" rel="noopener">This Old House</a> <span class="ref-note">the cost to move a three-bedroom house 2026, updated November 11, 2026</span></p>
-<p><a href="https://www.fmcsa.dot.gov" target="_blank" rel="noopener">FMCSA</a> <span class="ref-note">110 percent rule, 49 CFR 375.405</span></p>
+<p><a href="https://www.angi.com/articles/how-much-does-it-cost-hire-movers.htm" target="_blank" rel="noopener">Angi: how much do movers cost</a> <span class="ref-note">updated September 17, 2026</span></p>
+<p><a href="https://www.thisoldhouse.com/moving/cost-to-move-a-three-bedroom-house" target="_blank" rel="noopener">This Old House: the cost to move a three-bedroom house 2026</a> <span class="ref-note">updated November 11, 2026</span></p>
+<p><a href="https://www.fmcsa.dot.gov" target="_blank" rel="noopener">FMCSA: 110 percent rule</a> <span class="ref-note">49 CFR 375.405</span></p>
 </div>
 
 ## Compare with other moving projects
