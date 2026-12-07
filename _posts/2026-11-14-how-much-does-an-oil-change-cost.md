@@ -22,8 +22,10 @@ schema: |
         "headline": "How Much Does an Oil Change Cost? Prices by Oil Type",
         "description": "How much does an oil change cost? Compare prices by oil type, learn what is included in the service, and see how often to change oil in your car.",
         "author": {
-          "@type": "Organization",
-          "name": "How Much Does It Cost USA"
+          "@type": "Person",
+          "name": "Daniel Carter",
+          "jobTitle": "Cost Researcher",
+          "url": "https://howmuchdoesitcostusa.com/about/"
         },
         "publisher": {
           "@type": "Organization",
