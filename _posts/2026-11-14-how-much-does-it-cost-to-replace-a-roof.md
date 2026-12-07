@@ -281,7 +281,7 @@ schema: |
 
 ## Why roof averages disagree
 
-<p>Published averages for the same job do not match, because each source counts different roofs, materials, and regions. <a href="https://www.angi.com/articles/how-much-does-roof-replacement-cost.htm" target="_blank" rel="noopener">Angi</a> reports an average of $9,611 from 32,999 verified projects, HomeGuide reports about $10,800, Fixr reports about $10,000, and <a href="https://www.thisoldhouse.com/roofing/new-roof-cost" target="_blank" rel="noopener">This Old House</a> reports a budget of $10,319 for a 2,000 sq ft asphalt roof. Use the range for your roof size and material, not a single national average cost of roof replacement, and compare quotes for the same scope.</p>
+<p>Published averages for the same job do not match, because each source counts different roofs, materials, and regions. Angi reports an average of $9,611 from 32,999 verified projects, HomeGuide reports about $10,800, Fixr reports about $10,000, and This Old House reports a budget of $10,319 for a 2,000 sq ft asphalt roof. Use the range for your roof size and material, not a single national average cost of roof replacement, and compare quotes for the same scope.</p>
 
 <aside class="pull-quote">
 <p class="pull-quote-label">Money-saving tip</p>
@@ -439,10 +439,6 @@ Most US cities require a permit for a full roof replacement, and the permit fee 
 <details class="faq"><summary>How long does it take to replace a roof?</summary><p>Most single-family asphalt roofs take 2 to 3 days with a crew of 4 to 6 roofers. Larger, steeper, or more complex roofs, and metal or tile roofs, take longer.</p></details>
 <details class="faq"><summary>What does a roof cost per square?</summary><p>One roofing square is 100 sq ft of roof surface. A typical 1,800 sq ft asphalt roof is 18 squares at about $9,180, which works out to about $510 per square. A metal roof at $17,100 typical is about $950 per square.</p></details>
 <details class="faq"><summary>What warranty should a new roof have?</summary><p>A new roof should come with two warranties: a workmanship warranty from the roofer and a manufacturer material warranty. Get both in writing in the contract, with the length and what each one covers, and keep the papers with the permit.</p></details>
-
-## References
-
-<p>Roof averages on this page come from <a href="https://www.angi.com/articles/how-much-does-roof-replacement-cost.htm" target="_blank" rel="noopener">Angi</a>, <a href="https://www.thisoldhouse.com/roofing/new-roof-cost" target="_blank" rel="noopener">This Old House</a>, WhatHomeCosts, and Costimated. All other prices on this page are sample estimated USA ranges, not quotes.</p>
 
 ## Related links
 
