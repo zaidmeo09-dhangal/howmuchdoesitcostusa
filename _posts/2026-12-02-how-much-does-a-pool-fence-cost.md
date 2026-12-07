@@ -150,7 +150,7 @@ schema: |
 
 ## Pool fence cost by material
 
-<p>The material you choose is the second biggest driver after length, and the spread is wide: the cheapest material costs about a tenth of the most expensive one per foot. The table below shows the Angi material ranges next to the HomeGuide installed ranges for the same materials.</p>
+<p>The material you choose is the second biggest driver after length, and the spread is wide: the cheapest material costs about a tenth of the most expensive one per foot. The table below shows the Angi material ranges next to the <a href="https://homeguide.com/costs/pool-fence-cost" target="_blank" rel="noopener">HomeGuide</a> installed ranges for the same materials.</p>
 
 <p class="table-hint">Swipe to see the HomeGuide column &rarr;</p>
   <div class="table-wrap">
@@ -185,7 +185,7 @@ schema: |
 
 ## What a pool fence must do: the safety code
 
-<p>A pool fence is not a garden fence. It is a safety barrier, and the rules that shape it come from the U.S. Consumer Product Safety Commission, in its <a href="https://www.cpsc.gov/s3fs-public/pdfs/blk_media_SafetyBarrierGuidelinesResPools.pdf" target="_blank" rel="noopener">Safety Barrier Guidelines for Residential Pools</a>. The rules below are the CPSC guidelines, and they are the reason a pool fence costs what it costs: the height, the gaps, and the gate hardware are not decoration, they are the product.</p>
+<p>A pool fence is not a garden fence. It is a safety barrier, and the rules that shape it come from the <a href="https://www.cpsc.gov/s3fs-public/pdfs/blk_media_SafetyBarrierGuidelinesResPools.pdf" target="_blank" rel="noopener">U.S. Consumer Product Safety Commission</a>, in its Safety Barrier Guidelines for Residential Pools. The rules below are the CPSC guidelines, and they are the reason a pool fence costs what it costs: the height, the gaps, and the gate hardware are not decoration, they are the product.</p>
 
 <ul class="checklist">
 <li><strong>Height:</strong> a pool fence should be a minimum of 4 ft high, and 5 ft or higher is preferable. The top of the barrier should be at least 48 inches above grade, measured on the side facing away from the pool.</li>
@@ -206,7 +206,7 @@ schema: |
 
 ## In-ground vs aboveground pool fence
 
-<p>An in-ground pool needs a full barrier. Local regulations usually require a fence of at least 4 ft, per <a href="https://www.angi.com/articles/pool-fence-cost.htm" target="_blank" rel="noopener">Angi</a>, and the fence has to surround the pool completely, with a self-closing gate. The cost is the full project range in this guide: $1,500 to $10,000, with $4,000 as the national average.</p>
+<p>An in-ground pool needs a full barrier. Local regulations usually require a fence of at least 4 ft, per Angi, and the fence has to surround the pool completely, with a self-closing gate. The cost is the full project range in this guide: $1,500 to $10,000, with $4,000 as the national average.</p>
 
 <p>An aboveground pool carries lower risk, because the pool wall itself is a barrier. It usually needs only a 2 to 3 ft guardrail installed directly on the pool's edge, and Angi puts that at $100 to $450. Some aboveground pools also need a locking ladder or a small deck gate, which sits on top of that figure. If the aboveground pool has a deck, the deck may need its own railing and gate, and that is priced as a deck job, not a pool fence.</p>
 
@@ -218,7 +218,7 @@ schema: |
 
 <p><strong>Material.</strong> Mesh and chain link cost the least per foot, and tempered glass costs the most by a wide margin. The material also sets the maintenance bill: wood needs staining, metal needs cleaning and rust checks, glass needs regular cleaning to stay clear.</p>
 
-<p><strong>Height.</strong> Most pool fences are 4 to 5 ft tall, per <a href="https://homeguide.com/costs/pool-fence-cost" target="_blank" rel="noopener">HomeGuide</a>. A 5 ft fence uses more material than a 4 ft fence on the same line, and a custom height instead of standard 48 or 60 inch panels can add up to 50 percent to materials, per HomeAdvisor.</p>
+<p><strong>Height.</strong> Most pool fences are 4 to 5 ft tall, per HomeGuide. A 5 ft fence uses more material than a 4 ft fence on the same line, and a custom height instead of standard 48 or 60 inch panels can add up to 50 percent to materials, per HomeAdvisor.</p>
 
 <p><strong>Gates.</strong> Every gate adds hardware and labor, and a pool gate needs self-closing hinges and a self-latching lock. Count the gates before you ask for a quote, and ask whether the quote lists the gate hardware separately.</p>
 
@@ -330,15 +330,6 @@ schema: |
 <details class="faq"><summary>Do I need a permit for a pool fence?</summary><p>Often yes. Pool fences usually need a building permit, per Angi, because of the safety rules involved. Check with your local city government or your contractor before work begins.</p></details>
 <details class="faq"><summary>How much does a mesh pool fence cost?</summary><p>Mesh costs $7 to $10 per linear foot for the material, per Angi, so a 150 ft mesh fence is about $1,050 to $1,500 in material before labor and gates. Mesh is the cheapest pool fence material in the Angi table.</p></details>
 <details class="faq"><summary>Is it cheaper to repair or replace a pool fence?</summary><p>Repair is cheaper: fixing a pool fence usually costs $100 to $500, per Angi. Replace the fence when it is old, rotted, rusted, or cannot be brought up to code; a replacement costs $1,500 to $10,000.</p></details>
-
-## References
-
-<p>Headline pool fence prices in this guide come from Angi, updated October 12, 2026, with HomeGuide installed figures shown separately where the two sources differ. Safety code rules come from the U.S. Consumer Product Safety Commission. Sample typical prices come from the site calculator. All prices are sample estimated USA ranges, not quotes.</p>
-<div class="refs">
-<p><a href="https://www.angi.com/articles/pool-fence-cost.htm" target="_blank" rel="noopener">Angi: pool fence cost</a> <span class="ref-note">average $4,000, range $1,500 to $10,000, updated October 12, 2026</span></p>
-<p><a href="https://homeguide.com/costs/pool-fence-cost" target="_blank" rel="noopener">HomeGuide: pool fence cost installed</a> <span class="ref-note">average $7,800, updated February 3, 2026</span></p>
-<p><a href="https://www.cpsc.gov/s3fs-public/pdfs/blk_media_SafetyBarrierGuidelinesResPools.pdf" target="_blank" rel="noopener">U.S. Consumer Product Safety Commission: Safety Barrier Guidelines for Residential Pools</a></p>
-</div>
 
 ## Compare with other home projects
 
