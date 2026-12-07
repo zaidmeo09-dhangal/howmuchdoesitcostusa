@@ -307,10 +307,10 @@ schema: |
 
 <p>Headline door price ranges in this guide come from published door repaint guides that converge on the same figures, checked live on December 2, 2026. Full-car tier prices come from Kelley Blue Book, CARFAX, and AAA. Sample typical prices come from the site calculator. All prices are sample estimated USA ranges, not quotes.</p>
 <div class="refs">
-<p><a href="https://www.kbb.com/car-advice/cost-to-paint-car/" target="_blank" rel="noopener">Kelley Blue Book</a> <span class="ref-note">cost to paint a car by tier, updated June 10, 2026</span></p>
-<p><a href="https://www.carfax.com/maintenance/car-paint-job-cost" target="_blank" rel="noopener">CARFAX</a> <span class="ref-note">cost to paint a car by tier and finish</span></p>
-<p><a href="https://www.aaa.com/autorepair/articles/www.aaa/how-much-does-it-cost-to-paint-a-car" target="_blank" rel="noopener">AAA</a> <span class="ref-note">cost to paint a car by tier, finish, and vehicle size</span></p>
-<p><a href="https://www.maaco.com/" target="_blank" rel="noopener">Maaco</a> <span class="ref-note">paint service packages Basic, Preferred, and Premium</span></p>
+<p><a href="https://www.kbb.com/car-advice/cost-to-paint-car/" target="_blank" rel="noopener">Kelley Blue Book: cost to paint a car by tier</a> <span class="ref-note">updated June 10, 2026</span></p>
+<p><a href="https://www.carfax.com/maintenance/car-paint-job-cost" target="_blank" rel="noopener">CARFAX: cost to paint a car by tier and finish</a></p>
+<p><a href="https://www.aaa.com/autorepair/articles/www.aaa/how-much-does-it-cost-to-paint-a-car" target="_blank" rel="noopener">AAA: cost to paint a car by tier</a> <span class="ref-note">finish, and vehicle size</span></p>
+<p><a href="https://www.maaco.com/" target="_blank" rel="noopener">Maaco: paint service packages Basic</a> <span class="ref-note">Preferred, and Premium</span></p>
 </div>
 
 ## Compare with other car projects
