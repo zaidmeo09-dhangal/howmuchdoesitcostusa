@@ -115,7 +115,7 @@ schema: |
 <ul>
 <li>A local studio apartment move costs about $750 typical, with a sample range of $510 to $990.</li>
 <li>A long-distance move of 100 to 500 miles costs about $1,575, and over 500 miles about $2,250.</li>
-<li>A 2-mover crew costs $60 to $200 per hour, per Angi, and our sample is $80 to $120 per hour for 2 movers and a truck.</li>
+<li>A 2-mover crew costs $60 to $200 per hour, per <a href="https://www.angi.com/articles/how-much-does-it-cost-hire-movers.htm" target="_blank" rel="noopener">Angi</a>, and our sample is $80 to $120 per hour for 2 movers and a truck.</li>
 <li>Most local moves have a 2 to 3 hour minimum, and that minimum sets the floor on a small studio bill.</li>
 <li>Book 4 to 6 weeks ahead for most moves, and 8 weeks ahead in summer.</li>
 </ul>
@@ -127,7 +127,7 @@ schema: |
 
 ## Studio apartment moving cost by distance
 
-<p>Distance sets the price more than anything else for a studio move. A local move is priced by the hour, while a long-distance move is priced by distance and weight. The table below shows our sample prices by distance band next to the Angi ranges and the Angi Seattle studio figures. Neither Angi nor This Old House publishes a dedicated studio price page, so the Angi column uses the closest published bands.</p>
+<p>Distance sets the price more than anything else for a studio move. A local move is priced by the hour, while a long-distance move is priced by distance and weight. The table below shows our sample prices by distance band next to the Angi ranges and the <a href="https://www.angi.com/articles/how-much-does-it-cost-hire-movers/wa/seattle" target="_blank" rel="noopener">Angi</a> Seattle studio figures. Neither Angi nor <a href="https://www.thisoldhouse.com/moving/moving-costs" target="_blank" rel="noopener">This Old House</a> publishes a dedicated studio price page, so the Angi column uses the closest published bands.</p>
 
 <p class="table-hint">Swipe to see the price by distance &rarr;</p>
   <div class="table-wrap">
@@ -188,7 +188,7 @@ schema: |
 
 ## Full-service movers vs container vs rental truck
 
-<p>A studio is small enough that the choice of method changes the price by hundreds, not thousands, but the choice still matters. Full-service movers do everything: they load, drive, and unload. A container is dropped off, you load it yourself, and the company drives it. A rental truck is cheapest in cash and costs the most in time and effort: you load, drive, and unload, and you pay fuel, tolls, and parking on top of the rental. The table below uses the Angi out-of-state method figures for long-distance moves and the This Old House Boston quotes for the container.</p>
+<p>A studio is small enough that the choice of method changes the price by hundreds, not thousands, but the choice still matters. Full-service movers do everything: they load, drive, and unload. A container is dropped off, you load it yourself, and the company drives it. A rental truck is cheapest in cash and costs the most in time and effort: you load, drive, and unload, and you pay fuel, tolls, and parking on top of the rental. The table below uses the <a href="https://www.angi.com/articles/move-out-state-cost.htm" target="_blank" rel="noopener">Angi</a> out-of-state method figures for long-distance moves and the <a href="https://www.thisoldhouse.com/moving/cost-to-move-a-one-bedroom-house" target="_blank" rel="noopener">This Old House</a> Boston quotes for the container.</p>
 
 <p class="table-hint">Swipe to compare the three methods &rarr;</p>
   <div class="table-wrap">
@@ -260,7 +260,7 @@ schema: |
 <ol class="steps">
 <li><strong>Get 3 written quotes for the same job.</strong> Give each mover the same home size, the same stairs at both ends, and the same distance, so the quotes are easy to compare. A quote that leaves out the stairs is not cheaper, it is incomplete.</li>
 <li><strong>Check what the quote covers.</strong> The quote should name the crew size, the truck, the padding and dollies, and the basic cover. Packing, storage, specialty items, and full-value protection are usually separate lines, so ask for each one by name.</li>
-<li><strong>Check the estimate type.</strong> On an interstate move, check whether the estimate is binding, non-binding, or not-to-exceed. Under the FMCSA 110 percent rule, a non-binding estimate cannot grow by more than 10 percent at delivery.</li>
+<li><strong>Check the estimate type.</strong> On an interstate move, check whether the estimate is binding, non-binding, or not-to-exceed. Under the <a href="https://www.fmcsa.dot.gov" target="_blank" rel="noopener">FMCSA</a> 110 percent rule, a non-binding estimate cannot grow by more than 10 percent at delivery.</li>
 <li><strong>Ask whether the company is a carrier or a broker.</strong> A carrier owns the trucks and employs the crew. A broker takes your booking and passes the job to a carrier, which can mean the crew, the truck, and the service on the day are not the ones you spoke to when you booked. Get the answer in writing, with the estimate type, the crew size, and what is included, before you sign.</li>
 <li><strong>Start early.</strong> Book 4 to 6 weeks ahead for most moves, and 8 weeks ahead in summer. Summer weekends fill first, so early booking usually means a better price and a better crew.</li>
 <li><strong>Confirm the details the day before.</strong> Check the date, the arrival time, the crew size, the payment method, and your new address, so nothing is left to guess on moving day. Pack a moving bag the night before with the contract, the estimate, and your identification, and keep it with you.</li>
@@ -298,13 +298,13 @@ schema: |
 
 <p>Headline moving prices in this guide come from Angi, updated September 17, 2026, with This Old House as the second source. Sample typical prices come from the site calculator. All prices are sample estimated USA ranges, not quotes.</p>
 <div class="refs">
-<p><a href="https://www.angi.com/articles/how-much-does-it-cost-hire-movers.htm" target="_blank" rel="noopener">Angi</a> <span class="ref-note">how much do movers cost, updated September 17, 2026</span></p>
-<p><a href="https://www.angi.com/articles/move-out-state-cost.htm" target="_blank" rel="noopener">Angi</a> <span class="ref-note">how much does it cost to move out of state, updated October 23, 2026</span></p>
-<p><a href="https://www.angi.com/articles/how-much-does-it-cost-hire-movers/wa/seattle" target="_blank" rel="noopener">Angi</a> <span class="ref-note">how much do movers cost in Seattle, WA, updated August 9, 2026</span></p>
-<p><a href="https://www.angi.com/articles/piano-moving-cost.htm" target="_blank" rel="noopener">Angi</a> <span class="ref-note">piano moving cost, updated October 14, 2026</span></p>
-<p><a href="https://www.thisoldhouse.com/moving/moving-costs" target="_blank" rel="noopener">This Old House</a> <span class="ref-note">moving costs 2026 guide, 2025 survey of 1,000 customers</span></p>
-<p><a href="https://www.thisoldhouse.com/moving/cost-to-move-a-one-bedroom-house" target="_blank" rel="noopener">This Old House</a> <span class="ref-note">the cost to move a one-bedroom house 2026, updated November 11, 2026</span></p>
-<p><a href="https://www.fmcsa.dot.gov" target="_blank" rel="noopener">FMCSA</a> <span class="ref-note">110 percent rule, 49 CFR 375.405</span></p>
+<p><a href="https://www.angi.com/articles/how-much-does-it-cost-hire-movers.htm" target="_blank" rel="noopener">Angi: how much do movers cost</a> <span class="ref-note">updated September 17, 2026</span></p>
+<p><a href="https://www.angi.com/articles/move-out-state-cost.htm" target="_blank" rel="noopener">Angi: how much does it cost to move out of state</a> <span class="ref-note">updated October 23, 2026</span></p>
+<p><a href="https://www.angi.com/articles/how-much-does-it-cost-hire-movers/wa/seattle" target="_blank" rel="noopener">Angi: how much do movers cost in Seattle, WA</a> <span class="ref-note">updated August 9, 2026</span></p>
+<p><a href="https://www.angi.com/articles/piano-moving-cost.htm" target="_blank" rel="noopener">Angi: piano moving cost</a> <span class="ref-note">updated October 14, 2026</span></p>
+<p><a href="https://www.thisoldhouse.com/moving/moving-costs" target="_blank" rel="noopener">This Old House: moving costs 2026 guide</a> <span class="ref-note">2025 survey of 1,000 customers</span></p>
+<p><a href="https://www.thisoldhouse.com/moving/cost-to-move-a-one-bedroom-house" target="_blank" rel="noopener">This Old House: the cost to move a one-bedroom house 2026</a> <span class="ref-note">updated November 11, 2026</span></p>
+<p><a href="https://www.fmcsa.dot.gov" target="_blank" rel="noopener">FMCSA: 110 percent rule</a> <span class="ref-note">49 CFR 375.405</span></p>
 </div>
 
 ## Compare with other moving projects
