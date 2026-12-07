@@ -96,7 +96,7 @@ schema: |
           <div class="big-dollar">$1,240</div>
           <p>Typical 2-bedroom local move, USA average. Low $843, high $1,637.</p>
         </div>
-        <img src="https://images.pexels.com/photos/7464244/pexels-photo-7464244.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Two professional movers carrying cardboard boxes on moving day" onerror="this.style.display='none'">
+        <img src="{{ "/assets/images/movers-hero.webp" | relative_url }}" alt="Two professional movers carrying cardboard boxes on moving day" onerror="this.style.display='none'">
       </div>
       <div class="float-card float-1"><span class="dot"></span> Live prices</div>
       <div class="float-card float-2">100% Free, <b>No Sign-up</b></div>
@@ -145,7 +145,7 @@ schema: |
           <div class="big-dollar">$1,240</div>
           <p>Typical 2-bedroom local move, USA average.</p>
         </div>
-        <img src="https://images.pexels.com/photos/20708166/pexels-photo-20708166.jpeg" alt="Modern two story suburban house in the USA with a lawn and blue sky" onerror="this.style.display='none'">
+        <img src="{{ "/assets/images/hero-home.webp" | relative_url }}" alt="Modern two story suburban house in the USA with a lawn and blue sky" onerror="this.style.display='none'">
       </div>
       <div class="about-copy reveal">
         <div class="eyebrow"><span class="e-icon">&#9733;</span> About us</div>
@@ -248,7 +248,7 @@ schema: |
         <p style="color:#5B6472;font-size:17px;margin-top:16px">No account, no sign-up, no waiting. Four steps and you know your price.</p>
         <div class="hiw-photo">
           <div class="fallback">Your price, in seconds</div>
-          <img src="https://media.graphassets.com/GClEngwdTLOEfGD0ME2r" alt="A woman working out her household budget with a calculator and laptop" onerror="this.style.display='none'">
+          <img src="{{ "/assets/images/budget-calculator.webp" | relative_url }}" alt="A woman working out her household budget with a calculator and laptop" onerror="this.style.display='none'">
         </div>
       </div>
       <div>
@@ -299,7 +299,7 @@ schema: |
     <div class="works-grid">
       <div class="work-card reveal">
         <div class="work-photo">
-          <img src="https://artisansmobilier.com/img/hero-moving.webp" alt="Two movers loading cardboard boxes into a moving truck" onerror="this.style.display='none'">
+          <img src="{{ "/assets/images/movers-card.webp" | relative_url }}" alt="Two movers loading cardboard boxes into a moving truck" onerror="this.style.display='none'">
           <span class="pill">Movers</span>
         </div>
         <div class="work-body">
@@ -309,7 +309,7 @@ schema: |
       </div>
       <div class="work-card reveal">
         <div class="work-photo">
-          <img src="https://images.pexels.com/photos/33404248/pexels-photo-33404248.jpeg?auto=compress&cs=tinysrgb&w=800&h=500&fit=crop" alt="Roofer installing asphalt shingles on a residential roof" onerror="this.style.display='none'">
+          <img src="{{ "/assets/images/roof-card.webp" | relative_url }}" alt="Roofer installing asphalt shingles on a residential roof" onerror="this.style.display='none'">
           <span class="pill">Roof Replacement</span>
         </div>
         <div class="work-body">
@@ -319,7 +319,7 @@ schema: |
       </div>
       <div class="work-card reveal">
         <div class="work-photo">
-          <img src="https://images.pexels.com/photos/36866669/pexels-photo-36866669.jpeg?auto=compress&cs=tinysrgb&w=800&h=500&fit=crop" alt="Wooden fence and gate beside a stone path in a sunny backyard" onerror="this.style.display='none'">
+          <img src="{{ "/assets/images/fence-card.webp" | relative_url }}" alt="Wooden fence and gate beside a stone path in a sunny backyard" onerror="this.style.display='none'">
           <span class="pill">Fence</span>
         </div>
         <div class="work-body">
@@ -329,7 +329,7 @@ schema: |
       </div>
       <div class="work-card reveal">
         <div class="work-photo">
-          <img src="https://images.pexels.com/photos/1917849/pexels-photo-1917849.jpeg?auto=compress&cs=tinysrgb&w=800&h=500&fit=crop" alt="A man painting the exterior wall of a house with a roller on a ladder" onerror="this.style.display='none'">
+          <img src="{{ "/assets/images/house-painting-card.webp" | relative_url }}" alt="A man painting the exterior wall of a house with a roller on a ladder" onerror="this.style.display='none'">
           <span class="pill">House Painting</span>
         </div>
         <div class="work-body">
@@ -405,7 +405,7 @@ schema: |
           <div class="big-dollar">$1,240</div>
           <p>Typical 2-bedroom local move, USA average.</p>
         </div>
-        <img src="https://images.pexels.com/photos/5463575/pexels-photo-5463575.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="HVAC technician servicing an outdoor air conditioner with pressure gauges" onerror="this.style.display='none'">
+        <img src="{{ "/assets/images/central-ac-card.webp" | relative_url }}" alt="HVAC technician servicing an outdoor air conditioner with pressure gauges" onerror="this.style.display='none'">
         <div class="testi-overlay">
           <b>Free forever</b>
           <p>No sign-up. No paywall. Just prices.</p>
@@ -543,7 +543,7 @@ schema: |
     <div class="guides-grid">
       <div class="guide-card reveal">
         <div class="guide-photo">
-          <img src="https://201wrap.com/wp-content/uploads/2025/08/wrap-remove3-scaled.jpeg" alt="A gloved hand peeling a vinyl wrap off a car fender" onerror="this.style.display='none'">
+          <img src="{{ "/assets/images/blog/car-wrap-removal-cost/car-wrap-removal-cost-feature.webp" | relative_url }}" alt="A gloved hand peeling a vinyl wrap off a car fender" onerror="this.style.display='none'">
           <span class="chip">Car Wrap</span>
         </div>
         <div class="guide-body">
@@ -556,7 +556,7 @@ schema: |
       </div>
       <div class="guide-card reveal">
         <div class="guide-photo">
-          <img src="https://images.pexels.com/photos/10126657/pexels-photo-10126657.jpeg?auto=compress&cs=tinysrgb&w=800&h=500&fit=crop" alt="Worker applying white vinyl wrap to a car hood with a heat gun in a workshop" onerror="this.style.display='none'">
+          <img src="{{ "/assets/images/car-wrap-card.webp" | relative_url }}" alt="Worker applying white vinyl wrap to a car hood with a heat gun in a workshop" onerror="this.style.display='none'">
           <span class="chip">Car Wrap</span>
         </div>
         <div class="guide-body">
@@ -569,7 +569,7 @@ schema: |
       </div>
       <div class="guide-card reveal">
         <div class="guide-photo">
-          <img src="https://topquoterpm.com/services/outdoor-painting-1.jpg" alt="A man painting the exterior wall of a house white from a ladder" onerror="this.style.display='none'">
+          <img src="{{ "/assets/images/blog/house-painting-cost/feature.webp" | relative_url }}" alt="A man painting the exterior wall of a house white from a ladder" onerror="this.style.display='none'">
           <span class="chip">House Painting</span>
         </div>
         <div class="guide-body">
