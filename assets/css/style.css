@@ -458,11 +458,6 @@ section.wrap.contact-form-section { padding-top: 12px; }
 .chip-list { list-style: none; margin: 16px 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 10px; }
 .chip-list a { display: inline-flex; align-items: center; gap: 8px; padding: 10px 16px; border: 1px solid #EDEDED; border-radius: 999px; background: #fff; color: #191C25; text-decoration: none; font-weight: 700; font-size: 15px; }
 .chip-list a:hover { text-decoration: none; border-color: #F05A30; color: #F05A30; }
-.refs { margin: 16px 0 0; }
-.refs p { margin: 0 0 10px; font-size: 15px; }
-.refs a { color: #F05A30; font-weight: 600; text-decoration: none; }
-.refs a:hover { text-decoration: underline; text-underline-offset: 3px; }
-.refs .ref-note { color: #5B6472; font-size: 14px; }
 .related-grid { margin-top: 16px; }
 .related-card { padding: 20px; }
 .related-card h3 { font-size: 19px; }
@@ -540,9 +535,6 @@ section.wrap.contact-form-section { padding-top: 12px; }
 .post details.faq summary { font-size: 17px; line-height: 1.45; padding: 14px 0; }
 .post details.faq summary::after { width: 11px; height: 11px; border-right-width: 2.5px; border-bottom-width: 2.5px; }
 .post details.faq p { margin: 0 0 18px; padding-top: 14px; border-top: 1px solid #EDEDED; font-size: 16px; line-height: 1.7; color: #191C25; }
-.post .refs { border-top: 1px solid #EDEDED; padding-top: 18px; margin-top: 8px; max-width: 860px; }
-.post .refs p { font-size: 15px; color: #5B6472; line-height: 1.7; }
-.post .refs a { font-weight: 600; }
 .post .related-grid { margin-top: 20px; }
 .post .related-card { padding: 24px; }
 .post .related-card h3 { font-size: 20px; margin: 14px 0 8px; }
@@ -571,7 +563,7 @@ section.wrap.contact-form-section { padding-top: 12px; }
 .post .post-body > p { margin-bottom: 20px; max-width: 720px; }
 .post .post-body > ul, .post .post-body > ol { max-width: 720px; }
 .post .post-body > h2, .post .post-body > h3 { max-width: 720px; scroll-margin-top: 120px; }
-.post .post-body .answer, .post .post-body .key-takeaways, .post .post-body .pull-quote, .post .post-body details.faq, .post .post-body .refs { max-width: 720px; }
+.post .post-body .answer, .post .post-body .key-takeaways, .post .post-body .pull-quote, .post .post-body details.faq { max-width: 720px; }
 .post .post-body details.faq p { font-size: 18px; line-height: 1.7; }
 .post .post-body .table-wrap, .post .post-body .two-col { max-width: 860px; }
 .post .key-takeaways { background: #FFF4EF; border: 1px solid #EDEDED; border-top: 4px solid #F05A30; border-radius: 16px; padding: 22px 26px; margin: 20px 0 8px; box-shadow: var(--shadow); max-width: 720px; }
