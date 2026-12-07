@@ -148,7 +148,7 @@ schema: |
 </table>
 </div>
 
-<p class="note">No single big-authority source publishes a dedicated door price, so the ranges in this table come from published door repaint guides that converge on the same figures: a standard professional repaint at $300 to $700, DIY materials at $100 to $200, and a premium finish at $800 to $1,650 or more. The figures are stated as working prices from those guides, not as a quote from one source. Full-car tier prices in this guide come from Kelley Blue Book, CARFAX, and AAA, linked in the references.</p>
+<p class="note">No single big-authority source publishes a dedicated door price, so the ranges in this table come from published door repaint guides that converge on the same figures: a standard professional repaint at $300 to $700, DIY materials at $100 to $200, and a premium finish at $800 to $1,650 or more. The figures are stated as working prices from those guides, not as a quote from one source. Full-car tier prices in this guide come from <a href="https://www.kbb.com/car-advice/cost-to-paint-car/" target="_blank" rel="noopener">Kelley Blue Book</a>, <a href="https://www.carfax.com/maintenance/car-paint-job-cost" target="_blank" rel="noopener">CARFAX</a>, and <a href="https://www.aaa.com/autorepair/articles/www.aaa/how-much-does-it-cost-to-paint-a-car" target="_blank" rel="noopener">AAA</a>.</p>
 
 <p>One door often costs more per panel than owners expect. The setup, masking, and color matching work is nearly identical whether the shop sprays one door or three panels, so a single-panel job can cost almost as much per panel as painting a whole side of the car. The shop still mixes the paint, masks the car, sets up the booth, and matches the color, and none of that work shrinks because only one panel needs paint.</p>
 
@@ -174,7 +174,7 @@ schema: |
 
 <p>Paint systems differ in price and life. Single-stage paint mixes color and gloss in one coat and is the cheapest option. Base and clear coat paint lays color first and clear coat second and is the standard system on most vehicles built since the late 1980s. Tri-coat or pearl paint adds extra layers of tinted pigment under the clear coat and costs the most. On a $500 door repaint, a tri-coat or pearl finish at plus 15 percent is $500 times 0.15, which is $75, for $575, and at plus 25 percent it is $500 times 0.25, which is $125, for $625.</p>
 
-<p>Maaco packages show the same ladder in franchise terms. Its current paint service structure is Basic, Preferred, and Premium. Basic uses single-stage enamel with a one-year warranty, Preferred uses single-stage urethane with a three-year warranty, and Premium uses a basecoat-clearcoat system with a five-year warranty. Maaco does not publish one fixed national door price and directs customers to its vehicle repair estimator for a location-specific quote.</p>
+<p><a href="https://www.maaco.com/" target="_blank" rel="noopener">Maaco</a> packages show the same ladder in franchise terms. Its current paint service structure is Basic, Preferred, and Premium. Basic uses single-stage enamel with a one-year warranty, Preferred uses single-stage urethane with a three-year warranty, and Premium uses a basecoat-clearcoat system with a five-year warranty. Maaco does not publish one fixed national door price and directs customers to its vehicle repair estimator for a location-specific quote.</p>
 
 ### Color match and blending
 
@@ -213,11 +213,11 @@ schema: |
 </table>
 </div>
 
-<p class="note">Kelley Blue Book and CARFAX do not agree on the tier prices, and neither is wrong, they split the market differently. <a href="https://www.kbb.com/car-advice/cost-to-paint-car/" target="_blank" rel="noopener">Kelley Blue Book</a> prices a mid-tier sedan repaint at about $4,000. <a href="https://www.carfax.com/maintenance/car-paint-job-cost" target="_blank" rel="noopener">CARFAX</a> prices a midlevel job at $3,500 to $5,000. <a href="https://www.aaa.com/autorepair/articles/www.aaa/how-much-does-it-cost-to-paint-a-car" target="_blank" rel="noopener">AAA</a> prices a small car repaint at $2,000 to $3,500 and an SUV or truck repaint at $3,500 to $7,000.</p>
+<p class="note">Kelley Blue Book and CARFAX do not agree on the tier prices, and neither is wrong, they split the market differently. Kelley Blue Book prices a mid-tier sedan repaint at about $4,000. CARFAX prices a midlevel job at $3,500 to $5,000. AAA prices a small car repaint at $2,000 to $3,500 and an SUV or truck repaint at $3,500 to $7,000.</p>
 
 ## DIY vs professional
 
-<p>DIY materials can start around $100 to $200 when the door is sound and you already own the tools and protective equipment. That low figure is a material budget, not a full garage setup. A door needs less than a full quart of base coat, and most painters buy one quart kit, which leaves extra for future touch-ups. The false economy appears when a first-time painter needs a respirator suitable for the chosen coating system, abrasives, masking materials, cleaners, a spray gun, compressor capacity, filters, a clean work area, and polishing equipment. <a href="https://www.kbb.com/car-advice/cost-to-paint-car/" target="_blank" rel="noopener">Kelley Blue Book</a> notes that DIY supplies can cost several hundred dollars and that equipment such as paint guns, an air compressor, a paint booth, and a dryer system can add thousands to the expense. A failed DIY job can also make the professional repair more expensive, because the shop must remove or stabilize the new coating before refinishing the door again.</p>
+<p>DIY materials can start around $100 to $200 when the door is sound and you already own the tools and protective equipment. That low figure is a material budget, not a full garage setup. A door needs less than a full quart of base coat, and most painters buy one quart kit, which leaves extra for future touch-ups. The false economy appears when a first-time painter needs a respirator suitable for the chosen coating system, abrasives, masking materials, cleaners, a spray gun, compressor capacity, filters, a clean work area, and polishing equipment. Kelley Blue Book notes that DIY supplies can cost several hundred dollars and that equipment such as paint guns, an air compressor, a paint booth, and a dryer system can add thousands to the expense. A failed DIY job can also make the professional repair more expensive, because the shop must remove or stabilize the new coating before refinishing the door again.</p>
 
 <p class="table-hint">Swipe to compare DIY and professional &rarr;</p>
   <div class="table-wrap">
@@ -302,16 +302,6 @@ schema: |
 <details class="faq"><summary>Does insurance cover painting a car door?</summary><p>If the damage was caused by a covered event such as a collision or vandalism, collision or comprehensive cover usually pays for the repaint minus your deductible. Fading, peeling, and stone chips from normal driving are wear, not a covered event, so the owner pays. Check your policy before you book the shop.</p></details>
 <details class="faq"><summary>Is it cheaper to repaint a door or replace it?</summary><p>Repainting is usually cheaper: a standard repaint is $300 to $700. A new OEM door costs $500 to $1,200 plus $200 to $400 to fit and paint, $700 to $1,600 total. A used door costs $200 to $500 plus fitting and paint. Replace only when the door is bent, rusted through, or beyond repair.</p></details>
 <details class="faq"><summary>How much does Maaco charge to paint a car door?</summary><p>Maaco does not publish one fixed national door price. Pricing is quote-based by vehicle and location. Its paint choices are Basic, Preferred, and Premium, with one-, three-, and five-year warranties.</p></details>
-
-## References
-
-<p>Headline door price ranges in this guide come from published door repaint guides that converge on the same figures, checked live on December 2, 2026. Full-car tier prices come from Kelley Blue Book, CARFAX, and AAA. Sample typical prices come from the site calculator. All prices are sample estimated USA ranges, not quotes.</p>
-<div class="refs">
-<p><a href="https://www.kbb.com/car-advice/cost-to-paint-car/" target="_blank" rel="noopener">Kelley Blue Book: cost to paint a car by tier</a> <span class="ref-note">updated June 10, 2026</span></p>
-<p><a href="https://www.carfax.com/maintenance/car-paint-job-cost" target="_blank" rel="noopener">CARFAX: cost to paint a car by tier and finish</a></p>
-<p><a href="https://www.aaa.com/autorepair/articles/www.aaa/how-much-does-it-cost-to-paint-a-car" target="_blank" rel="noopener">AAA: cost to paint a car by tier</a> <span class="ref-note">finish, and vehicle size</span></p>
-<p><a href="https://www.maaco.com/" target="_blank" rel="noopener">Maaco: paint service packages Basic</a> <span class="ref-note">Preferred, and Premium</span></p>
-</div>
 
 ## Compare with other car projects
 
