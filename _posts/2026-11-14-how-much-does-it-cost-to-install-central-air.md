@@ -203,9 +203,9 @@ schema: |
 
 ## SEER2 minimums, refrigerant, and the $5,000 rule
 
-<p>Since January 2023 the federal minimum is 13.4 SEER2 in the North and 14.3 SEER2 in the Southeast and Southwest for systems under 45,000 BTU, per the US Department of Energy. New systems use R-454B or R-32 refrigerant, and the indoor coil is replaced with the condenser because the coil must match the new refrigerant and the new SEER2 rating.</p>
+<p>Since January 2023 the federal minimum is 13.4 SEER2 in the North and 14.3 SEER2 in the Southeast and Southwest for systems under 45,000 BTU, per the <a href="https://www1.eere.energy.gov/buildings/appliance_standards/pdfs/2023_CAC_Standards_FAQ_10-5-2022_Final.pdf" target="_blank" rel="noopener">US Department of Energy</a>. New systems use R-454B or R-32 refrigerant, and the indoor coil is replaced with the condenser because the coil must match the new refrigerant and the new SEER2 rating.</p>
 <p>Use the $5,000 rule before you pay for a repair, per iBuyer: multiply the age of the system in years by the cost of the repair, and replace it if the answer is over $5,000. Worked math: 12 years x $500 repair = $6,000, which is over $5,000, so replace. The same $500 repair on a 5 year old system gives 5 x $500 = $2,500, so repair it.</p>
-<p>Do not count on the federal 25C tax credit: it ended December 31, 2025, under Public Law 119-21, per the IRS. Check state and utility rebates instead.</p>
+<p>Do not count on the federal 25C tax credit: it ended December 31, 2025, under Public Law 119-21, per the <a href="https://www.irs.gov/newsroom/faqs-for-modification-of-sections-25c-25d-25e-30c-30d-45l-45w-and-179d-under-public-law-119-21-139-stat-72-july-4-2025-commonly-known-as-the-one-big-beautiful-bill-obbb" target="_blank" rel="noopener">IRS</a>. Check state and utility rebates instead.</p>
 
 <aside class="pull-quote">
 <p class="pull-quote-label">Money-saving tip</p>
@@ -390,20 +390,6 @@ An older home may need a panel upgrade or a new circuit for the outdoor unit. Th
 <details class="faq"><summary>How much does it cost to install central air with new ductwork?</summary><p>With new ductwork, the calculator prices the job at $7,500 to $16,000, against $5,200 to $9,500 for a typical 2.5 ton install on good existing ducts. A home with no ducts needs a full duct install on top of the standard range, so ask each installer to list ductwork as its own line.</p></details>
 <details class="faq"><summary>What size central air unit do I need for a 2,000 sq ft home?</summary><p>A 2,000 sq ft home needs a 3.5 ton system, at $7,000 to $12,000 for a full install. That is a rough guide from home size only, and a pro should confirm it with a Manual J load calculation, which looks at insulation, windows, and local climate.</p></details>
 <details class="faq"><summary>Does central air add value to a home?</summary><p>Central air helps a home sell in hot climates, where buyers expect it, and it matters at inspection and at sale. It does not add a fixed dollar premium to a home value, so treat it as a comfort and saleability upgrade, not as an investment with a set return.</p></details>
-
-## References
-
-<p>Our estimates use public US cost data as a guide. Labor cost context comes from the US Bureau of Labor Statistics, housing cost context from HUD, remodeling trends from Harvard JCHS, and material prices from Home Depot and Lowes. AC prices in this guide also use Angi and iBuyer. Efficiency minimums come from the US Department of Energy, and the 25C tax credit end date comes from the IRS. All prices on this page are sample estimated USA ranges, not quotes.</p>
-<div class="refs">
-<p><a href="https://www.bls.gov/" target="_blank" rel="noopener">US Bureau of Labor Statistics: labor cost data</a></p>
-<p><a href="https://www.hud.gov/" target="_blank" rel="noopener">HUD: housing cost data</a></p>
-<p><a href="https://www.jchs.harvard.edu/" target="_blank" rel="noopener">Harvard JCHS: household and remodeling cost research</a></p>
-<p><a href="https://www.homedepot.com/" target="_blank" rel="noopener">Home Depot: central air equipment prices</a></p>
-<p><a href="https://www.lowes.com/" target="_blank" rel="noopener">Lowes: central air equipment prices</a></p>
-<p><a href="https://www.angi.com/articles/how-much-does-installing-new-ac-cost.htm" target="_blank" rel="noopener">Angi: central AC installation cost</a> <span class="ref-note">updated October 22, 2026</span></p>
-<p><a href="https://www.irs.gov/newsroom/faqs-for-modification-of-sections-25c-25d-25e-30c-30d-45l-45w-and-179d-under-public-law-119-21-139-stat-72-july-4-2025-commonly-known-as-the-one-big-beautiful-bill-obbb" target="_blank" rel="noopener">IRS: 25C credit termination under Public Law 119-21</a></p>
-<p><a href="https://www1.eere.energy.gov/buildings/appliance_standards/pdfs/2023_CAC_Standards_FAQ_10-5-2022_Final.pdf" target="_blank" rel="noopener">US Department of Energy: 2023 central air conditioner SEER2 standards</a></p>
-</div>
 
 ## Related links
 
