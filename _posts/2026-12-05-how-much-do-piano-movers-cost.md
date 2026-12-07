@@ -106,7 +106,7 @@ schema: |
 ---
 
 <div class="answer">
-<p><strong>Direct answer:</strong> Moving a piano professionally costs $400 on average nationally, and most homeowners spend $200 to $1,000, per Angi. A local upright piano move costs $300 to $600. Use the <a href="{{ '/movers-cost-calculator/' | relative_url }}">Movers Cost Calculator</a> to price your own move.</p>
+<p><strong>Direct answer:</strong> Moving a piano professionally costs $400 on average nationally, and most homeowners spend $200 to $1,000, per <a href="https://www.angi.com/articles/piano-moving-cost.htm" target="_blank" rel="noopener">Angi</a>. A local upright piano move costs $300 to $600. Use the <a href="{{ '/movers-cost-calculator/' | relative_url }}">Movers Cost Calculator</a> to price your own move.</p>
 <p class="note">All prices on this page are sample estimated USA ranges, not quotes. Your real price depends on the piano type, the stairs, the distance, and the mover.</p>
 </div>
 
@@ -116,7 +116,7 @@ schema: |
 <li>A professional piano move averages $400, with most jobs $200 to $1,000, per Angi.</li>
 <li>A local upright move costs $300 to $600, and a local grand costs $500 to $1,200.</li>
 <li>Stairs add $40 to $100 per flight at both ends of the move.</li>
-<li>A long-distance move runs $1.50 to $3 per mile, per Angi, or $450 to $2,300 total, per HomeGuide.</li>
+<li>A long-distance move runs $1.50 to $3 per mile, per Angi, or $450 to $2,300 total, per <a href="https://homeguide.com/costs/piano-moving-cost" target="_blank" rel="noopener">HomeGuide</a>.</li>
 <li>Budget $100 to $200 for tuning within a few weeks after the move.</li>
 </ul>
 </div>
@@ -210,7 +210,7 @@ schema: |
 
 <p>Long-distance piano moves also take longer. A consolidated load, where your piano shares a truck with other freight, costs less but can take 2 to 4 weeks for delivery. A dedicated run costs more and arrives in days. Ask which one the quote covers, because the price difference is large and the delivery window matters if the piano is needed for lessons or a performance.</p>
 
-<p>For an interstate move, the FMCSA 110 percent rule applies: on a non-binding estimate the mover cannot demand more than 110 percent of the estimate at delivery, under 49 CFR 375.405. Get the estimate in writing and check whether it is binding, non-binding, or not-to-exceed before the truck leaves.</p>
+<p>For an interstate move, the <a href="https://www.fmcsa.dot.gov" target="_blank" rel="noopener">FMCSA</a> 110 percent rule applies: on a non-binding estimate the mover cannot demand more than 110 percent of the estimate at delivery, under 49 CFR 375.405. Get the estimate in writing and check whether it is binding, non-binding, or not-to-exceed before the truck leaves.</p>
 
 ## Stairs, tight spaces, and access
 
@@ -250,7 +250,7 @@ schema: |
 
 ## Piano as part of a household move
 
-<p>Most pianos move as one item inside a bigger household move, and the piano is priced apart from the main move. This Old House puts the piano add-on at $150 to $350 on top of standard moving fees, with concert grands costing more. Our own movers guide lists the same current Angi range of $200 to $1,000, so the figures agree.</p>
+<p>Most pianos move as one item inside a bigger household move, and the piano is priced apart from the main move. <a href="https://www.thisoldhouse.com/moving/best-piano-movers" target="_blank" rel="noopener">This Old House</a> puts the piano add-on at $150 to $350 on top of standard moving fees, with concert grands costing more. Our own movers guide lists the same current Angi range of $200 to $1,000, so the figures agree.</p>
 
 <p>Read <a href="{{ '/blog/how-much-do-movers-cost/' | relative_url }}">how much do movers cost</a> for the full method behind the main move, including the weight math, the hourly rates, and the 110 percent rule. If the move is a 1 bedroom apartment with a piano in it, read <a href="{{ '/blog/how-much-do-movers-cost-for-a-1-bedroom-apartment/' | relative_url }}">how much do movers cost for a 1 bedroom apartment</a> for the apartment prices, and add the piano as its own line item on top of that quote. In every case, ask for the piano as its own line item on the written quote, so the piano price and the household price can be compared separately.</p>
 
@@ -343,17 +343,6 @@ schema: |
 <details class="faq"><summary>How much does it cost to move a piano long distance?</summary><p>Angi prices long-distance piano moves at $1.50 to $3 per mile. HomeGuide puts a long-distance move at $450 to $2,300 total, with an upright at $400 to $1,200 and a grand at $650 to $2,200.</p></details>
 <details class="faq"><summary>Should I hire a piano specialist or a general mover?</summary><p>Hire a piano specialist for a grand piano, stairs, or a valuable instrument. A general mover can handle a digital or spinet piano on a local move with easy access, but ask whether the crew has piano equipment and experience.</p></details>
 <details class="faq"><summary>Do I need to tune my piano after moving it?</summary><p>Yes. Tuning costs $100 to $200 and should be scheduled within a few weeks of the move, per Angi and HomeGuide. The piano needs time to settle into the new temperature and humidity first.</p></details>
-
-## References
-
-<p>Headline piano prices in this guide come from Angi, updated October 14, 2026, with HomeGuide as the second source. Sample typical prices come from the site calculator. All prices are sample estimated USA ranges, not quotes.</p>
-<div class="refs">
-<p><a href="https://www.angi.com/articles/piano-moving-cost.htm" target="_blank" rel="noopener">Angi: how much does it cost to move a piano</a> <span class="ref-note">updated October 14, 2026</span></p>
-<p><a href="https://homeguide.com/costs/piano-moving-cost" target="_blank" rel="noopener">HomeGuide: 2026 piano moving costs</a> <span class="ref-note">local and long distance, updated April 5, 2023</span></p>
-<p><a href="https://www.thisoldhouse.com/moving/best-piano-movers" target="_blank" rel="noopener">This Old House: best piano movers 2026</a> <span class="ref-note">piano add-on $150 to $350, updated November 11, 2026</span></p>
-<p><a href="https://www.homeadvisor.com/cost/storage-and-organization/move-furniture/" target="_blank" rel="noopener">HomeAdvisor: furniture moving cost</a> <span class="ref-note">specialty items and room-to-room piano prices</span></p>
-<p><a href="https://www.fmcsa.dot.gov" target="_blank" rel="noopener">FMCSA: 110 percent rule</a> <span class="ref-note">49 CFR 375.405</span></p>
-</div>
 
 ## Compare with other moving projects
 
