@@ -24,8 +24,10 @@ schema: |
         "description": "How much does it cost to remove a car wrap? A typical car costs $500 to $1,500. See prices by vehicle size and wrap age, DIY vs pro, and lease return tips.",
         "image": "https://howmuchdoesitcostusa.com/assets/images/blog/car-wrap-removal-cost/car-wrap-removal-cost-feature.webp",
         "author": {
-          "@type": "Organization",
-          "name": "How Much Does It Cost USA"
+          "@type": "Person",
+          "name": "Daniel Carter",
+          "jobTitle": "Cost Researcher",
+          "url": "https://howmuchdoesitcostusa.com/about/"
         },
         "publisher": {
           "@type": "Organization",
