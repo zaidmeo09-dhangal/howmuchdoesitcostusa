@@ -127,7 +127,7 @@ schema: |
 
 ## Studio apartment moving cost by distance
 
-<p>Distance sets the price more than anything else for a studio move. A local move is priced by the hour, while a long-distance move is priced by distance and weight. The table below shows our sample prices by distance band next to the Angi ranges and the Angi Seattle studio figures. Neither Angi nor <a href="https://www.thisoldhouse.com/moving/moving-costs" target="_blank" rel="noopener">This Old House</a> publishes a dedicated studio price page, so the Angi column uses the closest published bands.</p>
+<p>Distance sets the price more than anything else for a studio move. A local move is priced by the hour, while a long-distance move is priced by distance and weight. The table below shows our sample prices by distance band next to the Angi ranges and the <a href="https://www.angi.com/articles/how-much-does-it-cost-hire-movers/wa/seattle" target="_blank" rel="noopener">Angi Seattle studio figures</a>. Neither Angi nor <a href="https://www.thisoldhouse.com/moving/moving-costs" target="_blank" rel="noopener">This Old House</a> publishes a dedicated studio price page, so the Angi column uses the closest published bands.</p>
 
 <p class="table-hint">Swipe to see the price by distance &rarr;</p>
   <div class="table-wrap">
@@ -188,7 +188,7 @@ schema: |
 
 ## Full-service movers vs container vs rental truck
 
-<p>A studio is small enough that the choice of method changes the price by hundreds, not thousands, but the choice still matters. Full-service movers do everything: they load, drive, and unload. A container is dropped off, you load it yourself, and the company drives it. A rental truck is cheapest in cash and costs the most in time and effort: you load, drive, and unload, and you pay fuel, tolls, and parking on top of the rental. The table below uses the Angi out-of-state method figures for long-distance moves and the This Old House Boston quotes for the container.</p>
+<p>A studio is small enough that the choice of method changes the price by hundreds, not thousands, but the choice still matters. Full-service movers do everything: they load, drive, and unload. A container is dropped off, you load it yourself, and the company drives it. A rental truck is cheapest in cash and costs the most in time and effort: you load, drive, and unload, and you pay fuel, tolls, and parking on top of the rental. The table below uses the <a href="https://www.angi.com/articles/move-out-state-cost.htm" target="_blank" rel="noopener">Angi out-of-state method figures</a> for long-distance moves and the This Old House Boston quotes for the container.</p>
 
 <p class="table-hint">Swipe to compare the three methods &rarr;</p>
   <div class="table-wrap">
@@ -199,7 +199,7 @@ schema: |
 </thead>
 <tbody>
 <tr><td>Full-service movers</td><td>$750 typical, $510 to $990</td><td>$2,250 typical over 500 miles; Angi $2,700 to $10,000 for moves over 100 miles</td><td>People who want the least work; the crew loads, drives, and unloads</td></tr>
-<tr><td>Moving container</td><td>One 16-foot unit; closest published figure is the This Old House 1-bedroom Boston PACK-RAT at $635.98</td><td>Angi pod around $3,000</td><td>People who can load themselves and want a flexible date</td></tr>
+<tr><td>Moving container</td><td>One 16-foot unit; closest published figure is the <a href="https://www.thisoldhouse.com/moving/cost-to-move-a-one-bedroom-house" target="_blank" rel="noopener">This Old House 1-bedroom Boston</a> PACK-RAT at $635.98</td><td>Angi pod around $3,000</td><td>People who can load themselves and want a flexible date</td></tr>
 <tr><td>Rental truck</td><td>$20 to $30 a day for a 10 to 12 foot truck plus $0.99 a mile, per Angi</td><td>Angi truck $300 to $5,000 for moves over 50 miles</td><td>People who want the lowest cash cost and can drive</td></tr>
 </tbody>
 </table>
