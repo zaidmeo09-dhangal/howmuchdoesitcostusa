@@ -22,8 +22,10 @@ schema: |
         "headline": "How Much Does a Fence Cost? Prices by Material and Size",
         "description": "How much does a fence cost in the USA? Compare wood, vinyl, and chain link prices by fence length, and see what drives the total cost up or down.",
         "author": {
-          "@type": "Organization",
-          "name": "How Much Does It Cost USA"
+          "@type": "Person",
+          "name": "Daniel Carter",
+          "jobTitle": "Cost Researcher",
+          "url": "https://howmuchdoesitcostusa.com/about/"
         },
         "publisher": {
           "@type": "Organization",
