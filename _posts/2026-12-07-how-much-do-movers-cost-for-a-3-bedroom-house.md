@@ -106,7 +106,7 @@ schema: |
 ---
 
 <div class="answer">
-<p><strong>Direct answer:</strong> Moving a 3 bedroom house locally costs about $1,750 typical, with a sample range of $1,190 to $2,310. A long-distance move of 100 to 500 miles costs about $3,675. Angi puts a local 3-bedroom move at $900 to $2,000, with a national average of $1,694 for all moves. Use the <a href="{{ '/movers-cost-calculator/' | relative_url }}">Movers Cost Calculator</a> to price your own move.</p>
+<p><strong>Direct answer:</strong> Moving a 3 bedroom house locally costs about $1,750 typical, with a sample range of $1,190 to $2,310. A long-distance move of 100 to 500 miles costs about $3,675. <a href="https://www.angi.com/articles/how-much-does-it-cost-hire-movers.htm" target="_blank" rel="noopener">Angi</a> puts a local 3-bedroom move at $900 to $2,000, with a national average of $1,694 for all moves. Use the <a href="{{ '/movers-cost-calculator/' | relative_url }}">Movers Cost Calculator</a> to price your own move.</p>
 <p class="note">All prices on this page are sample estimated USA ranges, not quotes. Your real price depends on your distance, the crew size and hours, access at both homes, and the extras you add.</p>
 </div>
 
@@ -127,7 +127,7 @@ schema: |
 
 ## 3 bedroom house moving cost by distance
 
-<p>Distance sets the price more than anything else for a 3-bedroom move. A local move is priced by the hour, while a long-distance move is priced by distance and weight. The table below shows our sample prices by distance band next to the Angi ranges for 3 to 5 bedrooms and the This Old House Boston quotes.</p>
+<p>Distance sets the price more than anything else for a 3-bedroom move. A local move is priced by the hour, while a long-distance move is priced by distance and weight. The table below shows our sample prices by distance band next to the Angi ranges for 3 to 5 bedrooms and the <a href="https://www.thisoldhouse.com/moving/cost-to-move-a-three-bedroom-house" target="_blank" rel="noopener">This Old House</a> Boston quotes.</p>
 
 <p class="table-hint">Swipe to see the price by distance &rarr;</p>
   <div class="table-wrap">
@@ -261,7 +261,7 @@ schema: |
 <ol class="steps">
 <li><strong>Get 3 written quotes for the same job.</strong> Give each mover the same home size, the same stairs at both ends, and the same distance, so the quotes are easy to compare. A quote that leaves out the stairs is not cheaper, it is incomplete.</li>
 <li><strong>Check what the quote covers.</strong> The quote should name the crew size, the truck, the padding and dollies, and the basic cover. Packing, storage, specialty items, and full-value protection are usually separate lines, so ask for each one by name.</li>
-<li><strong>Check the estimate type.</strong> On an interstate move, check whether the estimate is binding, non-binding, or not-to-exceed. Under the FMCSA 110 percent rule, a non-binding estimate cannot grow by more than 10 percent at delivery.</li>
+<li><strong>Check the estimate type.</strong> On an interstate move, check whether the estimate is binding, non-binding, or not-to-exceed. Under the <a href="https://www.fmcsa.dot.gov" target="_blank" rel="noopener">FMCSA</a> 110 percent rule, a non-binding estimate cannot grow by more than 10 percent at delivery.</li>
 <li><strong>Ask whether the company is a carrier or a broker.</strong> A carrier owns the trucks and employs the crew. A broker takes your booking and passes the job to a carrier, which can mean the crew, the truck, and the service on the day are not the ones you spoke to when you booked. Get the answer in writing, with the estimate type, the crew size, and what is included, before you sign.</li>
 <li><strong>Start early.</strong> Book 4 to 6 weeks ahead for most moves, and 8 weeks ahead in summer. This Old House puts the planning start at 8 weeks out with a full inventory, then boxes and quotes at 6 weeks, and confirmation and utilities at 4 weeks. Summer weekends fill first, so early booking usually means a better price and a better crew.</li>
 <li><strong>Confirm the details the day before.</strong> Check the date, the arrival time, the crew size, the payment method, and your new address, so nothing is left to guess on moving day. Pack a moving bag the night before with the contract, the estimate, and your identification, and keep it with you.</li>
@@ -294,15 +294,6 @@ schema: |
 <details class="faq"><summary>Should I tip movers for a 3 bedroom house?</summary><p>Tipping is not required. Angi suggests 10% to 20% of the final bill, which is $175 to $350 on a $1,750 move. At $4 to $5 per hour per mover, 3 movers over 8 hours is $96 to $120.</p></details>
 <details class="faq"><summary>Is it cheaper to hire movers or rent a truck for a 3 bedroom house?</summary><p>Yes, a truck is cheaper in cash. This Old House Boston quotes put a local full-service move at $1,250 to $1,700 against $234 for a truck rental plus fuel, and a container at $736 to $1,104. The movers do all the work, which is what the extra money buys.</p></details>
 <details class="faq"><summary>How much does it cost to move a 3 bedroom house with a piano?</summary><p>A piano costs $200 to $1,000 to move, per the current Angi piano page, with an average of $400. This Old House puts the piano add-on at $150 to $350 on top of standard moving fees. Get the piano as its own line item on the quote.</p></details>
-
-## References
-
-<p>Headline moving prices in this guide come from Angi, updated September 17, 2026, with This Old House as the second source. Sample typical prices come from the site calculator. All prices are sample estimated USA ranges, not quotes.</p>
-<div class="refs">
-<p><a href="https://www.angi.com/articles/how-much-does-it-cost-hire-movers.htm" target="_blank" rel="noopener">Angi: how much do movers cost</a> <span class="ref-note">updated September 17, 2026</span></p>
-<p><a href="https://www.thisoldhouse.com/moving/cost-to-move-a-three-bedroom-house" target="_blank" rel="noopener">This Old House: the cost to move a three-bedroom house 2026</a> <span class="ref-note">updated November 11, 2026</span></p>
-<p><a href="https://www.fmcsa.dot.gov" target="_blank" rel="noopener">FMCSA: 110 percent rule</a> <span class="ref-note">49 CFR 375.405</span></p>
-</div>
 
 ## Compare with other moving projects
 
