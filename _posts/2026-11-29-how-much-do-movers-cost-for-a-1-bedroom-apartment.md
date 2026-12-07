@@ -127,7 +127,7 @@ schema: |
 
 ## 1 bedroom apartment moving cost by distance
 
-<p>Distance sets the price model. A local move is priced by the hour, while a long-distance move is priced by distance and weight. The table below shows our sample typical price next to the ranges <a href="https://www.angi.com/articles/cost-to-move-1-bedroom-apartment.htm" target="_blank" rel="noopener">Angi</a> publishes for a 1 bedroom apartment.</p>
+<p>Distance sets the price model. A local move is priced by the hour, while a long-distance move is priced by distance and weight. The table below shows our sample typical price next to the ranges Angi publishes for a 1 bedroom apartment.</p>
 
 <p class="table-hint">Swipe to see the Angi range &rarr;</p>
   <div class="table-wrap">
@@ -152,7 +152,7 @@ schema: |
 
 ## How much do movers cost per hour for a 1 bedroom apartment?
 
-<p>Local movers sell time. The hourly rate covers the crew and the truck, and your bill is that rate multiplied by the hours from the start of the job to the finish. Two different framings appear in the sources, so keep them apart. Our sample rate is $80 to $120 per hour for 2 movers and a truck, with most local moves having a minimum of 2 to 3 hours. <a href="https://www.angi.com/articles/how-much-does-it-cost-hire-movers.htm" target="_blank" rel="noopener">Angi</a> lists 2 movers at $60 to $200 per hour on its general movers page, and about $80 per hour per mover on its 1-bedroom page. A per-mover rate has to be multiplied by the crew size: 2 movers at $80 per hour each is $160 per hour for the crew, before the truck.</p>
+<p>Local movers sell time. The hourly rate covers the crew and the truck, and your bill is that rate multiplied by the hours from the start of the job to the finish. Two different framings appear in the sources, so keep them apart. Our sample rate is $80 to $120 per hour for 2 movers and a truck, with most local moves having a minimum of 2 to 3 hours. Angi lists 2 movers at $60 to $200 per hour on its general movers page, and about $80 per hour per mover on its 1-bedroom page. A per-mover rate has to be multiplied by the crew size: 2 movers at $80 per hour each is $160 per hour for the crew, before the truck.</p>
 
 <p>A 1 bedroom apartment generally needs 2 movers working 3 to 5 hours on site, per Angi. Here is the hourly math at the middle of our sample rate. At $100 per hour, 2 movers for 4 hours is $400 of crew time: 4 times $100 is $400. At the ends of the sample range, 4 hours is $320 at $80 per hour and $480 at $120 per hour. A 3-hour minimum is $240 to $360 for the crew and truck: 3 times $80 is $240, and 3 times $120 is $360.</p>
 
@@ -160,7 +160,7 @@ schema: |
 
 ## What a 1 bedroom apartment weighs, and why it matters
 
-<p>A 1 bedroom apartment holds less than a house, but it still fills a truck. A typical load is a bed and mattress, a dresser and nightstands, a sofa and coffee table, a TV and its stand, a small dining set, and the boxes from the kitchen, closet, and shelves. <a href="https://www.angi.com/articles/cost-to-move-1-bedroom-apartment.htm" target="_blank" rel="noopener">Angi</a> puts a 1 bedroom apartment at 1,800 to 3,500 pounds. Its general movers page lists a 1-bedroom load at 2,000 pounds, inside that same range.</p>
+<p>A 1 bedroom apartment holds less than a house, but it still fills a truck. A typical load is a bed and mattress, a dresser and nightstands, a sofa and coffee table, a TV and its stand, a small dining set, and the boxes from the kitchen, closet, and shelves. Angi puts a 1 bedroom apartment at 1,800 to 3,500 pounds. Its general movers page lists a 1-bedroom load at 2,000 pounds, inside that same range.</p>
 
 <p>Weight matters because long-distance movers price by weight as well as distance, at $0.50 to $0.80 per pound, per Angi. Use the weight to check a long-distance quote. A 2,500 pound load, the middle of the Angi range, costs $1,250 at $0.50 per pound and $2,000 at $0.80 per pound: 2,500 times $0.50 is $1,250, and 2,500 times $0.80 is $2,000. That matches Angi base cost of $900 to $2,800 before add-ons: 1,800 pounds at $0.50 is $900, and 3,500 pounds at $0.80 is $2,800. If the weight on the quote looks high for a 1 bedroom apartment, ask the mover how it was weighed, because the weight is what sets the final price on a weight-based move.</p>
 
@@ -197,7 +197,7 @@ schema: |
 
 ### Access at both homes
 
-<p>Apartments add access costs that houses often do not. Stairs, a long walk from the truck to the door, and no elevator all add time and labor. <a href="https://www.thisoldhouse.com/moving/cost-to-move-a-one-bedroom-house" target="_blank" rel="noopener">This Old House</a> notes that movers typically add a fee for carries of more than 75 feet between the truck and your home, and that a third or fourth floor walk-up adds fees on a 1-bedroom move. <a href="https://www.angi.com/articles/how-much-does-it-cost-hire-movers.htm" target="_blank" rel="noopener">Angi</a> puts difficult access at $200 to $500 extra, and a parking permit at $10 to $80. Tell each mover about stairs, narrow halls, elevator bookings, and parking limits at both homes before you accept a quote, so the price covers the real job.</p>
+<p>Apartments add access costs that houses often do not. Stairs, a long walk from the truck to the door, and no elevator all add time and labor. This Old House notes that movers typically add a fee for carries of more than 75 feet between the truck and your home, and that a third or fourth floor walk-up adds fees on a 1-bedroom move. Angi puts difficult access at $200 to $500 extra, and a parking permit at $10 to $80. Tell each mover about stairs, narrow halls, elevator bookings, and parking limits at both homes before you accept a quote, so the price covers the real job.</p>
 
 <figure><img src="/assets/images/blog/movers-1-bedroom-apartment-cost/woman-box-stairs.webp" alt="A woman carrying a moving box down the stairs of a brick apartment building" width="1200" height="800" loading="lazy"></figure>
 
@@ -207,7 +207,7 @@ schema: |
 
 ### Packing and specialty items
 
-<p>Packing is the most requested add-on: <a href="https://www.thisoldhouse.com/moving/cost-to-move-a-one-bedroom-house" target="_blank" rel="noopener">This Old House</a> reports that 34% of respondents in its 2025 moving survey bought packing services, followed by packing supplies at 30% and unpacking at 21%. <a href="https://www.angi.com/articles/cost-to-move-1-bedroom-apartment.htm" target="_blank" rel="noopener">Angi</a> puts professional packing for a 1-bedroom move at $200 to $400 for a local move and about $1,000 for a long-distance move, and packing supplies at about $150 if you pack yourself. Specialty items are priced on top: a piano costs $200 to $1,000, a pool table $375 to $1,500, and a car $1,000 to $2,000, per Angi. Storage between homes costs $20 to $450 per month, per Angi.</p>
+<p>Packing is the most requested add-on: This Old House reports that 34% of respondents in its 2025 moving survey bought packing services, followed by packing supplies at 30% and unpacking at 21%. Angi puts professional packing for a 1-bedroom move at $200 to $400 for a local move and about $1,000 for a long-distance move, and packing supplies at about $150 if you pack yourself. Specialty items are priced on top: a piano costs $200 to $1,000, a pool table $375 to $1,500, and a car $1,000 to $2,000, per Angi. Storage between homes costs $20 to $450 per month, per Angi.</p>
 
 ## What is included and what is not included
 
@@ -237,11 +237,11 @@ schema: |
 
 ## Packing, insurance, and tipping
 
-<p>Packing is where a 1-bedroom move budget usually grows. A pro packing service for a 1-bedroom move costs $200 to $400 on a local move and about $1,000 on a long-distance move, per <a href="https://www.angi.com/articles/cost-to-move-1-bedroom-apartment.htm" target="_blank" rel="noopener">Angi</a>, and packing yourself saves $200 to $1,000 in packing fees. If you pack yourself, budget about $150 for boxes, tape, and packing paper. A local 1-bedroom move can usually be packed and moved on the same day, per This Old House, while a long-distance move usually needs the packing done ahead of moving day.</p>
+<p>Packing is where a 1-bedroom move budget usually grows. A pro packing service for a 1-bedroom move costs $200 to $400 on a local move and about $1,000 on a long-distance move, per Angi, and packing yourself saves $200 to $1,000 in packing fees. If you pack yourself, budget about $150 for boxes, tape, and packing paper. A local 1-bedroom move can usually be packed and moved on the same day, per This Old House, while a long-distance move usually needs the packing done ahead of moving day.</p>
 
 <p>Every interstate mover must offer released value coverage, and most also sell full-value protection. Released value is included in the basic price and pays $0.60 per pound per item, so a 100 pound item pays $60. Full-value protection costs about 1% of the declared value, per Angi, and the broad movers guide puts it at 1% to 2%: $50,000 of cover costs about $500 at 1% and about $1,000 at 2%. Full-value protection pays repair, replacement, or cash value. Check which cover is on your quote before you sign, because released value pays very little on a light, valuable item.</p>
 
-<p>Tipping is not required, but it is customary for good service. <a href="https://www.angi.com/articles/cost-to-move-1-bedroom-apartment.htm" target="_blank" rel="noopener">Angi</a> suggests $4 to $5 per hour per mover for a local move: 2 movers over 4 hours is $32 to $40 at that rate (2 times 4 times $4 is $32, and 2 times 4 times $5 is $40). Its general movers page suggests 10% to 20% of the final bill instead. On a $950 move, 10% is $95. The two framings give different numbers, so pick one, tell the crew, and check the quote first, because tips are not included in a standard quote.</p>
+<p>Tipping is not required, but it is customary for good service. Angi suggests $4 to $5 per hour per mover for a local move: 2 movers over 4 hours is $32 to $40 at that rate (2 times 4 times $4 is $32, and 2 times 4 times $5 is $40). Its general movers page suggests 10% to 20% of the final bill instead. On a $950 move, 10% is $95. The two framings give different numbers, so pick one, tell the crew, and check the quote first, because tips are not included in a standard quote.</p>
 
 <aside class="pull-quote">
 <p class="pull-quote-label">Money-saving tip</p>
@@ -259,7 +259,7 @@ schema: |
 <li><strong>Confirm the details the day before.</strong> Check the date, arrival time, crew size, payment method, and your new address, so nothing is left to guess on moving day.</li>
 </ol>
 
-<p>Read the estimate line by line before you sign. <a href="https://www.thisoldhouse.com/moving/cost-to-move-a-one-bedroom-house" target="_blank" rel="noopener">This Old House</a> reports that 89% of respondents in its 2025 moving survey said their final total matched their quoted rate, while about 11% paid more than expected, with the most common overages at $200, $500, and $1,000 above the original quote. A quote that leaves out packing, stairs, or a specialty item is not cheaper, it is incomplete.</p>
+<p>Read the estimate line by line before you sign. This Old House reports that 89% of respondents in its 2025 moving survey said their final total matched their quoted rate, while about 11% paid more than expected, with the most common overages at $200, $500, and $1,000 above the original quote. A quote that leaves out packing, stairs, or a specialty item is not cheaper, it is incomplete.</p>
 
 ## How to save money on a 1 bedroom move
 
@@ -286,16 +286,6 @@ schema: |
 <details class="faq"><summary>Should I tip movers for a 1 bedroom apartment?</summary><p>Tipping is not required. Angi suggests $4 to $5 per hour per mover for a local move, which is $32 to $40 for 2 movers over 4 hours. A 10% tip on a $950 move is $95.</p></details>
 <details class="faq"><summary>Is it cheaper to hire movers or rent a truck for a 1 bedroom apartment?</summary><p>A rental truck is cheaper in cash and movers do the work. This Old House quotes for a local 1-bedroom move in Boston put a Penske truck rental at $211 before fuel, a moving container at $635.98, and full-service movers at $900 to $1,924.</p></details>
 <details class="faq"><summary>Do movers charge extra for stairs in an apartment?</summary><p>Many movers do charge extra for stairs, long carries, and no elevator access. This Old House notes a fee for carries of more than 75 feet, and Angi puts difficult access at $200 to $500 extra. Tell each mover about stairs, elevators, and parking limits before you accept a quote.</p></details>
-
-## References
-
-<p>Headline price ranges in this guide come from Angi and This Old House, checked live on November 29, 2026. Sample typical prices come from the site calculator. All prices are sample estimated USA ranges, not quotes.</p>
-<div class="refs">
-<p><a href="https://www.angi.com/articles/cost-to-move-1-bedroom-apartment.htm" target="_blank" rel="noopener">Angi: 1 bedroom apartment moving cost</a> <span class="ref-note">local and long-distance, weight, packing, tipping</span></p>
-<p><a href="https://www.angi.com/articles/how-much-does-it-cost-hire-movers.htm" target="_blank" rel="noopener">Angi: movers cost</a> <span class="ref-note">hourly rates, access, storage, permits, truck rental</span></p>
-<p><a href="https://www.thisoldhouse.com/moving/cost-to-move-a-one-bedroom-house" target="_blank" rel="noopener">This Old House: 1-bedroom move quotes for Boston local and Boston to Atlanta</a> <span class="ref-note">add-ons, survey</span></p>
-<p><a href="https://www.fmcsa.dot.gov" target="_blank" rel="noopener">FMCSA: federal mover rules</a> <span class="ref-note">including the 110 percent rule in 49 CFR 375.405</span></p>
-</div>
 
 ## Compare with other home projects
 
