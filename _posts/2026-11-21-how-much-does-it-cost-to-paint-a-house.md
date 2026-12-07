@@ -474,10 +474,10 @@ Two coats cost more than one and usually look better and last longer. A color ch
 
 <p>Painting prices on this page come from <a href="https://www.angi.com/articles/cost-paint-interior-and-exterior.htm" target="_blank" rel="noopener">Angi</a>. Labor cost context comes from the US Bureau of Labor Statistics, and paint and primer prices from Home Depot and Lowes. All prices on this page are sample estimated USA ranges, not quotes.</p>
 <div class="refs">
-<p><a href="https://www.angi.com/articles/cost-paint-interior-and-exterior.htm" target="_blank" rel="noopener">Angi</a> <span class="ref-note">interior and exterior painting cost</span></p>
-<p><a href="https://www.bls.gov/" target="_blank" rel="noopener">US Bureau of Labor Statistics</a> <span class="ref-note">labor cost data</span></p>
-<p><a href="https://www.homedepot.com/" target="_blank" rel="noopener">Home Depot</a> <span class="ref-note">paint and primer prices</span></p>
-<p><a href="https://www.lowes.com/" target="_blank" rel="noopener">Lowes</a> <span class="ref-note">paint and primer prices</span></p>
+<p><a href="https://www.angi.com/articles/cost-paint-interior-and-exterior.htm" target="_blank" rel="noopener">Angi: interior and exterior painting cost</a></p>
+<p><a href="https://www.bls.gov/" target="_blank" rel="noopener">US Bureau of Labor Statistics: labor cost data</a></p>
+<p><a href="https://www.homedepot.com/" target="_blank" rel="noopener">Home Depot: paint and primer prices</a></p>
+<p><a href="https://www.lowes.com/" target="_blank" rel="noopener">Lowes: paint and primer prices</a></p>
 </div>
 
 ## Other exterior costs
