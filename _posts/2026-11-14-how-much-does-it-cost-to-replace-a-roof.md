@@ -22,8 +22,10 @@ schema: |
         "headline": "How Much Does It Cost to Replace a Roof? Full Guide",
         "description": "How much does it cost to replace a roof? See prices by roof size and material, plus what is included and how to hire a good roofer near you.",
         "author": {
-          "@type": "Organization",
-          "name": "How Much Does It Cost USA"
+          "@type": "Person",
+          "name": "Daniel Carter",
+          "jobTitle": "Cost Researcher",
+          "url": "https://howmuchdoesitcostusa.com/about/"
         },
         "publisher": {
           "@type": "Organization",
