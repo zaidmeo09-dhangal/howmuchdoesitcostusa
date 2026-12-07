@@ -332,9 +332,9 @@ Pros work best in cool, low-wind weather, per Angi, so regions with harsh winter
 
 <p>Headline price ranges in this guide come from Angi, HomeAdvisor, and Fixr, checked live on November 27, 2026. All prices are sample estimated USA ranges, not quotes.</p>
 <div class="refs">
-<p><a href="https://www.angi.com/articles/cost-to-stain-a-fence.htm" target="_blank" rel="noopener">Angi</a> <span class="ref-note">fence staining cost, average and per linear foot</span></p>
-<p><a href="https://www.homeadvisor.com/cost/painting/paint-stain-fence/" target="_blank" rel="noopener">HomeAdvisor</a> <span class="ref-note">fence painting and staining cost by length and type</span></p>
-<p><a href="https://www.fixr.com/costs/paint-fence" target="_blank" rel="noopener">Fixr</a> <span class="ref-note">fence painting and staining cost per foot and per square foot</span></p>
+<p><a href="https://www.angi.com/articles/cost-to-stain-a-fence.htm" target="_blank" rel="noopener">Angi: fence staining cost</a> <span class="ref-note">average and per linear foot</span></p>
+<p><a href="https://www.homeadvisor.com/cost/painting/paint-stain-fence/" target="_blank" rel="noopener">HomeAdvisor: fence painting and staining cost by length and type</a></p>
+<p><a href="https://www.fixr.com/costs/paint-fence" target="_blank" rel="noopener">Fixr: fence painting and staining cost per foot and per square foot</a></p>
 </div>
 
 ## Compare with other home projects
