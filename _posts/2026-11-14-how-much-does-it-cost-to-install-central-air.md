@@ -395,14 +395,14 @@ An older home may need a panel upgrade or a new circuit for the outdoor unit. Th
 
 <p>Our estimates use public US cost data as a guide. Labor cost context comes from the US Bureau of Labor Statistics, housing cost context from HUD, remodeling trends from Harvard JCHS, and material prices from Home Depot and Lowes. AC prices in this guide also use Angi and iBuyer. Efficiency minimums come from the US Department of Energy, and the 25C tax credit end date comes from the IRS. All prices on this page are sample estimated USA ranges, not quotes.</p>
 <div class="refs">
-<p><a href="https://www.bls.gov/" target="_blank" rel="noopener">US Bureau of Labor Statistics</a> <span class="ref-note">labor cost data</span></p>
-<p><a href="https://www.hud.gov/" target="_blank" rel="noopener">HUD</a> <span class="ref-note">housing cost data</span></p>
-<p><a href="https://www.jchs.harvard.edu/" target="_blank" rel="noopener">Harvard JCHS</a> <span class="ref-note">household and remodeling cost research</span></p>
-<p><a href="https://www.homedepot.com/" target="_blank" rel="noopener">Home Depot</a> <span class="ref-note">central air equipment prices</span></p>
-<p><a href="https://www.lowes.com/" target="_blank" rel="noopener">Lowes</a> <span class="ref-note">central air equipment prices</span></p>
-<p><a href="https://www.angi.com/articles/how-much-does-installing-new-ac-cost.htm" target="_blank" rel="noopener">Angi</a> <span class="ref-note">central AC installation cost, updated October 22, 2026</span></p>
-<p><a href="https://www.irs.gov/newsroom/faqs-for-modification-of-sections-25c-25d-25e-30c-30d-45l-45w-and-179d-under-public-law-119-21-139-stat-72-july-4-2025-commonly-known-as-the-one-big-beautiful-bill-obbb" target="_blank" rel="noopener">IRS</a> <span class="ref-note">25C credit termination under Public Law 119-21</span></p>
-<p><a href="https://www1.eere.energy.gov/buildings/appliance_standards/pdfs/2023_CAC_Standards_FAQ_10-5-2022_Final.pdf" target="_blank" rel="noopener">US Department of Energy</a> <span class="ref-note">2023 central air conditioner SEER2 standards</span></p>
+<p><a href="https://www.bls.gov/" target="_blank" rel="noopener">US Bureau of Labor Statistics: labor cost data</a></p>
+<p><a href="https://www.hud.gov/" target="_blank" rel="noopener">HUD: housing cost data</a></p>
+<p><a href="https://www.jchs.harvard.edu/" target="_blank" rel="noopener">Harvard JCHS: household and remodeling cost research</a></p>
+<p><a href="https://www.homedepot.com/" target="_blank" rel="noopener">Home Depot: central air equipment prices</a></p>
+<p><a href="https://www.lowes.com/" target="_blank" rel="noopener">Lowes: central air equipment prices</a></p>
+<p><a href="https://www.angi.com/articles/how-much-does-installing-new-ac-cost.htm" target="_blank" rel="noopener">Angi: central AC installation cost</a> <span class="ref-note">updated October 22, 2026</span></p>
+<p><a href="https://www.irs.gov/newsroom/faqs-for-modification-of-sections-25c-25d-25e-30c-30d-45l-45w-and-179d-under-public-law-119-21-139-stat-72-july-4-2025-commonly-known-as-the-one-big-beautiful-bill-obbb" target="_blank" rel="noopener">IRS: 25C credit termination under Public Law 119-21</a></p>
+<p><a href="https://www1.eere.energy.gov/buildings/appliance_standards/pdfs/2023_CAC_Standards_FAQ_10-5-2022_Final.pdf" target="_blank" rel="noopener">US Department of Energy: 2023 central air conditioner SEER2 standards</a></p>
 </div>
 
 ## Related links
