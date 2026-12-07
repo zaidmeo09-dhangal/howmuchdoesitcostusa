@@ -22,8 +22,10 @@ schema: |
         "headline": "How Much Does It Cost to Paint a House? Full Price Guide",
         "description": "How much does it cost to paint a house in the USA? See exterior and interior prices by home size, what is included, and how to hire a painter.",
         "author": {
-          "@type": "Organization",
-          "name": "How Much Does It Cost USA"
+          "@type": "Person",
+          "name": "Daniel Carter",
+          "jobTitle": "Cost Researcher",
+          "url": "https://howmuchdoesitcostusa.com/about/"
         },
         "publisher": {
           "@type": "Organization",
