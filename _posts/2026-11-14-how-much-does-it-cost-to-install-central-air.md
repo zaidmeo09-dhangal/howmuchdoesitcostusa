@@ -22,8 +22,10 @@ schema: |
         "headline": "How Much Does It Cost to Install Central Air? Guide",
         "description": "How much does it cost to install central air? See the cost of installing a central air conditioning system by home size, system type, and SEER2 rating.",
         "author": {
-          "@type": "Organization",
-          "name": "How Much Does It Cost USA"
+          "@type": "Person",
+          "name": "Daniel Carter",
+          "jobTitle": "Cost Researcher",
+          "url": "https://howmuchdoesitcostusa.com/about/"
         },
         "publisher": {
           "@type": "Organization",
