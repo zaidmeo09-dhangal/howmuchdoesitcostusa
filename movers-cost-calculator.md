@@ -280,6 +280,8 @@ schema: |
 
   <p>For a 1 bedroom apartment, movers cost about $950 typical for a local move. Select 1 bedroom in the calculator above to see the low and high sample range for your distance. For the full breakdown, read <a href="{{ '/blog/how-much-do-movers-cost-for-a-1-bedroom-apartment/' | relative_url }}">how much do movers cost for a 1 bedroom apartment</a>.</p>
 
+  <p>For a 3-bedroom house, movers cost about $1,750 typical for a local move. Select 3 bedrooms in the calculator above to see the low and high sample range for your distance. For the full breakdown, read <a href="{{ '/blog/how-much-do-movers-cost-for-a-3-bedroom-house/' | relative_url }}">how much do movers cost for a 3 bedroom house</a>.</p>
+
   <div class="eyebrow"><span class="e-icon">&#10003;</span> Cost by distance</div>
   <h2>Average cost of movers by distance</h2>
   <p>Long distance ranges from <a href="https://www.angi.com/articles/how-much-does-it-cost-hire-movers.htm" target="_blank" rel="noopener">Angi</a>. Angi puts long distance moves at $2,700 to $10,000 and over, while FindMoversNow puts the long distance range at $1,300 to $9,500.</p>
