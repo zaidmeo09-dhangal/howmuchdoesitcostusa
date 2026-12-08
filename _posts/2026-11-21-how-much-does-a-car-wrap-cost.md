@@ -463,7 +463,3 @@ Shop labor rates vary by city and cost of living, the same way any skilled trade
 <details class="faq"><summary>How much does it cost to wrap a small car?</summary><p>A small car full wrap costs $1,800 to $2,800. A compact costs $2,800 typical on our calculator, against $3,500 for a sedan, $4,800 for an SUV, and $5,500 for a truck.</p></details>
 <details class="faq"><summary>How much does it cost to wrap a car yourself?</summary><p>Standard film costs $2.80 to $3.50 per sq ft, and a car needs about 255 sq ft of film, before tools, prep, and the days the job takes. A DIY wrap costs less in cash than a pro shop and far more in time and risk, and a bad DIY job can cost more to strip and redo than the pro price.</p></details>
 <details class="faq"><summary>Why do quotes for the same car differ?</summary><p>Labor rate, film brand, finish, disassembly, prep, and city all move a quote. One shop may remove mirrors, badges, and handles and wrap the edges, while another wraps around them. Ask each shop for an itemized quote that lists coverage, film brand and series, labor, and prep, then compare the same job.</p></details>
-
-## Related guides
-
-- [Car Wrap Cost Calculator](/car-wrap-cost-calculator/) - $2,500 to $5,500
