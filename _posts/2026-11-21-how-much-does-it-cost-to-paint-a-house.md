@@ -94,7 +94,7 @@ schema: |
             "name": "Interior or exterior, which costs more?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Exterior costs more per square foot. Exterior is $2.33 per sq ft of floor area and interior is $1.85 per sq ft, so a 1,800 sq ft home costs about $4,200 exterior and about $3,350 interior."
+              "text": "Exterior costs more per square foot. Exterior is $2.33 per sq ft of floor area and interior is $2.00 per sq ft, so a 1,800 sq ft home costs about $4,200 exterior and about $3,600 interior."
             }
           },
           {
@@ -110,7 +110,7 @@ schema: |
             "name": "How much does it cost to paint a house?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "A typical exterior paint job for a 1,800 sq ft home costs about $4,200, with a sample range of $2,800 to $6,800. The same home interior costs about $3,350 typical."
+              "text": "A typical exterior paint job for a 1,800 sq ft home costs about $4,200, with a sample range of $2,800 to $6,800. The same home interior costs about $3,600 typical."
             }
           },
           {
@@ -118,7 +118,7 @@ schema: |
             "name": "How much does it cost to paint a 1500 sq ft house interior?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "A 1500 sq ft house interior costs about $2,800 typical, from 1,500 times $1.85, which is $2,775, rounded to $2,800, with a sample range of about $1,870 to $4,530."
+              "text": "A 1500 sq ft house interior costs about $3,000 typical, from 1,500 times $2.00, which is $3,000, with a sample range of about $2,000 to $4,860."
             }
           },
           {
@@ -134,7 +134,7 @@ schema: |
             "name": "How much does it cost to paint a 2,000 sq ft house?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "A 2,000 sq ft home costs about $4,650 typical exterior, with a sample range of $3,100 to $7,530, and about $3,700 typical interior."
+              "text": "A 2,000 sq ft home costs about $4,650 typical exterior, with a sample range of $3,100 to $7,530, and about $4,000 typical interior."
             }
           },
           {
@@ -160,7 +160,7 @@ schema: |
 <p class="key-takeaways-title">Key Takeaways</p>
 <ul>
 <li>A typical exterior paint job for a 1,800 sq ft home costs about $4,200, with a sample range of $2,800 to $6,800.</li>
-<li>Exterior painting costs $2.33 per sq ft of floor area, and interior painting costs $1.85 per sq ft, so the same 1,800 sq ft home costs about $3,350 interior.</li>
+<li>Exterior painting costs $2.33 per sq ft of floor area, and interior painting costs $2.00 per sq ft, so the same 1,800 sq ft home costs about $3,600 interior.</li>
 <li>Exterior painting costs $1.50 to $4 per square foot, per <a href="https://www.angi.com/articles/cost-paint-interior-and-exterior.htm" target="_blank" rel="noopener">Angi</a>.</li>
 <li>Repaint your house exterior every 5 to 10 years, by climate and paint quality.</li>
 <li>A paint job takes about 3 to 5 days for an average home, and labor is 70 to 90 percent of the total.</li>
@@ -173,9 +173,9 @@ schema: |
 
 ## House painting cost by home size
 
-<p>How much does it cost to paint a whole house? For a 1,800 sq ft home, a typical exterior job is about $4,200, with a sample range of $2,800 to $6,800, and the same home interior is about $3,350 typical. The table below shows the same math for other home sizes, so find your size and read across for exterior and interior.</p>
+<p>How much does it cost to paint a whole house? For a 1,800 sq ft home, a typical exterior job is about $4,200, with a sample range of $2,800 to $6,800, and the same home interior is about $3,600 typical. The table below shows the same math for other home sizes, so find your size and read across for exterior and interior.</p>
 
-<p>The calculator prices by home floor area, not by paintable wall area. The typical price is home floor area times the job rate: $2.33 per sq ft for exterior, $1.85 per sq ft for interior. At the default 1,800 sq ft exterior job that is 1,800 times $2.33, which is $4,194, rounded to the nearest $50 to $4,200. For the same home interior it is 1,800 times $1.85, which is $3,330, rounded to $3,350.</p>
+<p>The calculator prices by home floor area, not by paintable wall area. The typical price is home floor area times the job rate: $2.33 per sq ft for exterior, $2.00 per sq ft for interior. At the default 1,800 sq ft exterior job that is 1,800 times $2.33, which is $4,194, rounded to the nearest $50 to $4,200. For the same home interior it is 1,800 times $2.00, which is $3,600.</p>
 
 <p class="table-hint">Swipe to see the High column &rarr;</p>
   <div class="table-wrap">
@@ -185,18 +185,18 @@ schema: |
 <tr><th>Home size</th><th>Exterior low</th><th>Exterior typical</th><th>Exterior high</th><th>Interior typical</th></tr>
 </thead>
 <tbody>
-<tr><td>800 sq ft</td><td>$1,230</td><td>$1,850</td><td>$3,000</td><td>$1,500</td></tr>
-<tr><td>1,200 sq ft</td><td>$1,870</td><td>$2,800</td><td>$4,530</td><td>$2,200</td></tr>
-<tr><td>1,800 sq ft</td><td>$2,800</td><td>$4,200</td><td>$6,800</td><td>$3,350</td></tr>
-<tr><td>2,000 sq ft</td><td>$3,100</td><td>$4,650</td><td>$7,530</td><td>$3,700</td></tr>
-<tr><td>3,000 sq ft</td><td>$4,670</td><td>$7,000</td><td>$11,330</td><td>$5,550</td></tr>
+<tr><td>800 sq ft</td><td>$1,230</td><td>$1,850</td><td>$3,000</td><td>$1,600</td></tr>
+<tr><td>1,200 sq ft</td><td>$1,870</td><td>$2,800</td><td>$4,530</td><td>$2,400</td></tr>
+<tr><td>1,800 sq ft</td><td>$2,800</td><td>$4,200</td><td>$6,800</td><td>$3,600</td></tr>
+<tr><td>2,000 sq ft</td><td>$3,100</td><td>$4,650</td><td>$7,530</td><td>$4,000</td></tr>
+<tr><td>3,000 sq ft</td><td>$4,670</td><td>$7,000</td><td>$11,330</td><td>$6,000</td></tr>
 </tbody>
 </table>
 </div>
 
 <p class="note">Low is 66.7 percent of typical and high is 161.9 percent, so $4,200 gives $2,800 low and $6,800 high after rounding to the nearest $10. A 3,000 sq ft home needs far more paint and time than a 1,000 sq ft home, so size drives the total.</p>
 
-<p>The cost to paint the exterior of a house is $2.33 per sq ft of floor area, so a 1,800 sq ft home costs about $4,200 typical. A 1500 sq ft house interior costs about $2,800 typical, from 1,500 times $1.85, which is $2,775, rounded to $2,800.</p>
+<p>The cost to paint the exterior of a house is $2.33 per sq ft of floor area, so a 1,800 sq ft home costs about $4,200 typical. A 1500 sq ft house interior costs about $3,000 typical, from 1,500 times $2.00, which is $3,000.</p>
 
 ## Floor area vs wall area: read quotes the right way
 
@@ -462,11 +462,11 @@ Two coats cost more than one and usually look better and last longer. A color ch
 <details class="faq"><summary>What paint is best?</summary><p>100 percent acrylic latex is the common USA choice.</p></details>
 <details class="faq"><summary>How much does it cost to paint a house exterior per square foot?</summary><p>Exterior painting costs $1.50 to $4 per square foot, per Angi. Our calculator uses $2.33 per square foot of floor area, which sits inside that range.</p></details>
 <details class="faq"><summary>How much does it cost to paint a room?</summary><p>A single room costs $400 to $1,200. A bedroom costs $300 to $750, a bathroom $200 to $500, a kitchen $570 to $1,210, and a living room $900 to $2,000, per Angi.</p></details>
-<details class="faq"><summary>Interior or exterior, which costs more?</summary><p>Exterior costs more per square foot. Exterior is $2.33 per sq ft of floor area and interior is $1.85 per sq ft, so a 1,800 sq ft home costs about $4,200 exterior and about $3,350 interior.</p></details>
+<details class="faq"><summary>Interior or exterior, which costs more?</summary><p>Exterior costs more per square foot. Exterior is $2.33 per sq ft of floor area and interior is $2.00 per sq ft, so a 1,800 sq ft home costs about $4,200 exterior and about $3,600 interior.</p></details>
 <details class="faq"><summary>Should I paint the trim and ceilings too?</summary><p>It depends on the scope you want. Walls only is the cheapest job, while adding ceilings and trim adds labor for overhead work and detailed cutting in. Check that each quote lists the same scope before you compare prices.</p></details>
-<details class="faq"><summary>How much does it cost to paint a house?</summary><p>A typical exterior paint job for a 1,800 sq ft home costs about $4,200, with a sample range of $2,800 to $6,800. The same home interior costs about $3,350 typical.</p></details>
-<details class="faq"><summary>How much does it cost to paint a 1500 sq ft house interior?</summary><p>A 1500 sq ft house interior costs about $2,800 typical, from 1,500 times $1.85, which is $2,775, rounded to $2,800, with a sample range of about $1,870 to $4,530.</p></details>
+<details class="faq"><summary>How much does it cost to paint a house?</summary><p>A typical exterior paint job for a 1,800 sq ft home costs about $4,200, with a sample range of $2,800 to $6,800. The same home interior costs about $3,600 typical.</p></details>
+<details class="faq"><summary>How much does it cost to paint a 1500 sq ft house interior?</summary><p>A 1500 sq ft house interior costs about $3,000 typical, from 1,500 times $2.00, which is $3,000, with a sample range of about $2,000 to $4,860.</p></details>
 <details class="faq"><summary>How much does it cost to paint a brick house?</summary><p>Brick costs $1.50 to $2.50 per sq ft, per Angi. The total depends on the size of the home and the prep the brick needs, because rough brick takes more paint than smooth siding.</p></details>
-<details class="faq"><summary>How much does it cost to paint a 2,000 sq ft house?</summary><p>A 2,000 sq ft home costs about $4,650 typical exterior, with a sample range of $3,100 to $7,530, and about $3,700 typical interior.</p></details>
+<details class="faq"><summary>How much does it cost to paint a 2,000 sq ft house?</summary><p>A 2,000 sq ft home costs about $4,650 typical exterior, with a sample range of $3,100 to $7,530, and about $4,000 typical interior.</p></details>
 <details class="faq"><summary>What is the best time of year to paint a house?</summary><p>Spring and fall are the best seasons for exterior painting in most of the USA, because the weather is dry and mild.</p></details>
 
