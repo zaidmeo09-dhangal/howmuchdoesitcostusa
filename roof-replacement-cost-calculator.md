@@ -168,7 +168,7 @@ schema: |
   </div>
 </section>
 <section class="wrap">
-  <p class="page-byline">By <strong>How Much Does It Cost USA Team</strong> <span class="byline-dot" aria-hidden="true">|</span> Updated November 21, 2026</p>
+  <p class="page-byline">By <strong>Daniel Carter</strong>, Cost researcher <span class="byline-dot" aria-hidden="true">|</span> Updated December 8, 2026</p>
   <div class="answer">
     <p id="answerIntro">A typical 1,800 sq ft asphalt shingle roof in the USA costs about $9,180, with a sample range of $7,528 to $11,475.</p>
     <p class="note">All prices on this page are sample estimated USA ranges, not quotes.</p>
@@ -252,7 +252,7 @@ schema: |
       </tbody>
     </table>
   </div>
-  <p class="note">Sample estimated USA ranges. Materials and labor together are most of the total. The decking contingency is an allowance for sheets found damaged during tear-off, inside the WhatHomeCosts range of $150 to $1,000. Tear-off is set lower than before so the totals stay the same.</p>
+  <p class="note">Sample estimated USA ranges. Materials and labor together are most of the total. The decking contingency is an allowance for sheets found damaged during tear-off, inside the WhatHomeCosts range of $150 to $1,000.</p>
 
   <div class="eyebrow"><span class="e-icon">&#10003;</span> Worked example</div>
   <h2>Worked example: a 20-square architectural asphalt roof</h2>
@@ -302,7 +302,7 @@ schema: |
       </thead>
       <tbody>
         <tr><td>Under 4:12</td><td>Base price</td><td>$9,180</td></tr>
-        <tr><td>4:12 to 8:12</td><td>Base to 5 to 10% more</td><td>$9,180 to $10,098</td></tr>
+        <tr><td>4:12 to 8:12</td><td>Base price to 10% more</td><td>$9,180 to $10,098</td></tr>
         <tr><td>8:12 to 12:12</td><td>About 15 to 25% more</td><td>$10,557 to $11,475</td></tr>
         <tr><td>12:12 and over</td><td>Up to about 30% more</td><td>Up to $11,934</td></tr>
       </tbody>
@@ -422,7 +422,7 @@ schema: |
     <li>Fix small leaks early before deck damage grows</li>
     <li>Compare quotes line by line, not just the total</li>
     <li>If you are moving into the home, price the move too with the <a href="{{ '/movers-cost-calculator/' | relative_url }}">Movers Cost Calculator</a></li>
-      <li>Ask whether tear-off and disposal are included before you compare totals</li>
+    <li>Ask whether tear-off and disposal are included before you compare totals</li>
     <li>Ask for the per-sheet decking price in writing so repairs are not an open bill</li>
     <li>Ask about payment plans before you sign. Many roofers offer monthly payments, and a home equity loan is another common way to pay for a roof. Compare the total cost of any financing, not just the monthly payment</li>
 </ul>
@@ -460,7 +460,7 @@ schema: |
   <p><a href="https://www.bls.gov/" target="_blank" rel="noopener">US Bureau of Labor Statistics</a> <span class="ref-note">roofer wage data</span></p>
   <p><a href="https://www.homedepot.com/" target="_blank" rel="noopener">Home Depot</a> <span class="ref-note">roofing material prices</span></p>
   <p><a href="https://www.lowes.com/" target="_blank" rel="noopener">Lowes</a> <span class="ref-note">roofing material prices</span></p>
-  <p><a href="https://www.angi.com/articles/how-much-does-roof-replacement-cost.htm" target="_blank" rel="noopener">Angi</a> <span class="ref-note">roof replacement averages by material</span></p>
+  <p>Angi <span class="ref-note">roof replacement averages by material</span></p>
   <p><a href="https://www.thisoldhouse.com/roofing/new-roof-cost" target="_blank" rel="noopener">This Old House</a> <span class="ref-note">roof cost by material and roof size</span></p>
   </div>
 
