@@ -56,7 +56,7 @@ schema: |
             "name": "How much does a pool fence cost per foot?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "A pool fence costs $15 to $25 per linear foot on average, per Angi. Installed per-foot figures from HomeGuide run $10 to $45, because HomeGuide prices the installed job while Angi's material table lists material with labor at $30 to $80 per hour on top."
+              "text": "A pool fence costs $15 to $25 per linear foot on average, per Angi. Installed per-foot figures from HomeGuide run $10 to $45 for the common materials, and higher for wrought iron and glass, because HomeGuide prices the installed job while Angi's material table lists material with labor at $30 to $80 per hour on top."
             }
           },
           {
@@ -88,7 +88,7 @@ schema: |
             "name": "How much does a mesh pool fence cost?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Mesh costs $7 to $10 per linear foot for the material, per Angi, so a 150 ft mesh fence is about $1,050 to $1,500 in material before labor and gates. Mesh is the cheapest pool fence material in the Angi table."
+              "text": "Mesh costs $7 to $10 per linear foot for the material, per Angi, so a 150 ft mesh fence is about $1,050 to $1,500 in material before labor and gates. Mesh is one of the cheapest pool fence materials in the Angi table."
             }
           },
           {
@@ -175,7 +175,7 @@ schema: |
 
 <p class="note">Angi and HomeGuide disagree on purpose. Angi's table reads as material cost with labor listed separately at $30 to $80 per hour, while HomeGuide labels its figures as installed per linear foot. That is why HomeGuide runs higher, and why its national average is $7,800 against Angi's $4,000. Use Angi for the material comparison and HomeGuide for the installed job. Do not average the two into one number.</p>
 
-<p>Mesh is the cheapest way to enclose a pool, and it is the usual pick for a removable safety fence around a pool with small children, because it is light, hard to climb, and easy to take down when the pool is closed for the season. A 150 ft mesh fence is about $1,050 to $1,500 in material at $7 to $10 per foot, before labor and gates. Black chain link is nearly as cheap and more permanent, but it reads as a utility fence and offers no privacy. Vinyl and wood sit in the middle: vinyl costs more up front and needs almost no care, while wood costs less up front and needs regular staining to last. A wood pool fence needs regular staining to last; the maintenance prices are in <a href="{{ '/blog/how-much-does-it-cost-to-stain-a-fence/' | relative_url }}">how much it costs to stain a fence</a>.</p>
+<p>Mesh is the cheapest removable option for enclosing a pool, and it is the usual pick for a safety fence around a pool with small children, because it is light, hard to climb, and easy to take down when the pool is closed for the season. A 150 ft mesh fence is about $1,050 to $1,500 in material at $7 to $10 per foot, before labor and gates. Black chain link is nearly as cheap and more permanent, but it reads as a utility fence and offers no privacy. Vinyl and wood sit in the middle: vinyl costs more up front and needs almost no care, while wood costs less up front and needs regular staining to last. A wood pool fence needs regular staining to last; the maintenance prices are in <a href="{{ '/blog/how-much-does-it-cost-to-stain-a-fence/' | relative_url }}">how much it costs to stain a fence</a>.</p>
 
 <p>Aluminum and wrought iron are the classic pool fence look: vertical bars a child cannot climb, with a clean view of the water. Aluminum costs less than wrought iron and never rusts, which matters next to a pool. Tempered glass is the premium choice by a wide margin. At $100 to $600 per foot, a 150 ft glass fence is $15,000 to $90,000 in material alone, which is why glass sits far above the $1,500 to $10,000 typical project range and usually appears on short runs, such as one side of the pool, rather than a full enclosure.</p>
 
@@ -324,9 +324,9 @@ schema: |
 ## Frequently asked questions
 
 <details class="faq"><summary>How much does a pool fence cost?</summary><p>A pool fence costs about $4,000 on average in the USA, with most homeowners spending between $1,500 and $10,000, per Angi. The average is $15 to $25 per linear foot, so the total depends on the length of fence and the material.</p></details>
-<details class="faq"><summary>How much does a pool fence cost per foot?</summary><p>A pool fence costs $15 to $25 per linear foot on average, per Angi. Installed per-foot figures from HomeGuide run $10 to $45, because HomeGuide prices the installed job while Angi's material table lists material with labor at $30 to $80 per hour on top.</p></details>
+<details class="faq"><summary>How much does a pool fence cost per foot?</summary><p>A pool fence costs $15 to $25 per linear foot on average, per Angi. Installed per-foot figures from HomeGuide run $10 to $45 for the common materials, and higher for wrought iron and glass, because HomeGuide prices the installed job while Angi's material table lists material with labor at $30 to $80 per hour on top.</p></details>
 <details class="faq"><summary>How much does a glass pool fence cost?</summary><p>Tempered glass costs $100 to $600 per linear foot, per Angi, and $120 to $500 installed per HomeGuide. A 150 ft glass fence is $15,000 to $90,000 in material alone, which is why glass sits far above the $1,500 to $10,000 typical project range.</p></details>
 <details class="faq"><summary>How tall does a pool fence have to be?</summary><p>The CPSC barrier guidelines say a pool fence should be a minimum of 4 feet high, and 5 feet or higher is preferable. The guidelines are not a mandatory federal standard, and states and localities put them into building codes, so check your local code before you build.</p></details>
 <details class="faq"><summary>Do I need a permit for a pool fence?</summary><p>Often yes. Pool fences usually need a building permit, per Angi, because of the safety rules involved. Check with your local city government or your contractor before work begins.</p></details>
-<details class="faq"><summary>How much does a mesh pool fence cost?</summary><p>Mesh costs $7 to $10 per linear foot for the material, per Angi, so a 150 ft mesh fence is about $1,050 to $1,500 in material before labor and gates. Mesh is the cheapest pool fence material in the Angi table.</p></details>
+<details class="faq"><summary>How much does a mesh pool fence cost?</summary><p>Mesh costs $7 to $10 per linear foot for the material, per Angi, so a 150 ft mesh fence is about $1,050 to $1,500 in material before labor and gates. Mesh is one of the cheapest pool fence materials in the Angi table.</p></details>
 <details class="faq"><summary>Is it cheaper to repair or replace a pool fence?</summary><p>Repair is cheaper: fixing a pool fence usually costs $100 to $500, per Angi. Replace the fence when it is old, rotted, rusted, or cannot be brought up to code; a replacement costs $1,500 to $10,000.</p></details>
