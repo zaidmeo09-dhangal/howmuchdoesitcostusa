@@ -82,7 +82,7 @@ schema: |
             "name": "Should I wrap instead of paint?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "A wrap costs less and can be removed, while paint lasts longer. A vinyl wrap suits a short term color change, while paint suits a car you plan to keep for many years. See the full comparison in the guide."
+              "text": "A wrap costs less and can be removed, while paint lasts longer. A vinyl wrap suits a short term color change, while paint suits a car you plan to keep for many years. See the full comparison in the paint a car guide."
             }
           },
           {
@@ -90,7 +90,7 @@ schema: |
             "name": "How does a car wrap price compare with paint?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "A sedan full wrap runs about $3,500, with a sample range of $2,500 to $5,500, against $1,500 to $10,000 for a repaint by quality. A wrap costs less and can be removed, while paint lasts longer."
+              "text": "A sedan full wrap runs about $3,500, with a sample range of $2,500 to $5,500, against $1,500 to $10,000 for a repaint by quality. A wrap costs less up front and can be removed, while paint lasts longer."
             }
           },
           {
@@ -144,7 +144,7 @@ schema: |
   </div>
 </section>
 <section class="wrap">
-  <p class="page-byline">By <strong>How Much Does It Cost USA Team</strong> <span class="byline-dot" aria-hidden="true">|</span> Updated November 21, 2026</p>
+  <p class="page-byline">By <strong>Daniel Carter</strong>, Cost researcher <span class="byline-dot" aria-hidden="true">|</span> Updated December 8, 2026</p>
   <div class="answer">
     <p id="answerIntro">For a sedan, a typical quality repaint runs about $3,500 in the USA, within a sample range of $1,500 to $10,000 by quality.</p>
     <p class="note">The figures on this page are sample estimated USA ranges, not quotes.</p>
@@ -459,7 +459,7 @@ schema: |
   </details>
   <details class="faq">
     <summary>How does a car wrap price compare with paint?</summary>
-    <p>A sedan full wrap runs about $3,500, with a sample range of $2,500 to $5,500, against $1,500 to $10,000 for a repaint by quality. A wrap costs less and can be removed, while paint lasts longer.</p>
+    <p>A sedan full wrap runs about $3,500, with a sample range of $2,500 to $5,500, against $1,500 to $10,000 for a repaint by quality. A wrap costs less up front and can be removed, while paint lasts longer.</p>
   </details>
   <details class="faq">
     <summary>Would a $4,000 repaint pay off on an $8,000 car?</summary>
