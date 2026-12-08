@@ -142,7 +142,7 @@ schema: |
             "name": "How much does it cost to replace a fence?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Replacement costs $30 to $80 per linear foot, per RemodelCalculators, against $20 to $60 per linear foot for a new fence, because replacement adds removal at $3 to $7 per foot. On a 150 ft fence, removal alone is $450 to $1,050."
+              "text": "Replacement costs $30 to $80 per linear foot, per HomeGuide, against $20 to $60 per linear foot for a new fence, because replacement adds removal at $3 to $7 per foot. On a 150 ft fence, removal alone is $450 to $1,050."
             }
           }
         ]
@@ -467,4 +467,4 @@ Check these six things before anyone digs. A property survey costs $200 to $545,
 <details class="faq"><summary>How much does a privacy fence cost?</summary><p>A 6 ft wood privacy fence costs about $35 per foot typical, in a sample range of $20 to $50 per foot installed, so a 150 ft wood privacy fence costs about $5,250 typical. The same 150 ft line in vinyl costs $4,500 to $9,000 at $30 to $60 per foot.</p></details>
 <details class="faq"><summary>How much does a chain link fence cost?</summary><p>Chain link costs $9 to $30 per foot installed, with $19.50 typical, so a 150 ft chain link fence costs $1,350 to $4,500, with $2,925 typical.</p></details>
 <details class="faq"><summary>How much does a wood fence cost?</summary><p>Wood costs $20 to $50 per foot installed, with $35 typical, so a 150 ft wood privacy fence costs $3,000 to $7,500, with about $5,250 typical.</p></details>
-<details class="faq"><summary>How much does it cost to replace a fence?</summary><p>Replacement costs $30 to $80 per linear foot, per RemodelCalculators, against $20 to $60 per linear foot for a new fence, because replacement adds removal at $3 to $7 per foot. On a 150 ft fence, removal alone is $450 to $1,050.</p></details>
+<details class="faq"><summary>How much does it cost to replace a fence?</summary><p>Replacement costs $30 to $80 per linear foot, per HomeGuide, against $20 to $60 per linear foot for a new fence, because replacement adds removal at $3 to $7 per foot. On a 150 ft fence, removal alone is $450 to $1,050.</p></details>
