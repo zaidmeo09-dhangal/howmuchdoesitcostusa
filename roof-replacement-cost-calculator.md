@@ -50,7 +50,7 @@ schema: |
             "name": "How long does a new roof last?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Asphalt lasts 20 to 30 years, and metal lasts 40 to 70 years."
+              "text": "Asphalt lasts 15 to 30 years, and metal lasts 30 to 100 years."
             }
           },
           {
@@ -451,7 +451,7 @@ schema: |
   <p>Materials at $3,900 and labor at $3,600 together are most of the $9,180 total. If a quote is far below the $7,528 low end, check the material brand and whether tear-off and disposal are included. Use the <a href="{{ '/house-painting-cost-calculator/' | relative_url }}">House Painting Cost Calculator</a> to price the exterior paint that often follows a roof job, and the Fence Cost Calculator for the yard.</p>
   <div class="eyebrow"><span class="e-icon">&#10003;</span> Repair or replace</div>
   <h2>Repair or replace: how to decide</h2>
-  <p>Fix small leaks early before deck damage grows, and repair the roof when the damage is local: a few missing shingles, one flashing joint, or a single leak with a clear cause. Replace the roof when leaks repeat in more than one place, shingles are missing across wide areas, or the deck is soft underfoot. Age matters too: asphalt lasts 20 to 30 years and metal lasts 40 to 70 years, so a roof near the end of its life that needs a big repair is usually better replaced.</p>
+  <p>Fix small leaks early before deck damage grows, and repair the roof when the damage is local: a few missing shingles, one flashing joint, or a single leak with a clear cause. Replace the roof when leaks repeat in more than one place, shingles are missing across wide areas, or the deck is soft underfoot. Age matters too: asphalt lasts 15 to 30 years and metal lasts 30 to 100 years, so a roof near the end of its life that needs a big repair is usually better replaced.</p>
   <p>Get both prices in writing before you decide. A repair that needs tear-off can approach replacement cost fast: tear-off and disposal run $1,000 to $2,500 in the worked example on this page, and the decking contingency runs $150 to $1,000, per WhatHomeCosts. Compare that total against the $7,528 to $11,475 range for a full replacement before you pay for the repair.</p>
   <div class="eyebrow"><span class="e-icon">&#10003;</span> Sources</div>
   <h2>References</h2>
@@ -468,7 +468,7 @@ schema: |
   <h2>Frequently asked questions</h2>
   <details class="faq">
     <summary>How long does a new roof last?</summary>
-    <p>Asphalt lasts 20 to 30 years, and metal lasts 40 to 70 years.</p>
+    <p>Asphalt lasts 15 to 30 years, and metal lasts 30 to 100 years.</p>
   </details>
   <details class="faq">
     <summary>Does roof replacement need a permit?</summary>
