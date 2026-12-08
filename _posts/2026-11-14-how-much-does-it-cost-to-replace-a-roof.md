@@ -437,7 +437,3 @@ Most US cities require a permit for a full roof replacement, and the permit fee 
 <details class="faq"><summary>How long does it take to replace a roof?</summary><p>Most single-family asphalt roofs take 2 to 3 days with a crew of 4 to 6 roofers. Larger, steeper, or more complex roofs, and metal or tile roofs, take longer.</p></details>
 <details class="faq"><summary>What does a roof cost per square?</summary><p>One roofing square is 100 sq ft of roof surface. A typical 1,800 sq ft asphalt roof is 18 squares at about $9,180, which works out to about $510 per square. A metal roof at $17,100 typical is about $950 per square.</p></details>
 <details class="faq"><summary>What warranty should a new roof have?</summary><p>A new roof should come with two warranties: a workmanship warranty from the roofer and a manufacturer material warranty. Get both in writing in the contract, with the length and what each one covers, and keep the papers with the permit.</p></details>
-
-## Related guides
-
-- [Roof Replacement Cost Calculator](/roof-replacement-cost-calculator/) - $7,528 to $11,475
