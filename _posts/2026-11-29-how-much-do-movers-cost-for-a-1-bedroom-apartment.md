@@ -148,7 +148,7 @@ schema: |
 
 <p class="note">Our sample uses distance factors on the $950 local typical: 1.4 for 50 to 100 miles, which is $1,330, 2.1 for 100 to 500 miles, which is $1,995, and 3.0 for over 500 miles, which is $2,850. The calculator uses one factor for every move over 500 miles, so $2,850 is a planning figure for a cross-country move, not a quote for a specific route. Angi also gives 250 miles at $700 to $2,500 and 500 miles at $1,000 to $3,000, and its headline long-distance range of $700 to $3,000 runs to $4,200 at 3,000 miles. Our $950 typical and $646 to $1,254 range sit inside Angi local range of $400 to $1,600.</p>
 
-<p>Angi national average of $1,850 for a 1 bedroom apartment covers local and long-distance moves together, so it is higher than a local-only typical price. Do not compare it directly with the $950 local figure. A 2 bedroom local move costs more, at about $1,240 typical, which is the default on the calculator. For the full method behind these numbers, including how local and long-distance pricing differ, read <a href="{{ '/blog/how-much-do-movers-cost/' | relative_url }}">How Much Do Movers Cost?</a></p>
+<p>Angi national average of $1,850 for a 1 bedroom apartment covers local and long-distance moves together, so it is higher than a local-only typical price. Do not compare it directly with the $950 local figure. A 2 bedroom local move costs more, at about $1,240 typical, which is the default on the calculator.</p>
 
 ## How much do movers cost per hour for a 1 bedroom apartment?
 
@@ -275,8 +275,6 @@ schema: |
 
 ## Other costs after a move
 
-<p>A move is often the start of a run of home costs, not the end of it. If the new home needs a roof, price it with the <a href="{{ '/blog/how-much-does-it-cost-to-replace-a-roof/' | relative_url }}">How Much Does It Cost to Replace a Roof?</a> guide and the <a href="{{ '/roof-replacement-cost-calculator/' | relative_url }}">Roof Replacement Cost Calculator</a>. Budgeting the move and the home together keeps one big bill from hiding behind another.</p>
-
 ## Frequently asked questions
 
 <details class="faq"><summary>How much do movers cost for a 1 bedroom apartment?</summary><p>A 1 bedroom apartment move costs about $950 typical for a local move, with a sample range of $646 to $1,254. A long-distance move of 100 to 500 miles costs about $1,995. Angi puts a local 1-bedroom move at $400 to $1,600.</p></details>
@@ -287,17 +285,7 @@ schema: |
 <details class="faq"><summary>Is it cheaper to hire movers or rent a truck for a 1 bedroom apartment?</summary><p>A rental truck is cheaper in cash and movers do the work. This Old House quotes for a local 1-bedroom move in Boston put a Penske truck rental at $211 before fuel, a moving container at $635.98, and full-service movers at $900 to $1,924.</p></details>
 <details class="faq"><summary>Do movers charge extra for stairs in an apartment?</summary><p>Many movers do charge extra for stairs, long carries, and no elevator access. This Old House notes a fee for carries of more than 75 feet, and Angi puts difficult access at $200 to $500 extra. Tell each mover about stairs, elevators, and parking limits before you accept a quote.</p></details>
 
-## Compare with other home projects
+## Related guides
 
-<p>If you are pricing the new home as well as the move, read <a href="{{ '/blog/how-much-do-movers-cost/' | relative_url }}">how much movers cost</a> for the full method, and price the roof with the <a href="{{ '/blog/how-much-does-it-cost-to-replace-a-roof/' | relative_url }}">roof replacement guide</a>.</p>
-
-## Related links
-
-<div class="grid related-grid">
-<div class="card related-card"><div class="card-art" aria-hidden="true"><svg aria-hidden="true" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 5h12v11H2z"/><path d="M14 9h4l3 3v4h-7"/><circle cx="6" cy="18" r="1.8"/><circle cx="17" cy="18" r="1.8"/></svg></div><div class="card-top"><span class="card-cat">Moving</span></div><h3><a href="{{ '/movers-cost-calculator/' | relative_url }}">Movers Cost Calculator</a></h3><p class="price">$843 - $1,637</p><a class="card-cta" href="{{ '/movers-cost-calculator/' | relative_url }}">Calculate your price &rarr;</a></div>
-<div class="card related-card"><div class="card-art" aria-hidden="true"><svg aria-hidden="true" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12 12 3l10 9"/><path d="M6 10v10h12V10"/><path d="M9.5 14h2m2 0h2m-6 3h2m2 0h2"/></svg></div><div class="card-top"><span class="card-cat">Guide</span></div><h3><a href="{{ '/blog/how-much-do-movers-cost/' | relative_url }}">How Much Do Movers Cost?</a></h3><p class="price">$843 - $1,637</p><a class="card-cta" href="{{ '/blog/how-much-do-movers-cost/' | relative_url }}">Read the guide &rarr;</a></div>
-<div class="card related-card"><div class="card-art" aria-hidden="true"><svg aria-hidden="true" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12 12 3l10 9"/><path d="M6 10v10h12V10"/><path d="M9.5 14h2m2 0h2m-6 3h2m2 0h2"/></svg></div><div class="card-top"><span class="card-cat">Guide</span></div><h3><a href="{{ '/blog/how-much-does-it-cost-to-replace-a-roof/' | relative_url }}">How Much Does It Cost to Replace a Roof?</a></h3><p class="price">$7,528 - $11,475</p><a class="card-cta" href="{{ '/blog/how-much-does-it-cost-to-replace-a-roof/' | relative_url }}">Read the guide &rarr;</a></div>
-</div>
-<ul class="chip-list">
-  <li><a href="{{ '/tools/' | relative_url }}">All Cost Calculators <span aria-hidden="true">&rarr;</span></a></li>
-</ul>
+- [Movers Cost Calculator](/movers-cost-calculator/) - $843 to $1,637
+- [How Much Do Movers Cost?](/blog/how-much-do-movers-cost/) - $843 to $1,637
