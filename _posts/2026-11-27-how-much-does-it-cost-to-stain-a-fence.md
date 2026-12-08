@@ -165,7 +165,7 @@ schema: |
 </table>
 </div>
 
-<p class="note">Angi and HomeAdvisor figures are 2026 data. <a href="https://www.fixr.com/costs/paint-fence" target="_blank" rel="noopener">Fixr</a> figures are from January 2025 and cover painting and staining together, which is why its per foot range runs lower. The three sources agree on the shape of the job: a typical pro project lands near $1,700 to $2,000, with a wide range around it.</p>
+<p class="note">Angi and HomeAdvisor figures are 2026 data. Fixr figures are from January 2025 and cover painting and staining together, which is why its per foot range runs lower. The three sources agree on the shape of the job: a typical pro project lands near $1,700 to $2,000, with a wide range around it.</p>
 
 <p>To convert between the two units, multiply length by height to get square feet for one side. A 150 ft fence at 6 ft high is 900 sq ft for one side, or 1,800 sq ft for both sides. At $1 to $3 per square foot, per HomeAdvisor, one side is $900 to $2,700, which sits inside the $450 to $2,100 per-foot range at the low end and above it at the high end, because per square foot rates vary with prep and fence type. When a quote looks high, ask whether it is for one side or both, and how many coats it includes.</p>
 
