@@ -322,7 +322,7 @@ schema: |
       </tbody>
     </table>
   </div>
-  <p class="note">At the typical level, this calculator uses $2,800 for a compact, $3,500 for a sedan, $4,800 for an SUV, and $5,500 for a truck, all inside the ranges above.</p>
+  <p class="note">At the typical level, this calculator uses $2,800 for a compact, $3,500 for a sedan, $4,800 for an SUV, and $5,500 for a truck. The sedan and SUV figures sit inside the ranges above, the compact figure is the low end of the hatchback range, and the truck figure is the top of ThePricer's pickup range of $3,200 to $5,500 and above.</p>
 
   <div class="eyebrow"><span class="e-icon">&#10003;</span> Cost by finish</div>
   <h2>Car wrapping cost by finish</h2>
