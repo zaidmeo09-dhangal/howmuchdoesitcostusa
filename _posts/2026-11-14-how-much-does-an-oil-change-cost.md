@@ -391,18 +391,6 @@ A shop may add a new air filter, a cabin filter, a tire rotation, or a fluid top
 <details class="faq"><summary>How much does an oil change cost at Jiffy Lube, Valvoline, or Take 5?</summary><p>This guide does not publish a price for Jiffy Lube, Valvoline, or Take 5, because prices vary by location and oil type. Quick lube shops generally fall within the $45 to $140 range on this page, with $75 typical for a full synthetic change. Ask the shop to confirm the oil type, grade, and filter in the quote.</p></details>
 <details class="faq"><summary>How much does an oil change cost at Walmart?</summary><p>Walmart prices are listed in the provider table above: $28.88 for conventional and $62.88 for full synthetic, checked September 7, 2026 by MotorTriage. Prices vary by location and oil type, so ask the shop to confirm the oil type, grade, and filter in the quote.</p></details>
 
-## Compare with other car costs
+## Related guides
 
-<p>An oil change is the cheapest regular car job. For bigger car spending, price a wrap with the <a href="{{ '/car-wrap-cost-calculator/' | relative_url }}">Car Wrap Cost Calculator</a> and read <a href="{{ '/blog/how-much-does-it-cost-to-paint-a-car/' | relative_url }}">how much it costs to paint a car</a>. If the car is part of a move, see <a href="{{ '/blog/how-much-do-movers-cost/' | relative_url }}">how much movers cost</a>.</p>
-
-## Related links
-
-<div class="grid related-grid">
-<div class="card related-card"><div class="card-art" aria-hidden="true"><svg aria-hidden="true" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3s6 6.5 6 11a6 6 0 0 1-12 0c0-4.5 6-11 6-11z"/><path d="M9.5 14a2.5 2.5 0 0 0 2.5 2.5"/></svg></div><div class="card-top"><span class="card-cat">Car</span></div><h3><a href="{{ '/oil-change-cost-calculator/' | relative_url }}">Oil Change Cost Calculator</a></h3><p class="price">$45 - $140</p><a class="card-cta" href="{{ '/oil-change-cost-calculator/' | relative_url }}">Calculate your price &rarr;</a></div>
-<div class="card related-card"><div class="card-art" aria-hidden="true"><svg aria-hidden="true" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 11 6 7.2A2 2 0 0 1 7.9 6h8.2a2 2 0 0 1 1.9 1.2L19.5 11"/><rect x="3" y="11" width="18" height="5.5" rx="1.5"/><circle cx="7.5" cy="18" r="1.8"/><circle cx="16.5" cy="18" r="1.8"/></svg></div><div class="card-top"><span class="card-cat">Car</span></div><h3><a href="{{ '/car-wrap-cost-calculator/' | relative_url }}">Car Wrap Cost Calculator</a></h3><p class="price">$2,500 - $5,500</p><a class="card-cta" href="{{ '/car-wrap-cost-calculator/' | relative_url }}">Calculate your price &rarr;</a></div>
-<div class="card related-card"><div class="card-art" aria-hidden="true"><svg aria-hidden="true" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="6" height="12" rx="1"/><path d="M11 9V5h2v4"/><path d="M12 2v1.5"/><path d="M9 5.5 7 3.5M15 5.5 17 3.5"/></svg></div><div class="card-top"><span class="card-cat">Guide</span></div><h3><a href="{{ '/blog/how-much-does-it-cost-to-paint-a-car/' | relative_url }}">How Much Does It Cost to Paint a Car?</a></h3><a class="card-cta" href="{{ '/blog/how-much-does-it-cost-to-paint-a-car/' | relative_url }}">Read the guide &rarr;</a></div>
-</div>
-<ul class="chip-list">
-  <li><a href="{{ '/blog/how-much-do-movers-cost/' | relative_url }}">How Much Do Movers Cost in the USA? <span aria-hidden="true">&rarr;</span></a></li>
-  <li><a href="{{ '/tools/' | relative_url }}">All Cost Calculators <span aria-hidden="true">&rarr;</span></a></li>
-</ul>
+- [Oil Change Cost Calculator](/oil-change-cost-calculator/) - $45 to $140
