@@ -275,7 +275,7 @@ schema: |
 
 <ul class="checklist">
 <li><strong>Repaint before the clear coat fails.</strong> A sound hood is a sand-and-spray job. A hood with peeling clear coat needs stripping first, and stripping is what pushes the price above $1,000.</li>
-<li><strong>Keep the same color.</strong> A color change costs more because the shop must paint the parts you see when the hood is open, and a full color change adds 15 to 40 percent.</li>
+<li><strong>Keep the same color.</strong> A color change costs more because the shop must paint the parts you see when the hood is open, and a full color change adds 20 to 40 percent.</li>
 <li><strong>Skip blending when the match allows it.</strong> If the paint is new and the color is a solid factory shade, the shop may match without blending. Ask whether blending is needed for your color and age.</li>
 <li><strong>Fix small dents before they need filler.</strong> Paintless dent repair on an intact panel is cheaper than filler, primer, and paint after the dent has been left.</li>
 <li><strong>Book in the off-season if you can.</strong> Body shops are busiest after hail season and before winter, so an open date in a quiet month can mean a better price.</li>
