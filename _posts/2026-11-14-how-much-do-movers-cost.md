@@ -188,7 +188,7 @@ schema: |
 </table>
 </div>
 
-<p class="note">For a studio apartment, movers cost about $750 typical for a local move, with a long distance estimate of $1,575 for 100 to 500 miles. For the full studio breakdown, including hourly rates and the container and truck comparison, read <a href="{{ '/blog/how-much-do-movers-cost-for-a-studio-apartment/' | relative_url }}">how much do movers cost for a studio apartment</a>. Long distance costs about 2.1 times the local price in these sample ranges. For example, $1,240 times 2.1 equals $2,604 for a 2-bedroom move of 100 to 500 miles. For a 1 bedroom apartment, movers cost about $950 typical for a local move, with a long distance estimate of $1,995 for 100 to 500 miles. For the full 1-bedroom breakdown, including hourly rates and the container and truck comparison, read <a href="{{ '/blog/how-much-do-movers-cost-for-a-1-bedroom-apartment/' | relative_url }}">how much do movers cost for a 1 bedroom apartment</a>. For a 3-bedroom house, movers cost about $1,750 typical for a local move, with a long distance estimate of $3,675 for 100 to 500 miles. For the full 3-bedroom breakdown, read <a href="{{ '/blog/how-much-do-movers-cost-for-a-3-bedroom-house/' | relative_url }}">how much do movers cost for a 3 bedroom house</a>.</p>
+<p class="note">For a studio apartment, movers cost about $750 typical for a local move, with a long distance estimate of $1,575 for 100 to 500 miles. Long distance costs about 2.1 times the local price in these sample ranges. For example, $1,240 times 2.1 equals $2,604 for a 2-bedroom move of 100 to 500 miles. For a 1 bedroom apartment, movers cost about $950 typical for a local move, with a long distance estimate of $1,995 for 100 to 500 miles. For a 3-bedroom house, movers cost about $1,750 typical for a local move, with a long distance estimate of $3,675 for 100 to 500 miles.</p>
 
 <p>Survey data tells a similar story. <a href="https://www.angi.com/articles/how-much-does-it-cost-hire-movers.htm" target="_blank" rel="noopener">Angi</a> reports a national average of $1,694, with most people paying $875 to $2,546 for a local move, based on 6,434 verified projects. A <a href="https://www.thisoldhouse.com/moving/moving-costs" target="_blank" rel="noopener">This Old House</a> 2025 survey of 1,000 customers found a local average of $1,489, a long distance average of $3,129, and an overall average of $3,020.</p>
 
@@ -207,7 +207,7 @@ schema: |
 
 ## Specialty item costs
 
-<p>Some items need a specialist crew or extra equipment, and they are priced on top of the main move. Piano movers cost $200 to $1,000, per Angi, with an average of $400, and the other ranges below are from Angi too. For the full breakdown, read <a href="{{ '/blog/how-much-do-piano-movers-cost/' | relative_url }}">how much do piano movers cost</a>.</p>
+<p>Some items need a specialist crew or extra equipment, and they are priced on top of the main move. <a href="{{ '/blog/how-much-do-piano-movers-cost/' | relative_url }}">Piano movers</a> cost $200 to $1,000, per Angi, with an average of $400, and the other ranges below are from Angi too.</p>
 
 <p class="table-hint">Swipe to see the range &rarr;</p>
   <div class="table-wrap">
@@ -359,8 +359,6 @@ Packing, storage, and specialty items such as pianos, safes, and pool tables add
 
 ## Other costs after a move
 
-<p>A move is often the start of a run of home costs, not the end of it. If the new home needs a roof, price it with the <a href="{{ '/blog/how-much-does-it-cost-to-replace-a-roof/' | relative_url }}">How Much Does It Cost to Replace a Roof?</a> guide and the <a href="{{ '/roof-replacement-cost-calculator/' | relative_url }}">Roof Replacement Cost Calculator</a>. If the yard needs fencing, see <a href="{{ '/blog/how-much-does-a-fence-cost/' | relative_url }}">How Much Does a Fence Cost?</a>. Budgeting the move and the home together keeps one big bill from hiding behind another.</p>
-
 ## How much do movers cost per hour?
 
 <p>Local moves are priced by the hour, and the crew size sets the hourly rate. A sample rate is $80 to $120 per hour for 2 movers and a truck, and most local moves have a minimum of 2 to 3 hours. That puts the minimum charge at $160 to $360: 2 hours at $80 is $160, and 3 hours at $120 is $360. Larger crews cost more per hour, and they also finish faster, so a bigger crew can cost less in total on a large home even though the hourly rate is higher. Ask each mover for the crew size and the minimum hours on the written quote, so you can work out the lowest possible bill before you compare quotes.</p>
@@ -415,14 +413,9 @@ Packing, storage, and specialty items such as pianos, safes, and pool tables add
 
 <details class="faq"><summary>How much do movers cost for a 2 bedroom apartment?</summary><p>Movers cost about $1,240 typical for a 2 bedroom apartment local move, with a sample range of $843 to $1,637. That is the same as the 2-bedroom figure in the table above, because the calculator prices by bedrooms and distance.</p></details>
 
-## Related links
+## Related guides
 
-<div class="grid related-grid">
-<div class="card related-card"><div class="card-art" aria-hidden="true"><svg aria-hidden="true" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 5h12v11H2z"/><path d="M14 9h4l3 3v4h-7"/><circle cx="6" cy="18" r="1.8"/><circle cx="17" cy="18" r="1.8"/></svg></div><div class="card-top"><span class="card-cat">Moving</span></div><h3><a href="{{ '/movers-cost-calculator/' | relative_url }}">Movers Cost Calculator</a></h3><p class="price">$843 - $1,637</p><a class="card-cta" href="{{ '/movers-cost-calculator/' | relative_url }}">Calculate your price &rarr;</a></div>
-<div class="card related-card"><div class="card-art" aria-hidden="true"><svg aria-hidden="true" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12 12 3l10 9"/><path d="M6 10v10h12V10"/><path d="M9.5 14h2m2 0h2m-6 3h2m2 0h2"/></svg></div><div class="card-top"><span class="card-cat">Home</span></div><h3><a href="{{ '/roof-replacement-cost-calculator/' | relative_url }}">Roof Replacement Cost Calculator</a></h3><p class="price">$7,528 - $11,475</p><a class="card-cta" href="{{ '/roof-replacement-cost-calculator/' | relative_url }}">Calculate your price &rarr;</a></div>
-<div class="card related-card"><div class="card-art" aria-hidden="true"><svg aria-hidden="true" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12 12 3l10 9"/><path d="M6 10v10h12V10"/><path d="M9.5 14h2m2 0h2m-6 3h2m2 0h2"/></svg></div><div class="card-top"><span class="card-cat">Guide</span></div><h3><a href="{{ '/blog/how-much-does-it-cost-to-replace-a-roof/' | relative_url }}">How Much Does It Cost to Replace a Roof?</a></h3><p class="price">$7,528 - $11,475</p><a class="card-cta" href="{{ '/blog/how-much-does-it-cost-to-replace-a-roof/' | relative_url }}">Read the guide &rarr;</a></div>
-</div>
-<ul class="chip-list">
-  <li><a href="{{ '/blog/how-much-does-a-fence-cost/' | relative_url }}">How Much Does a Fence Cost? <span aria-hidden="true">&rarr;</span></a></li>
-  <li><a href="{{ '/tools/' | relative_url }}">All Cost Calculators <span aria-hidden="true">&rarr;</span></a></li>
-</ul>
+- [Movers Cost Calculator](/movers-cost-calculator/) - $843 to $1,637
+- [How Much Do Movers Cost for a Studio Apartment?](/blog/how-much-do-movers-cost-for-a-studio-apartment/) - $510 to $990
+- [How Much Do Movers Cost for a 1 Bedroom Apartment?](/blog/how-much-do-movers-cost-for-a-1-bedroom-apartment/) - $646 to $1,254
+- [How Much Do Movers Cost for a 3 Bedroom House?](/blog/how-much-do-movers-cost-for-a-3-bedroom-house/) - $1,190 to $2,310
