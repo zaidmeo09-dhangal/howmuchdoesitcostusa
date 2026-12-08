@@ -390,7 +390,3 @@ An older home may need a panel upgrade or a new circuit for the outdoor unit. Th
 <details class="faq"><summary>How much does it cost to install central air with new ductwork?</summary><p>With new ductwork, the calculator prices the job at $7,500 to $16,000, against $5,200 to $9,500 for a typical 2.5 ton install on good existing ducts. A home with no ducts needs a full duct install on top of the standard range, so ask each installer to list ductwork as its own line.</p></details>
 <details class="faq"><summary>What size central air unit do I need for a 2,000 sq ft home?</summary><p>A 2,000 sq ft home needs a 3.5 ton system, at $7,000 to $12,000 for a full install. That is a rough guide from home size only, and a pro should confirm it with a Manual J load calculation, which looks at insulation, windows, and local climate.</p></details>
 <details class="faq"><summary>Does central air add value to a home?</summary><p>Central air helps a home sell in hot climates, where buyers expect it, and it matters at inspection and at sale. It does not add a fixed dollar premium to a home value, so treat it as a comfort and saleability upgrade, not as an investment with a set return.</p></details>
-
-## Related guides
-
-- [Central AC Installation Cost Calculator](/central-ac-installation-cost-calculator/) - $5,200 to $9,500
