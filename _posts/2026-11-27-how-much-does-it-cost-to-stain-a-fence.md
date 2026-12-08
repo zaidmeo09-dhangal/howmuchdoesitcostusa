@@ -275,7 +275,7 @@ Pros work best in cool, low-wind weather, per Angi, so regions with harsh winter
 
 <p class="note">Arithmetic: pro per foot is 150 times $4 = $600 and 150 times $14 = $2,100. DIY with sprayer is $60 + $60 + $13 + $5 = $138 at the low end and $250 + $250 + $40 + $20 = $560 at the high end. DIY with brush is $60 + $8 + $13 + $5 = $86 at the low end and $250 + $30 + $40 + $20 = $340 at the high end. The national average for a pro job is $1,900 per Angi and $1,700 per HomeAdvisor, which sits near the top of the one-side range because many jobs include prep, both sides, or a second coat.</p>
 
-<p>One more number is worth knowing if you are building a new fence rather than re-staining an old one. The Fence Cost Calculator prices a new fence, and its staining and sealing line is $90 to $240 at the 150 ft wood default, with $150 typical. That line is the stain and sealer for a new fence, not a standalone re-stain job, which is why it is lower than the pro re-stain ranges above: a re-stain adds prep, cleaning, and labor on an existing fence.</p>
+<p>One more number is worth knowing if you are building a new fence rather than re-staining an old one. The Fence Cost Calculator prices a new fence, and its staining and sealing line is $142 to $378 at the 150 ft wood default, with $236 typical. That line is the stain and sealer for a new fence, not a standalone re-stain job, which is why it is lower than the pro re-stain ranges above: a re-stain adds prep, cleaning, and labor on an existing fence.</p>
 
 ## Stain vs paint
 
