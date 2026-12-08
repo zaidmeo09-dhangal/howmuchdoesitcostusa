@@ -168,7 +168,7 @@ schema: |
   </div>
 </section>
 <section class="wrap">
-  <p class="page-byline">By <strong>How Much Does It Cost USA Team</strong> <span class="byline-dot" aria-hidden="true">|</span> Updated November 21, 2026</p>
+  <p class="page-byline">By <strong>Daniel Carter</strong>, Cost researcher <span class="byline-dot" aria-hidden="true">|</span> Updated December 8, 2026</p>
   <div class="answer">
     <p id="answerIntro">A typical 150 ft wood privacy fence in the USA costs about $5,250, with a sample range of $3,310 to $8,510.</p>
     <p class="note">All prices on this page are sample estimated USA ranges, not quotes. Read the full <a href="{{ '/blog/how-much-does-a-fence-cost/' | relative_url }}">fence cost guide</a> for prices by material, height, and region.</p>
@@ -298,7 +298,7 @@ schema: |
     <div class="adv-card">
       <div class="adv-icon">&#9873;</div>
       <h3>Gates and slopes</h3>
-      <p>Gates add hardware and labor, and sloped ground needs stepped panels and extra posts. Each walk gate adds about $150 to $600, per RemodelCalculators, so count them before you ask for a quote. On a slope, a racked fence follows the ground on gentle slopes below about 15 degrees, while a stepped fence is used on steeper ground, per RemodelCalculators.</p>
+      <p>Gates add hardware and labor, and sloped ground needs stepped panels and extra posts. Each walk gate adds about $150 to $600, per RemodelCalculators, so count them before you ask for a quote.</p>
     </div>
     <div class="adv-card">
       <div class="adv-icon">$</div>
@@ -371,7 +371,7 @@ schema: |
     <li>Share a boundary fence cost with a neighbor when rules allow</li>
     <li>Keep the design simple with fewer gates</li>
     <li>Get quotes in the off season when installers are less busy</li>
-      <li>Count every gate before you ask for a quote, since each walk gate adds about $150 to $600</li>
+    <li>Count every gate before you ask for a quote, since each walk gate adds about $150 to $600</li>
     <li>Ask whether staining and sealing are included for wood, since vinyl and chain link need none</li>
     <li>Confirm the post spacing in writing, usually 6 to 8 ft apart, before work starts</li>
     <li>Ask the installer to call 811 before digging, and confirm it in writing</li>
