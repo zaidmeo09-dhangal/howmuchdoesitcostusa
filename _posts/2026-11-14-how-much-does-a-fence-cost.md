@@ -212,7 +212,7 @@ Flat, clear ground is the cheapest to build on. Slopes, rocks, tree roots, and w
 
 ### Gates and posts
 
-Every gate adds material, hardware, and labor, at a sample price of $150 to $600 per walk gate, per <a href="https://remodelcalculators.com/fence-cost" target="_blank" rel="noopener">RemodelCalculators</a>. Wider posts, metal posts, and decorative post caps also add to the total.
+Every gate adds material, hardware, and labor, at a sample price of $150 to $600 per walk gate, per RemodelCalculators. Wider posts, metal posts, and decorative post caps also add to the total.
 
 ## Worked example: a 200 ft wood fence
 
