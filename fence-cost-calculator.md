@@ -266,7 +266,7 @@ schema: |
       </tbody>
     </table>
   </div>
-  <p class="note">Sample estimated USA ranges. Materials and labor together are most of the total. Staining and sealing is $0 for vinyl and chain link, because those materials are not stained. The staining amount is moved into the materials row for those materials, so the totals still add up exactly.</p>
+  <p class="note">Sample estimated USA ranges. Materials and labor together are most of the total. Staining and sealing is $0 for vinyl and chain link, because those materials are not stained. The staining amount is moved into the materials row for those materials, so the totals still add up exactly. The $20 to $50 per foot range covers the fence run alone; the $3,310 to $8,510 total adds gates, staining, permits, and supplies on top.</p>
 
   <div class="eyebrow"><span class="e-icon">&#10003;</span> How to</div>
   <h2>How to calculate fence cost in 4 steps</h2>
