@@ -330,5 +330,4 @@ Pros work best in cool, low-wind weather, per Angi, so regions with harsh winter
 
 ## Related guides
 
-- [Fence Cost Calculator](/fence-cost-calculator/) - $3,310 to $8,510
 - [How Much Does a Fence Cost?](/blog/how-much-does-a-fence-cost/) - $3,000 to $7,500
