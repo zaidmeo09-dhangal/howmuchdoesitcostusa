@@ -292,7 +292,7 @@ schema: |
 </table>
 </div>
 
-<p class="note">Labor is 70 to 90 percent of the total, at $25 to $100 per hour, per Angi. Paint and primer is the next largest item, at $1,300 typical, while permits and fees are the smallest, at $70 typical.</p>
+<p class="note">Labor is 70 to 90 percent of the total, at $25 to $100 per hour, per Angi. In the sample breakdown above, painting labor is $2,300 of the $4,200 total, with $350 of prep and repairs on top, so the labor share here runs below Angi's general range. Paint and primer is the next largest item, at $1,300 typical, while permits and fees are the smallest, at $70 typical.</p>
 
 ## How much paint you need
 
@@ -402,7 +402,7 @@ Two coats cost more than one and usually look better and last longer. A color ch
 <ul class="checklist">
 <li><strong>Paint in the off season for better rates.</strong> Painters with open dates are often more flexible on price.</li>
 <li><strong>Choose a mid-grade paint for the best value.</strong> Premium paint costs more per gallon, and the cheapest paint may need an extra coat.</li>
-<li><strong>Do your own moving and light prep.</strong> Doing interior prep yourself saves $700 to $1,800 in labor, and doing an exterior job yourself costs about $500 to $1,000 total, per Angi.</li>
+<li><strong>Do your own moving and light prep.</strong> Doing the interior painting yourself saves $700 to $1,800 in labor, and doing an exterior job yourself costs about $500 to $1,000 total, per Angi.</li>
 <li><strong>Compare quotes line by line, not just the total.</strong> Ask each painter to list paint brand, coats, prep, and repairs separately.</li>
 <li><strong>Ask whether the quote prices floor area or wall area.</strong> Compare totals, not per square foot rates, when you compare quotes.</li>
 </ul>
