@@ -182,7 +182,7 @@ schema: |
 
 <p>Neither Angi nor This Old House publishes a studio weight, so the check below uses the closest published figure as an upper bound. Angi puts a 1-bedroom household at 2,000 pounds, and a studio holds less than a 1-bedroom, so the studio weight sits below 2,000 pounds. The truck is weighed before and after loading, and the net weight is what the long-distance price is built on. That is why decluttering before a long-distance move saves real money: every pound you do not ship is a pound you do not pay for.</p>
 
-<p>Angi prices long-distance moving at $0.50 to $0.80 per pound. At 2,000 pounds, the weight math gives $1,000 to $1,600: 2,000 times $0.50 is $1,000, and 2,000 times $0.80 is $1,600. That is the upper bound for a studio, because the studio weighs less than 2,000 pounds, so the weight portion of a studio quote is lower. The rest of the long-distance price is the line-haul charge, the cost of the truck and the driver for the distance, and it does not fall just because the load is light. On a studio move the line-haul and the minimum charge matter more than the weight.</p>
+<p>Angi prices long-distance moving at $0.50 to $0.80 per pound. At 2,000 pounds, <a href="{{ '/blog/how-much-do-movers-cost/' | relative_url }}">the weight math</a> gives $1,000 to $1,600: 2,000 times $0.50 is $1,000, and 2,000 times $0.80 is $1,600. That is the upper bound for a studio, because the studio weighs less than 2,000 pounds, so the weight portion of a studio quote is lower. The rest of the long-distance price is the line-haul charge, the cost of the truck and the driver for the distance, and it does not fall just because the load is light. On a studio move the line-haul and the minimum charge matter more than the weight.</p>
 
 <figure><img src="/assets/images/blog/movers-studio-apartment-cost/man-sealing-box-kitchen.webp" alt="Man sealing a moving box in a kitchen while packing for a move" width="720" height="480" loading="lazy"></figure>
 
@@ -291,8 +291,3 @@ schema: |
 <details class="faq"><summary>Should I tip movers for a studio apartment?</summary><p>Tipping is not required. Angi suggests 10% to 20% of the final bill, which is $75 to $150 on a $750 move. At $4 to $5 per hour per mover, 2 movers over 3 hours is $24 to $30.</p></details>
 <details class="faq"><summary>Is it cheaper to hire movers or rent a truck for a studio apartment?</summary><p>Yes, a truck is cheaper in cash. A local truck rental runs $20 to $30 a day for a 10 to 12 foot truck plus $0.99 a mile, against about $750 typical for full-service movers. The movers do all the work, which is what the extra money buys.</p></details>
 <details class="faq"><summary>Do movers charge a minimum fee for a studio apartment?</summary><p>Most local movers set a 2 to 3 hour minimum, so a studio that loads in under the minimum still pays for it. Ask for the minimum hours on the written quote before you book.</p></details>
-
-## Related guides
-
-- [Movers Cost Calculator](/movers-cost-calculator/) - $843 to $1,637
-- [How Much Do Movers Cost?](/blog/how-much-do-movers-cost/) - $843 to $1,637
