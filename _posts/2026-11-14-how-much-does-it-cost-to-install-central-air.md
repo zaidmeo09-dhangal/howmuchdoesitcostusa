@@ -203,7 +203,7 @@ schema: |
 
 ## SEER2 minimums, refrigerant, and the $5,000 rule
 
-<p>Since January 2023 the federal minimum is 13.4 SEER2 in the North and 14.3 SEER2 in the Southeast and Southwest for systems under 45,000 BTU, per the <a href="https://www1.eere.energy.gov/buildings/appliance_standards/pdfs/2023_CAC_Standards_FAQ_10-5-2022_Final.pdf" target="_blank" rel="noopener">US Department of Energy</a>. New systems use R-454B or R-32 refrigerant, and the indoor coil is replaced with the condenser because the coil must match the new refrigerant and the new SEER2 rating.</p>
+<p>Since January 2023 the federal minimum is 13.4 SEER2 in the North and 14.3 SEER2 in the Southeast and Southwest for systems under 45,000 BTU, per the <a href="https://www1.eere.energy.gov/buildings/appliance_standards/pdfs/2023_CAC_Standards_FAQ_10-5-2022_Final.pdf" target="_blank" rel="noopener">US Department of Energy</a>. New systems use R-454B or R-32 refrigerant, and the indoor coil is replaced along with the condenser because the coil must match the new refrigerant and the new SEER2 rating.</p>
 <p>Use the $5,000 rule before you pay for a repair, per iBuyer: multiply the age of the system in years by the cost of the repair, and replace it if the answer is over $5,000. Worked math: 12 years x $500 repair = $6,000, which is over $5,000, so replace. The same $500 repair on a 5 year old system gives 5 x $500 = $2,500, so repair it.</p>
 <p>Do not count on the federal 25C tax credit: it ended December 31, 2025, under Public Law 119-21, per the <a href="https://www.irs.gov/newsroom/faqs-for-modification-of-sections-25c-25d-25e-30c-30d-45l-45w-and-179d-under-public-law-119-21-139-stat-72-july-4-2025-commonly-known-as-the-one-big-beautiful-bill-obbb" target="_blank" rel="noopener">IRS</a>. Check state and utility rebates instead.</p>
 
@@ -216,7 +216,7 @@ schema: |
 
 ### Home size
 
-Bigger homes need bigger systems, and bigger systems cost more. A 2,500 sq ft home needs about twice the cooling power of a 1,000 sq ft home, so the price rises with the size of the home.
+Bigger homes need bigger systems, and bigger systems cost more. A 2,500 sq ft home needs about two and a half times the cooling power of a 1,000 sq ft home, so the price rises with the size of the home.
 
 ### System size and SEER rating
 
@@ -224,7 +224,7 @@ System size is measured in tons, and the SEER rating measures efficiency. A high
 
 ### Ductwork condition
 
-Good ducts in the right size can stay, but leaky, undersized, or damaged ducts need repair or replacement. Duct work is one of the biggest cost swings in a central air job, and it is often found only after the installer inspects the home.
+Good ducts in the right size can stay, but leaky, undersized, or damaged ducts need repair or replacement. Ductwork is one of the biggest cost swings in a central air job, and it is often found only after the installer inspects the home.
 
 ### Location and labor rates
 
@@ -255,7 +255,7 @@ An older home may need a panel upgrade or a new circuit for the outdoor unit. Th
 <li>Duct replacement or major duct repair</li>
 <li>Permit fees, where required</li>
 <li>Smart thermostat upgrades</li>
-<li>Drywall repair after duct work</li>
+<li>Drywall repair after ductwork</li>
 <li>Landscaping repair around the outdoor unit</li>
 </ul>
 </div>
@@ -265,7 +265,7 @@ An older home may need a panel upgrade or a new circuit for the outdoor unit. Th
 
 <ul class="checklist">
 <li><strong>Get 3 written quotes.</strong> Compare the same system size, the same SEER rating, and the same scope, not just the bottom line price.</li>
-<li><strong>Size it correctly.</strong> An oversized system costs more to buy and short cycles, which wastes power and wears the system out faster.</li>
+<li><strong>Size it correctly.</strong> An oversized system costs more to buy and short cycles, which wastes power.</li>
 <li><strong>Compare SEER payback.</strong> A higher SEER system costs more now, so ask each installer to show the yearly power saving before you pay the extra.</li>
 <li><strong>Schedule in the off season.</strong> Fall and winter installs are often cheaper, because installers have fewer jobs booked.</li>
 <li><strong>Check rebates, not the old federal tax credit.</strong> The federal 25C tax credit ended December 31, 2025, so check state and utility rebates for an efficient system before you buy.</li>
@@ -291,7 +291,7 @@ An older home may need a panel upgrade or a new circuit for the outdoor unit. Th
 
 ## SEER2 payback, worked
 
-<p>A higher SEER2 system costs about 15 to 30 percent more than a standard system. On the typical $6,800 system, 15 percent more is $6,800 times 1.15, which is $7,820, and 30 percent more is $6,800 times 1.30, which is $8,840. The extra $1,020 to $2,040 buys lower power bills each summer, so ask each installer to show the yearly power saving before you pay the extra. A higher SEER2 system also needs the indoor coil replaced with the condenser, because the coil must match the new refrigerant and the new SEER2 rating. Since January 2023 the federal minimum is 13.4 SEER2 in the North and 14.3 SEER2 in the Southeast and Southwest for systems under 45,000 BTU, per the US Department of Energy, so a legal install already meets that floor.</p>
+<p>A higher SEER2 system costs about 15 to 30 percent more than a standard system. On the typical $6,800 system, 15 percent more is $6,800 times 1.15, which is $7,820, and 30 percent more is $6,800 times 1.30, which is $8,840. The extra $1,020 to $2,040 buys lower power bills each summer, so ask each installer to show the yearly power saving before you pay the extra. A higher SEER2 system also needs the indoor coil replaced along with the condenser, because the coil must match the new refrigerant and the new SEER2 rating. Since January 2023 the federal minimum is 13.4 SEER2 in the North and 14.3 SEER2 in the Southeast and Southwest for systems under 45,000 BTU, per the US Department of Energy, so a legal install already meets that floor.</p>
 
 ## Cost to install central air by efficiency
 
@@ -310,11 +310,11 @@ An older home may need a panel upgrade or a new circuit for the outdoor unit. Th
 </tbody>
 </table>
 </div>
-<p>A higher SEER2 system pays back only if you run cooling enough hours each year to save real money on power. In a hot climate with a long cooling season, the extra cost can pay back. In a cool climate where you run cooling only a few weeks a year, it may never pay back, so ask each installer to show the yearly power saving before you pay the extra.</p>
+<p>A higher SEER2 system pays back only if you run cooling enough hours each year to save real money on power. In a hot climate with a long cooling season, the extra cost can pay back. In a cool climate where you run cooling only a few weeks a year, it may never pay back, so get the yearly power saving in writing before you pay the extra.</p>
 
 ## Install day: what happens
 
-<p>Most installs take 1 to 2 days. A simple swap of an old system can take 1 day, while a job that needs new ducts or electrical work can take 2 days or more. The crew removes the old outdoor unit and indoor coil, sets the new condenser and coil, runs refrigerant lines and a drain line, connects the ducts, and fits the thermostat. Then they charge the system, start it, and test the cooling in each room. Clear the path to the indoor unit and the outdoor unit before the crew arrives, keep pets out of the work area, and plan for the cooling to be off during the work. Ask the installer to show you the new thermostat settings and the filter location before they leave.</p>
+<p>Plan on 1 to 2 days for the install. A simple swap of an old system can take 1 day, while a job that needs new ducts or electrical work can take 2 days or more. The crew removes the old outdoor unit and indoor coil, sets the new condenser and coil, runs refrigerant lines and a drain line, connects the ducts, and fits the thermostat. Then they charge the system, start it, and test the cooling in each room. Clear the path to the indoor unit and the outdoor unit before the crew arrives, keep pets out of the work area, and plan for the cooling to be off during the work. Ask the installer to show you the new thermostat settings and the filter location before they leave.</p>
 
 ## How to read an AC quote
 
@@ -322,7 +322,7 @@ An older home may need a panel upgrade or a new circuit for the outdoor unit. Th
 
 ## Keeping a new system running
 
-<p>A central air system lasts 15 to 20 years with regular care. Yearly service, clean filters, and a clean outdoor unit all help it last longer and run cheaper. Change the filter on the schedule in your manual, keep plants and leaves clear of the outdoor unit, and book a yearly service before summer, when installers are busiest. A system that short cycles, makes new noises, or cools unevenly is worth a service call early, because a small fault caught early usually costs less than a breakdown in a heat wave. Keep the warranty papers and the service records together, because some warranties need proof of yearly service to stay valid.</p>
+<p>With regular care, a new system should last 15 to 20 years. Change the filter on the schedule in your manual, keep plants and leaves clear of the outdoor unit, and book a yearly service before summer, when installers are busiest. A system that short cycles, makes new noises, or cools unevenly is worth a service call early, because a small fault caught early usually costs less than a breakdown in a heat wave. Keep the warranty papers and the service records together, because some warranties need proof of yearly service to stay valid.</p>
 
 ## Central air vs mini-split vs heat pump
 
@@ -373,7 +373,7 @@ An older home may need a panel upgrade or a new circuit for the outdoor unit. Th
 
 ## Sizing by BTU: check the tonnage yourself
 
-<p>System size is measured in tons, and 1 ton equals 12,000 BTU per hour. A rough way to check the size is 20 BTU per square foot of interior space: multiply the home size by 20 to get the BTU rating, then divide by 12,000 to get tons. A 1,500 sq ft home needs about 30,000 BTU, which is 2.5 tons, and that matches the table on this page. A 2,000 sq ft home needs about 40,000 BTU, which is about 3.3 tons, close to the 3.5 ton system in the table. A 2,500 sq ft home needs about 50,000 BTU, which is about 4.2 tons, close to the 4 ton system in the table. This is a rough guide only, and a pro should confirm it with an ACCA Manual J load calculation, which looks at insulation, windows, and local climate. An oversized system costs more to buy and short cycles, which wastes power and wears the system out faster.</p>
+<p>System size is measured in tons, and 1 ton equals 12,000 BTU per hour. A rough way to check the size is 20 BTU per square foot of interior space: multiply the home size by 20 to get the BTU rating, then divide by 12,000 to get tons. A 1,500 sq ft home needs about 30,000 BTU, which is 2.5 tons, and that matches the table on this page. A 2,000 sq ft home needs about 40,000 BTU, which is about 3.3 tons, close to the 3.5 ton system in the table. A 2,500 sq ft home needs about 50,000 BTU, which is about 4.2 tons, close to the 4 ton system in the table. This is a rough guide only, and a pro should confirm it with an ACCA Manual J load calculation, which looks at insulation, windows, and local climate. Oversizing wastes money twice: the system costs more to buy, and short cycling wastes power and wears it out faster.</p>
 
 ## Frequently asked questions
 
