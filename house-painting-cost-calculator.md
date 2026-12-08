@@ -98,7 +98,7 @@ schema: |
             "name": "Can I paint my house myself?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "You can, and doing interior prep yourself saves $700 to $1,800 in labor, while doing exterior prep yourself saves $500 to $1,000, per Angi. Labor is still most of the total, so weigh your time against the saving."
+              "text": "You can, and doing the interior painting yourself saves $700 to $1,800 in labor, while doing an exterior job yourself costs about $500 to $1,000 total, per Angi. Labor is still most of the total, so weigh your time against the saving."
             }
           },
           {
@@ -473,7 +473,7 @@ schema: |
       </tbody>
     </table>
   </div>
-  <p>Labor at $2,300 is the largest line, and labor is 70 to 90 percent of the total, at $25 to $100 per hour, per Angi. Doing interior prep yourself saves $700 to $1,800 in labor, and doing exterior prep yourself saves $500 to $1,000, per Angi.</p>
+  <p>Labor at $2,300 is the largest line, and labor is 70 to 90 percent of the total, at $25 to $100 per hour, per Angi. In this sample breakdown, painting labor is $2,300 of the $4,200 total, with $350 of prep and repairs on top, so the labor share here runs below Angi's general range. Doing the interior painting yourself saves $700 to $1,800 in labor, and doing an exterior job yourself costs about $500 to $1,000 total, per Angi.</p>
   <div class="eyebrow"><span class="e-icon">&#10003;</span> Interior vs exterior</div>
   <h2>Interior vs exterior: what changes</h2>
   <p>Exterior and interior jobs use different paint and prep, so prices differ even for the same home. Exterior work runs $2.33 per sq ft of floor area, and a 1,800 sq ft home costs $4,200 typical. Interior work runs $1.85 per sq ft, and the same home costs $3,350 typical. Exterior paint must stand up to weather, and the job needs ladders and weather-safe days. Interior paint needs more care around furniture and floors, and it needs cutting in around trim, doors, and ceilings.</p>
@@ -518,7 +518,7 @@ schema: |
   </details>
   <details class="faq">
     <summary>Can I paint my house myself?</summary>
-    <p>You can, and doing interior prep yourself saves $700 to $1,800 in labor, while doing exterior prep yourself saves $500 to $1,000, per Angi. Labor is still most of the total, so weigh your time against the saving.</p>
+    <p>You can, and doing the interior painting yourself saves $700 to $1,800 in labor, while doing an exterior job yourself costs about $500 to $1,000 total, per Angi. Labor is still most of the total, so weigh your time against the saving.</p>
   </details>
   <details class="faq">
     <summary>How much does it cost to paint a house?</summary>
