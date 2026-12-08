@@ -196,7 +196,7 @@ schema: |
 
 <p>A door repaint makes sense when the damage is limited to the door and the rest of the paint is sound. A door takes parking-lot dings, shopping-cart hits, and stone chips while the hood and roof still look good. In that case a $300 to $700 door repaint fixes the car.</p>
 
-<p>It is poor value when fading covers the roof, hood, trunk, and quarters as well as the door. A one-panel repair can look wrong when several adjacent panels already have the same clear-coat failure, and the cost of painting panels one at a time soon passes the cost of a full repaint. Compare the door quote with the cost of a full repaint before you decide. Read <a href="{{ '/blog/how-much-does-it-cost-to-paint-a-car-hood/' | relative_url }}">how much does it cost to paint a car hood</a> for the hood-only ranges: a straightforward hood repaint runs about $300 to $1,000, so a door and a hood together already approach the low end of a full repaint.</p>
+<p>It is poor value when fading covers the roof, hood, trunk, and quarters as well as the door. A one-panel repair can look wrong when several adjacent panels already have the same clear-coat failure, and the cost of painting panels one at a time soon passes the cost of a full repaint. Compare the door quote with the cost of a full repaint before you decide. A straightforward <a href="{{ '/blog/how-much-does-it-cost-to-paint-a-car-hood/' | relative_url }}">hood repaint</a> runs about $300 to $1,000, so a door and a hood together already approach the low end of a full repaint.</p>
 
 <p class="table-hint">Swipe to see the full-car tiers &rarr;</p>
   <div class="table-wrap">
@@ -242,7 +242,7 @@ schema: |
 
 ## Repaint, repair, or replace?
 
-<p>Repainting is not the cheapest answer for every damaged door. If the paint is intact and the problem is only a dent, paintless dent repair may preserve the factory finish and avoid a repaint. Minor dent repairs typically run $50 to $150 per dent, per AAA. If the damage is only a scratch, a touch-up or scratch repair with blending runs $150 to $300. If the owner wants a temporary color or appearance change on a sound panel, a vinyl wrap can be another route, although peeling paint and rough repairs can still require surface work before wrapping. Read <a href="{{ '/blog/how-much-does-a-car-wrap-cost/' | relative_url }}">how much does it cost to wrap a car</a> for the wrap prices.</p>
+<p>Repainting is not the cheapest answer for every damaged door. If the paint is intact and the problem is only a dent, paintless dent repair may preserve the factory finish and avoid a repaint. Minor dent repairs typically run $50 to $150 per dent, per AAA. If the damage is only a scratch, a touch-up or scratch repair with blending runs $150 to $300. If the owner wants a temporary color or appearance change on a sound panel, a <a href="{{ '/blog/how-much-does-a-car-wrap-cost/' | relative_url }}">vinyl wrap</a> can be another route, although peeling paint and rough repairs can still require surface work before wrapping.</p>
 
 <p>A badly bent or rusted-through door can cross the point where replacement makes more sense. A new OEM door costs $500 to $1,200, plus $200 to $400 to fit and paint, for $700 to $1,600 total. A used door costs $200 to $500, plus fitting and paint. Do not assume a used same-color door will match perfectly. Age, sun exposure, paint-batch variation, and prior repairs can make two panels with the same factory paint code look different beside each other.</p>
 
@@ -303,17 +303,7 @@ schema: |
 <details class="faq"><summary>Is it cheaper to repaint a door or replace it?</summary><p>Repainting is usually cheaper: a standard repaint is $300 to $700. A new OEM door costs $500 to $1,200 plus $200 to $400 to fit and paint, $700 to $1,600 total. A used door costs $200 to $500 plus fitting and paint. Replace only when the door is bent, rusted through, or beyond repair.</p></details>
 <details class="faq"><summary>How much does Maaco charge to paint a car door?</summary><p>Maaco does not publish one fixed national door price. Pricing is quote-based by vehicle and location. Its paint choices are Basic, Preferred, and Premium, with one-, three-, and five-year warranties.</p></details>
 
-## Compare with other car projects
+## Related guides
 
-<p>If the whole car needs paint as well as the door, read <a href="{{ '/blog/how-much-does-it-cost-to-paint-a-car/' | relative_url }}">how much does it cost to paint a car</a> for the full method. If you would rather change the look without paint, a vinyl wrap is the usual alternative.</p>
-
-## Related links
-
-<div class="grid related-grid">
-<div class="card related-card"><div class="card-art" aria-hidden="true"><svg aria-hidden="true" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 5h12v11H2z"/><path d="M14 9h4l3 3v4h-7"/><circle cx="6" cy="18" r="1.8"/><circle cx="17" cy="18" r="1.8"/></svg></div><div class="card-top"><span class="card-cat">Car</span></div><h3><a href="{{ '/paint-a-car-cost-calculator/' | relative_url }}">Paint a Car Cost Calculator</a></h3><p class="price">$1,500 - $10,000</p><a class="card-cta" href="{{ '/paint-a-car-cost-calculator/' | relative_url }}">Calculate your price &rarr;</a></div>
-<div class="card related-card"><div class="card-art" aria-hidden="true"><svg aria-hidden="true" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12 12 3l10 9"/><path d="M6 10v10h12V10"/><path d="M9.5 14h2m2 0h2m-6 3h2m2 0h2"/></svg></div><div class="card-top"><span class="card-cat">Guide</span></div><h3><a href="{{ '/blog/how-much-does-it-cost-to-paint-a-car/' | relative_url }}">How Much Does It Cost to Paint a Car?</a></h3><p class="price">$1,500 - $10,000</p><a class="card-cta" href="{{ '/blog/how-much-does-it-cost-to-paint-a-car/' | relative_url }}">Read the guide &rarr;</a></div>
-<div class="card related-card"><div class="card-art" aria-hidden="true"><svg aria-hidden="true" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12 12 3l10 9"/><path d="M6 10v10h12V10"/><path d="M9.5 14h2m2 0h2m-6 3h2m2 0h2"/></svg></div><div class="card-top"><span class="card-cat">Guide</span></div><h3><a href="{{ '/blog/how-much-does-it-cost-to-paint-a-car-hood/' | relative_url }}">How Much Does It Cost to Paint a Car Hood?</a></h3><p class="price">$300 - $1,000</p><a class="card-cta" href="{{ '/blog/how-much-does-it-cost-to-paint-a-car-hood/' | relative_url }}">Read the guide &rarr;</a></div>
-</div>
-<ul class="chip-list">
-  <li><a href="{{ '/tools/' | relative_url }}">All Cost Calculators <span aria-hidden="true">&rarr;</span></a></li>
-</ul>
+- [Paint a Car Cost Calculator](/paint-a-car-cost-calculator/) - $1,500 to $10,000
+- [How Much Does It Cost to Paint a Car?](/blog/how-much-does-it-cost-to-paint-a-car/) - $1,500 to $10,000
