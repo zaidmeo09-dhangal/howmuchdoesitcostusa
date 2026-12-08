@@ -236,7 +236,7 @@ schema: |
 
 ## Repaint, wrap, or replace?
 
-<p>Repainting is not the cheapest answer for every damaged hood. If the paint is intact and the problem is only a dent, paintless dent repair may preserve the factory finish and avoid a repaint. If the hood is straight but the owner wants a temporary color or appearance change, a vinyl wrap can be another route, although peeling paint and rough repairs can still require surface work before wrapping. Read <a href="{{ '/blog/how-much-does-a-car-wrap-cost/' | relative_url }}">how much does it cost to wrap a car</a> for the wrap prices, and <a href="{{ '/blog/how-much-does-it-cost-to-remove-a-car-wrap/' | relative_url }}">car wrap removal cost</a> if the wrap has to come off later.</p>
+<p>Repainting is not the cheapest answer for every damaged hood. If the paint is intact and the problem is only a dent, paintless dent repair may preserve the factory finish and avoid a repaint. If the hood is straight but the owner wants a temporary color or appearance change, a vinyl wrap can be another route, although peeling paint and rough repairs can still require surface work before wrapping. Wrap prices are in <a href="{{ '/blog/how-much-does-a-car-wrap-cost/' | relative_url }}">how much does it cost to wrap a car</a>, and <a href="{{ '/blog/how-much-does-it-cost-to-remove-a-car-wrap/' | relative_url }}">car wrap removal cost</a> covers taking it off later.</p>
 
 <p>A badly bent or corroded hood can cross the point where replacement makes more sense. A full hood replacement costs $700 to $2,500, depending on the vehicle and repair, and that figure can overlap with a high-end repaint, so compare the price of a replacement hood, fitment, paint, transfer of hardware, and installation against the repair estimate. Do not assume a used same-color hood will match perfectly. Age, sun exposure, paint-batch variation, and prior repairs can make two panels with the same factory paint code look different beside each other.</p>
 
@@ -297,17 +297,8 @@ schema: |
 <details class="faq"><summary>Is repainting a hood worth it before selling a car?</summary><p>It can improve appearance, but the repaint does not automatically add its full cost to the sale price. Compare the repair bill with the vehicle's value and the discount a buyer would likely demand for the existing paint damage. A $500 repaint on a car worth $3,000 is a different decision than the same repaint on a car worth $15,000.</p></details>
 <details class="faq"><summary>Does insurance cover painting a car hood?</summary><p>If the hood was damaged in a covered event such as a collision or hail, comprehensive or collision cover usually pays for the repaint minus your deductible. Fading, peeling clear coat, and stone chips from normal driving are wear, not a covered event, so the owner pays. Check your policy before you book the shop.</p></details>
 
-## Compare with other car projects
+## Related guides
 
-<p>If the whole car needs paint as well as the hood, read <a href="{{ '/blog/how-much-does-it-cost-to-paint-a-car/' | relative_url }}">how much does it cost to paint a car</a> for the full method. A door is priced the same way, panel by panel: a standard professional repaint is about $300 to $700. Read <a href="{{ '/blog/how-much-does-it-cost-to-paint-a-car-door/' | relative_url }}">how much does it cost to paint a car door</a> for the door-only ranges. If you would rather change the look without paint, a vinyl wrap is the usual alternative.</p>
-
-## Related links
-
-<div class="grid related-grid">
-<div class="card related-card"><div class="card-art" aria-hidden="true"><svg aria-hidden="true" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 5h12v11H2z"/><path d="M14 9h4l3 3v4h-7"/><circle cx="6" cy="18" r="1.8"/><circle cx="17" cy="18" r="1.8"/></svg></div><div class="card-top"><span class="card-cat">Car</span></div><h3><a href="{{ '/paint-a-car-cost-calculator/' | relative_url }}">Paint a Car Cost Calculator</a></h3><p class="price">$1,500 - $10,000</p><a class="card-cta" href="{{ '/paint-a-car-cost-calculator/' | relative_url }}">Calculate your price &rarr;</a></div>
-<div class="card related-card"><div class="card-art" aria-hidden="true"><svg aria-hidden="true" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12 12 3l10 9"/><path d="M6 10v10h12V10"/><path d="M9.5 14h2m2 0h2m-6 3h2m2 0h2"/></svg></div><div class="card-top"><span class="card-cat">Guide</span></div><h3><a href="{{ '/blog/how-much-does-it-cost-to-paint-a-car/' | relative_url }}">How Much Does It Cost to Paint a Car?</a></h3><p class="price">$1,500 - $10,000</p><a class="card-cta" href="{{ '/blog/how-much-does-it-cost-to-paint-a-car/' | relative_url }}">Read the guide &rarr;</a></div>
-<div class="card related-card"><div class="card-art" aria-hidden="true"><svg aria-hidden="true" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12 12 3l10 9"/><path d="M6 10v10h12V10"/><path d="M9.5 14h2m2 0h2m-6 3h2m2 0h2"/></svg></div><div class="card-top"><span class="card-cat">Guide</span></div><h3><a href="{{ '/blog/how-much-does-a-car-wrap-cost/' | relative_url }}">How Much Does It Cost to Wrap a Car?</a></h3><p class="price">$2,500 - $5,500</p><a class="card-cta" href="{{ '/blog/how-much-does-a-car-wrap-cost/' | relative_url }}">Read the guide &rarr;</a></div>
-</div>
-<ul class="chip-list">
-  <li><a href="{{ '/tools/' | relative_url }}">All Cost Calculators <span aria-hidden="true">&rarr;</span></a></li>
-</ul>
+- [Paint a Car Cost Calculator](/paint-a-car-cost-calculator/) - $1,500 to $10,000
+- [How Much Does It Cost to Paint a Car?](/blog/how-much-does-it-cost-to-paint-a-car/) - $1,500 to $10,000
+- [How Much Does It Cost to Paint a Car Door?](/blog/how-much-does-it-cost-to-paint-a-car-door/) - $300 to $700
