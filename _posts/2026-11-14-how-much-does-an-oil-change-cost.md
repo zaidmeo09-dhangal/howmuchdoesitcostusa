@@ -110,7 +110,7 @@ schema: |
             "name": "Does a dealer oil change cost more?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Yes, usually. A dealer oil change costs about $100, while a quick lube shop is often the cheapest and fastest. A dealer may include a full inspection, while a quick lube shop is faster and cheaper."
+              "text": "Yes, usually. A dealer oil change costs about $100, while a quick lube shop is often the cheapest and fastest."
             }
           },
           {
@@ -357,7 +357,7 @@ A shop may add a new air filter, a cabin filter, a tire rotation, or a fluid top
 
 ## What happens if you skip an oil change
 
-<p>Skipping an oil change saves $45 to $75 now and risks a far bigger bill later. Old oil loses its ability to lubricate, so the engine wears faster, runs hotter, and collects more buildup. A low oil level, a warning light, or a loud engine are signs to check the oil at once, not at the next service. Hard driving shortens the interval, so a car that does short trips, towing, or dusty roads may need oil sooner than the manual interval. Time matters too, even if you barely drive: oil still needs changing about twice a year to stop gunk from building up, because short trips never warm the engine enough to burn off moisture. Follow your manual interval for mileage and for time, whichever comes first, and change oil late only if you accept the engine risk that comes with it.</p>
+<p>Skipping an oil change saves $45 to $75 now and risks a far bigger bill later. Old oil loses its ability to lubricate, so the engine wears faster, runs hotter, and collects more buildup. A low oil level, a warning light, or a loud engine are signs to check the oil at once, not at the next service. Short trips, towing, or dusty roads also shorten the interval. Time matters too, even if you barely drive: oil still needs changing about twice a year to stop gunk from building up, because short trips never warm the engine enough to burn off moisture. Follow your manual interval for mileage and for time, whichever comes first, and changing oil late means accepting the engine risk that comes with it.</p>
 
 ## Benefits of regular oil changes
 
@@ -384,7 +384,7 @@ A shop may add a new air filter, a cabin filter, a tire rotation, or a fluid top
 <details class="faq"><summary>Why was my oil change bill higher than the advertised price?</summary><p>Extra quarts cost $7 to $12 each over 5 quarts, an OEM or cartridge filter adds $5 to $25, access labor adds $10 to $30, and shop supplies and disposal add $5 to $15, per MotorTriage.</p></details>
 <details class="faq"><summary>How much does an oil change cost per year?</summary><p>At 12,000 miles a year, conventional oil costs about $135 a year, synthetic blend about $104 a year, and full synthetic about $90 a year, because full synthetic lasts up to 10,000 miles between changes.</p></details>
 <details class="faq"><summary>How much does an oil change cost for an SUV?</summary><p>About $94 for a full synthetic change, because SUVs and trucks cost about 25 percent more than a typical car. A full synthetic change that costs $75 for a car costs about $94 for a larger vehicle.</p></details>
-<details class="faq"><summary>Does a dealer oil change cost more?</summary><p>Yes, usually. A dealer oil change costs about $100, while a quick lube shop is often the cheapest and fastest. A dealer may include a full inspection, while a quick lube shop is faster and cheaper.</p></details>
+<details class="faq"><summary>Does a dealer oil change cost more?</summary><p>Yes, usually. A dealer oil change costs about $100, while a quick lube shop is often the cheapest and fastest.</p></details>
 <details class="faq"><summary>How often should I change oil if I barely drive?</summary><p>About twice a year, even if the miles are low. Oil still needs changing on time to stop gunk from building up, so follow your manual interval for mileage and for time, whichever comes first.</p></details>
 <details class="faq"><summary>How much does an oil change cost?</summary><p>About $75 typical for a full synthetic oil change, in a sample range of $45 to $140. Conventional oil costs $35 to $75, synthetic blend $40 to $100, and full synthetic $65 to $125. Use the Oil Change Cost Calculator to price your own car.</p></details>
 <details class="faq"><summary>Is $100 a lot for an oil change?</summary><p>It depends on the oil and the shop. $100 is above the $75 typical price for a full synthetic change, but it sits inside the $45 to $140 sample range, and a dealer oil change costs about $100. Ask the shop for a breakdown of the $100 before you agree to it.</p></details>
