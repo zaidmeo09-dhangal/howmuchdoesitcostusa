@@ -357,8 +357,6 @@ Packing, storage, and specialty items such as pianos, safes, and pool tables add
 <li><strong>Confirm the details the day before.</strong> Check the date, arrival time, crew size, payment method, and your new address, so nothing is left to guess on moving day.</li>
 </ol>
 
-## Other costs after a move
-
 ## How much do movers cost per hour?
 
 <p>Local moves are priced by the hour, and the crew size sets the hourly rate. A sample rate is $80 to $120 per hour for 2 movers and a truck, and most local moves have a minimum of 2 to 3 hours. That puts the minimum charge at $160 to $360: 2 hours at $80 is $160, and 3 hours at $120 is $360. Larger crews cost more per hour, and they also finish faster, so a bigger crew can cost less in total on a large home even though the hourly rate is higher. Ask each mover for the crew size and the minimum hours on the written quote, so you can work out the lowest possible bill before you compare quotes.</p>
@@ -369,7 +367,7 @@ Packing, storage, and specialty items such as pianos, safes, and pool tables add
 
 ## How much do movers cost in big cities?
 
-<p>Big cities usually cost more than small towns, because labor, parking, and access cost more there. Movers in Chicago, San Francisco, and the Bay Area often charge above the national average, so treat the ranges on this page as a starting point and get 3 written quotes from local movers in your city before you book.</p>
+<p>Big cities usually cost more than small towns, because labor, parking, and access cost more there. Movers in Chicago and the San Francisco Bay Area often charge above the national average, so treat the ranges on this page as a starting point and get 3 written quotes from local movers in your city before you book.</p>
 
 ## Before moving day checklist
 
@@ -388,7 +386,7 @@ Packing, storage, and specialty items such as pianos, safes, and pool tables add
 
 ## Costs people forget to budget
 
-<p>The mover quote is not the whole move budget. Competitor guides from This Old House and FreightWaves list the same forgotten costs again and again, and none of them appear on a standard mover quote. Plan for meals while your kitchen is packed, pet boarding or pet transport, cleaning for the old home and the new home, and temporary lodging if your move-in and move-out dates do not line up. Lost wages count too, if you need time off work to handle the move. Parking is easy to miss: some cities and apartment complexes need a pre-arranged permit to park a truck. A cancellation or rescheduling fee can also apply if you change the date at short notice. None of these are mover charges, but they all come out of the same budget, so list them before you set the move budget.</p>
+<p>The mover quote is not the whole move budget. Guides from This Old House and FreightWaves list the same forgotten costs again and again, and none of them appear on a standard mover quote. Plan for meals while your kitchen is packed, pet boarding or pet transport, cleaning for the old home and the new home, and temporary lodging if your move-in and move-out dates do not line up. Lost wages count too, if you need time off work to handle the move. Parking is easy to miss: some cities and apartment complexes need a pre-arranged permit to park a truck. A cancellation or rescheduling fee can also apply if you change the date at short notice. None of these are mover charges, but they all come out of the same budget, so list them before you set the move budget.</p>
 
 ## Broker or carrier: who is actually moving you
 
