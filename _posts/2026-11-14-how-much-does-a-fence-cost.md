@@ -200,7 +200,7 @@ Length is the biggest price driver, because every extra foot needs more posts, p
 
 ### Material choice
 
-Chain link is the cheapest per foot, and wood privacy is the cheapest full privacy fence up front. Vinyl costs the most to install in these sample ranges. The right choice depends on privacy, looks, and how much care you want to do later.
+Chain link is the cheapest per foot, and wood privacy is the cheapest full privacy fence up front. Vinyl costs the most of the three headline materials to install. The right choice depends on privacy, looks, and how much care you want to do later.
 
 ### Height and style
 
@@ -374,7 +374,7 @@ Labor runs $10 to $30 per linear foot and is about half the job, per Quotsey, so
 
 ## Before you build
 
-Check these five things before anyone digs. A property survey costs $200 to $545, per BuilderMuse, and it settles where the fence can legally go. Call 811 before digging, which is free, per BuilderMuse, so buried lines get marked. Check your HOA rules, because many HOAs limit material, style, and height. Check your city setback rules, because a fence usually must sit inside your line, not on it. Check your city height cap, because front yard fences are often limited to a lower height than backyard fences. A permit costs $40 to $150, per HomeAdvisor and HomeGuide, depending on the city. Angi puts a typical fence permit lower, at $20 to $60.
+Check these six things before anyone digs. A property survey costs $200 to $545, per BuilderMuse, and it settles where the fence can legally go. Call 811 before digging, which is free, per BuilderMuse, so buried lines get marked. Check your HOA rules, because many HOAs limit material, style, and height. Check your city setback rules, because a fence usually must sit inside your line, not on it. Check your city height cap, because front yard fences are often limited to a lower height than backyard fences. A permit costs $40 to $150, per HomeAdvisor and HomeGuide, depending on the city. Angi puts a typical fence permit lower, at $20 to $60.
 
 ## What is included and what is not included
 
