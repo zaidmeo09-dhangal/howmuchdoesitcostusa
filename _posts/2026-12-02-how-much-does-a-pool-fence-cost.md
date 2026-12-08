@@ -330,7 +330,3 @@ schema: |
 <details class="faq"><summary>Do I need a permit for a pool fence?</summary><p>Often yes. Pool fences usually need a building permit, per Angi, because of the safety rules involved. Check with your local city government or your contractor before work begins.</p></details>
 <details class="faq"><summary>How much does a mesh pool fence cost?</summary><p>Mesh costs $7 to $10 per linear foot for the material, per Angi, so a 150 ft mesh fence is about $1,050 to $1,500 in material before labor and gates. Mesh is the cheapest pool fence material in the Angi table.</p></details>
 <details class="faq"><summary>Is it cheaper to repair or replace a pool fence?</summary><p>Repair is cheaper: fixing a pool fence usually costs $100 to $500, per Angi. Replace the fence when it is old, rotted, rusted, or cannot be brought up to code; a replacement costs $1,500 to $10,000.</p></details>
-
-## Related guides
-
-- [Fence Cost Calculator](/fence-cost-calculator/) - $3,310 to $8,510
