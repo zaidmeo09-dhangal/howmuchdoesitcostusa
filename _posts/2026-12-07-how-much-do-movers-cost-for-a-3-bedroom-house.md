@@ -218,7 +218,7 @@ schema: |
 
 <p>Season is the second driver. May through September is the busy season for most movers, per Angi, and rates rise with demand. Weekends and the start and end of the month also cost more than a mid-week, mid-month move, when crews have open dates. Angi puts the off-season at October through April for lower moving company rates. If your dates allow it, a mid-week move in the off-season is the cheapest date to pick.</p>
 
-<p>Specialty items are the third driver, and a 3-bedroom house usually has at least one. A piano costs $200 to $1,000 to move, per the current Angi piano page, with an average of $400, and This Old House puts the piano add-on at $150 to $350 on top of standard moving fees. A pool table costs $375 to $1,500, a hot tub $300 to $1,200, and a car $1,000 to $2,000, per Angi. Each one is priced on top of the main move, so get every specialty item as its own line on the written quote. For the full piano breakdown, read <a href="{{ '/blog/how-much-do-piano-movers-cost/' | relative_url }}">how much do piano movers cost</a>.</p>
+<p>Specialty items are the third driver, and a 3-bedroom house usually has at least one. A <a href="{{ '/blog/how-much-do-piano-movers-cost/' | relative_url }}">piano</a> costs $200 to $1,000 to move, per the current Angi piano page, with an average of $400, and This Old House puts the piano add-on at $150 to $350 on top of standard moving fees. A pool table costs $375 to $1,500, a hot tub $300 to $1,200, and a car $1,000 to $2,000, per Angi. Each one is priced on top of the main move, so get every specialty item as its own line on the written quote.</p>
 
 <p>Packing, storage, and permits are the last drivers. Professional packing averages about $1,000, with a range of $280 to $2,200, per Angi, and This Old House puts packing labor at about $50 per hour per mover. Storage runs $20 to $450 per month, per Angi, and a 10-by-10 storage unit averages about $108 per month, per SpareFoot via This Old House. A moving permit to park the truck costs $10 to $80, per Angi. Decide what you need before you ask for quotes, and get every extra charge listed in writing.</p>
 
@@ -267,8 +267,6 @@ schema: |
 <li><strong>Confirm the details the day before.</strong> Check the date, the arrival time, the crew size, the payment method, and your new address, so nothing is left to guess on moving day. Pack a moving bag the night before with the contract, the estimate, and your identification, and keep it with you.</li>
 </ol>
 
-<p>Read <a href="{{ '/blog/how-much-do-movers-cost/' | relative_url }}">how much do movers cost</a> for the full method behind the main move, including the weight math, the hourly rates, and the 110 percent rule. If the move is a 1 bedroom apartment instead of a house, read <a href="{{ '/blog/how-much-do-movers-cost-for-a-1-bedroom-apartment/' | relative_url }}">how much do movers cost for a 1 bedroom apartment</a> for the apartment prices, which run lower because the load is smaller and the crew is smaller.</p>
-
 ## How to save money on a 3 bedroom move
 
 <ul class="checklist">
@@ -295,17 +293,7 @@ schema: |
 <details class="faq"><summary>Is it cheaper to hire movers or rent a truck for a 3 bedroom house?</summary><p>Yes, a truck is cheaper in cash. This Old House Boston quotes put a local full-service move at $1,250 to $1,700 against $234 for a truck rental plus fuel, and a container at $736 to $1,104. The movers do all the work, which is what the extra money buys.</p></details>
 <details class="faq"><summary>How much does it cost to move a 3 bedroom house with a piano?</summary><p>A piano costs $200 to $1,000 to move, per the current Angi piano page, with an average of $400. This Old House puts the piano add-on at $150 to $350 on top of standard moving fees. Get the piano as its own line item on the quote.</p></details>
 
-## Compare with other moving projects
+## Related guides
 
-<p>If the move is a 1 bedroom apartment instead of a house, the apartment prices are in the 1 bedroom guide. If the move includes a piano, price the piano as its own line item with the piano guide.</p>
-
-## Related links
-
-<div class="grid related-grid">
-<div class="card related-card"><div class="card-art" aria-hidden="true"><svg aria-hidden="true" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 5h12v11H2z"/><path d="M14 9h4l3 3v4h-7"/><circle cx="6" cy="18" r="1.8"/><circle cx="17" cy="18" r="1.8"/></svg></div><div class="card-top"><span class="card-cat">Moving</span></div><h3><a href="{{ '/movers-cost-calculator/' | relative_url }}">Movers Cost Calculator</a></h3><p class="price">$843 - $1,637</p><a class="card-cta" href="{{ '/movers-cost-calculator/' | relative_url }}">Calculate your price &rarr;</a></div>
-<div class="card related-card"><div class="card-art" aria-hidden="true"><svg aria-hidden="true" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12 12 3l10 9"/><path d="M6 10v10h12V10"/><path d="M9.5 14h2m2 0h2m-6 3h2m2 0h2"/></svg></div><div class="card-top"><span class="card-cat">Guide</span></div><h3><a href="{{ '/blog/how-much-do-movers-cost/' | relative_url }}">How Much Do Movers Cost?</a></h3><p class="price">$843 - $1,637</p><a class="card-cta" href="{{ '/blog/how-much-do-movers-cost/' | relative_url }}">Read the guide &rarr;</a></div>
-<div class="card related-card"><div class="card-art" aria-hidden="true"><svg aria-hidden="true" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12 12 3l10 9"/><path d="M6 10v10h12V10"/><path d="M9.5 14h2m2 0h2m-6 3h2m2 0h2"/></svg></div><div class="card-top"><span class="card-cat">Guide</span></div><h3><a href="{{ '/blog/how-much-do-movers-cost-for-a-1-bedroom-apartment/' | relative_url }}">How Much Do Movers Cost for a 1 Bedroom Apartment?</a></h3><p class="price">$646 - $1,254</p><a class="card-cta" href="{{ '/blog/how-much-do-movers-cost-for-a-1-bedroom-apartment/' | relative_url }}">Read the guide &rarr;</a></div>
-</div>
-<ul class="chip-list">
-  <li><a href="{{ '/tools/' | relative_url }}">All Cost Calculators <span aria-hidden="true">&rarr;</span></a></li>
-</ul>
+- [Movers Cost Calculator](/movers-cost-calculator/) - $843 to $1,637
+- [How Much Do Movers Cost?](/blog/how-much-do-movers-cost/) - $843 to $1,637
