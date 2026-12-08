@@ -137,7 +137,7 @@ schema: |
 <tr><th>Move distance</th><th>Our sample (studio)</th><th>Angi</th><th>Seattle studio (Angi)</th></tr>
 </thead>
 <tbody>
-<tr><td>Local, under 50 miles</td><td>$750 typical, $510 to $990</td><td>No studio row; 1 bedroom local $250 to $700</td><td>$200 to $700</td></tr>
+<tr><td>Local, under 50 miles</td><td>$750 typical, $510 to $990</td><td>No studio row; 1 bedroom local $400 to $1,600</td><td>$200 to $700</td></tr>
 <tr><td>50 to 100 miles</td><td>$1,050 typical, $714 to $1,386</td><td>$700 to $2,500 at 250 miles (1 to 2 bedrooms)</td><td>Not published</td></tr>
 <tr><td>100 to 500 miles</td><td>$1,575 typical, $1,071 to $2,079</td><td>$1,000 to $3,000 at 500 miles (1 to 2 bedrooms); Studio/1 out of state $700 to $3,000</td><td>$1,022 to $2,510 long-distance</td></tr>
 <tr><td>Over 500 miles</td><td>$2,250 typical, $1,530 to $2,970</td><td>$1,400 to $3,500 at 1,000 miles; $2,000 to $6,000 at 2,000+ miles (1 to 2 bedrooms)</td><td>Not published</td></tr>
@@ -147,7 +147,7 @@ schema: |
 
 <p class="note">Seattle figures are quotes from Seattle, not national prices. The Angi 1 to 2 bedroom mileage ranges are for 1 to 2 bedrooms, not studios, and are shown because Angi publishes no studio mileage table. Long distance costs about 2.1 times the local price in our sample ranges: $750 times 2.1 equals $1,575 for a studio move of 100 to 500 miles, and $750 times 3 equals $2,250 for a move over 500 miles.</p>
 
-<p>Our $750 local typical sits above Angi's $250 to $700 local band for a 1-bedroom apartment, the closest published Angi band. The difference is the minimum: most local moves have a 2 to 3 hour minimum, and a 2-mover crew at our sample rate of $80 to $120 per hour puts the floor at $160 to $360 before travel time, the truck, and fuel. The Seattle studio local band of $200 to $700 shows the same spread in one city. Treat $750 as the number to plan around and get 3 written quotes for the real price.</p>
+<p>Our $750 local typical sits inside Angi's $400 to $1,600 local band for a 1-bedroom apartment, the closest published Angi band. A studio costs about the same as a small 1-bedroom move, and the minimum still sets the floor: most local moves have a 2 to 3 hour minimum, and a 2-mover crew at our sample rate of $80 to $120 per hour puts the floor at $160 to $360 before travel time, the truck, and fuel. The Seattle studio local band of $200 to $700 shows the same spread in one city. Treat $750 as the number to plan around and get 3 written quotes for the real price.</p>
 
 <p>The long-distance samples line up better with Angi. Our $1,575 for 100 to 500 miles sits inside Angi's $1,000 to $3,000 band at 500 miles for 1 to 2 bedrooms, inside the Studio/1 out-of-state band of $700 to $3,000, and inside the Seattle studio long-distance band of $1,022 to $2,510. Our $2,250 over 500 miles sits inside Angi's $1,400 to $3,500 band at 1,000 miles for 1 to 2 bedrooms. When the sources land in the same range, the range is the number to plan around.</p>
 
@@ -170,7 +170,7 @@ schema: |
 </table>
 </div>
 
-<p>Take a 2-mover crew working 3 hours at $100 per hour, the middle of the Angi $60 to $200 band: 3 hours times $100 is $300 in crew time. Across the full band the same 3 hours runs $180 to $600 in labor alone: 3 times $60 is $180, and 3 times $200 is $600. The final bill is higher than the labor alone because the quote also covers travel time, the truck and fuel, the padding and dollies, and then adds stairs and access fees on top. That is why a job with $300 of crew time still lands near the $750 typical total.</p>
+<p>Take a 2-mover crew working 3 hours at $100 per hour, inside the Angi $60 to $200 band: 3 hours times $100 is $300 in crew time. Across the full band the same 3 hours runs $180 to $600 in labor alone: 3 times $60 is $180, and 3 times $200 is $600. The final bill is higher than the labor alone because the quote also covers travel time, the truck and fuel, the padding and dollies, and then adds stairs and access fees on top. That is why a job with $300 of crew time still lands near the $750 typical total.</p>
 
 <p class="note">Neither Angi nor This Old House publishes how many hours a studio move takes, so the 3 hours in the example above is an example from our calculator, which prices a studio move at 2 movers for 2 to 3 hours of labor, not a quoted average. Most local moves have a minimum of 2 to 3 hours, so a small job still pays for the minimum even when the loading itself is quick. At our sample rate that puts the minimum charge at $160 to $360: 2 hours at $80 is $160, and 3 hours at $120 is $360.</p>
 
@@ -249,7 +249,7 @@ schema: |
 
 <p>Packing is the biggest extra on most studio moves. Professional packing services cost around $1,000 on average, with a range of $280 to $2,200 depending on your home size and the number of belongings, per Angi, and that price includes materials like boxes, tape, and padding. This Old House puts packing labor at about $50 per hour per mover. A studio sits at the low end of the packing range because there is one room to pack, not four. If you pack yourself, budget for the materials and the time: a studio takes an evening or a weekend of packing, not a week.</p>
 
-<p>Insurance is where the weight rule matters. Released value cover is included in most quotes and pays $0.60 per pound, which is the federal minimum for interstate moves. On a studio load that pays little on any single light but valuable item: a 100 pound item pays $60, since 100 times $0.60 is $60, which is far below the replacement cost of a television or a laptop. Full-value protection pays about 1 percent to 2 percent of the declared value, so a $20,000 studio costs $200 to $400 to cover in full: 1 percent of $20,000 is $200, and 2 percent is $400. Before the move, photograph the expensive items and write down the serial numbers.</p>
+<p>Insurance is where the weight rule matters. Released value cover is included in most quotes and pays $0.60 per pound, which is the federal minimum for interstate moves. On a studio load that pays little on any single light but valuable item: a 100 pound item pays $60, since 100 times $0.60 is $60, which is far below the replacement cost of a television or a laptop. Full-value protection costs about 1 percent to 2 percent of the declared value, so a $20,000 studio costs $200 to $400 to cover in full: 1 percent of $20,000 is $200, and 2 percent is $400. Before the move, photograph the expensive items and write down the serial numbers.</p>
 
 <figure><img src="/assets/images/blog/movers-studio-apartment-cost/woman-packing-clothes.webp" alt="Woman packing clothes into carton boxes for a move" width="720" height="480" loading="lazy"></figure>
 
