@@ -94,7 +94,7 @@ schema: |
             "name": "How much does roof pitch add to the cost?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "WhatHomeCosts puts a 4:12 to 8:12 pitch at base to 5 to 10% more, 8:12 to 12:12 at about 15 to 25% more, and 12:12 and over at up to about 30% more. On a $9,180 roof, 30% more is $9,180 x 1.30 = $11,934."
+              "text": "WhatHomeCosts puts a 4:12 to 8:12 pitch at base price to 10% more, 8:12 to 12:12 at about 15 to 25% more, and 12:12 and over at up to about 30% more. On a $9,180 roof, 30% more is $9,180 x 1.30 = $11,934."
             }
           },
           {
@@ -212,7 +212,7 @@ schema: |
 </table>
 </div>
 
-<p class="note">For asphalt shingle, the typical $9,180 works out to about $5.10 per sq ft for a 1,800 sq ft roof. Metal and clay tile cost more up front, but they last much longer. Asphalt roof replacement cost is the lowest of the three materials in the table above. Split by grade, WhatHomeCosts puts 3-tab asphalt at $3 to $5 per sq ft and architectural asphalt at $4 to $7 per sq ft, so the calculator default of $5.10 per sq ft sits inside the architectural range.</p>
+<p class="note">For asphalt shingle, the typical $9,180 works out to about $5.10 per sq ft for a 1,800 sq ft roof. Metal and clay tile cost more up front, but they last much longer. Asphalt is the cheapest of the three materials in the table above. Split by grade, WhatHomeCosts puts 3-tab asphalt at $3 to $5 per sq ft and architectural asphalt at $4 to $7 per sq ft, so the calculator default of $5.10 per sq ft sits inside the architectural range.</p>
 
 ## Roof replacement cost by roof size
 
@@ -236,7 +236,7 @@ schema: |
 </table>
 </div>
 
-<p class="note"><a href="https://www.thisoldhouse.com/roofing/new-roof-cost" target="_blank" rel="noopener">This Old House</a> puts the average US roof at about 1,700 sq ft and an asphalt roof that size at $8,772, which works out to $5.16 per sq ft. Price the rest of the exterior too with the <a href="{{ '/fence-cost-calculator/' | relative_url }}">Fence Cost Calculator</a> before you set the budget.</p>
+<p class="note"><a href="https://www.thisoldhouse.com/roofing/new-roof-cost" target="_blank" rel="noopener">This Old House</a> puts the average US roof at about 1,700 sq ft and an asphalt roof that size at $8,772, which works out to $5.16 per sq ft.</p>
 
 ## Full line-item breakdown: a 20-square architectural asphalt roof
 
@@ -304,7 +304,7 @@ Removing the old roof, hauling it away, and disposing of it adds labor and dump 
 
 ### Location and labor rates
 
-Labor rates vary across the USA, and big cities usually cost more than small towns for the same roof. Local building codes can also add cost, for example when ice and water shield is required. Labor is the largest line after materials: in the worked example on this page, labor is $4,250 of the $11,125 total. How much does it cost to replace a roof in Boston? It depends on Boston labor rates and local permit fees, which differ from the national sample ranges on this page.
+Labor rates vary across the USA, and big cities usually cost more than small towns for the same roof. Local building codes can also add cost, for example when ice and water shield is required. Labor is the largest single line in the worked example on this page, at $4,250 of the $11,125 total. How much does it cost to replace a roof in Boston? It depends on Boston labor rates and local permit fees, which differ from the national sample ranges on this page.
 
 ### Permits and disposal
 
@@ -362,8 +362,6 @@ Most US cities require a permit for a full roof replacement, and the permit fee 
 <li><strong>Sign a detailed contract.</strong> The contract should list the material, the brand, the color, the price, the start date, the payment schedule, the per-sheet decking price, and both warranties: workmanship and manufacturer material.</li>
 </ol>
 
-## Other exterior costs
-
 ## Roof cost by pitch
 
 <p>Steeper roofs cost more because the crew works slower and needs more safety gear. The percentages below are applied to the calculator default of $9,180 for a 1,800 sq ft asphalt roof.</p>
@@ -377,7 +375,7 @@ Most US cities require a permit for a full roof replacement, and the permit fee 
 </thead>
 <tbody>
 <tr><td>Under 4:12</td><td>Base price</td><td>$9,180</td></tr>
-<tr><td>4:12 to 8:12</td><td>Base to 5 to 10% more</td><td>$9,180 to $10,098</td></tr>
+<tr><td>4:12 to 8:12</td><td>Base price to 10% more</td><td>$9,180 to $10,098</td></tr>
 <tr><td>8:12 to 12:12</td><td>About 15 to 25% more</td><td>$10,557 to $11,475</td></tr>
 <tr><td>12:12 and over</td><td>Up to about 30% more</td><td>Up to $11,934</td></tr>
 </tbody>
@@ -427,7 +425,7 @@ Most US cities require a permit for a full roof replacement, and the permit fee 
 <details class="faq"><summary>When is it cheapest?</summary><p>Late fall and winter are usually the cheapest times, because roofers have fewer jobs booked. Summer and the weeks after a big storm are the busiest and the priciest.</p></details>
 <details class="faq"><summary>What is not included?</summary><p>Gutters, skylights, and structural repairs are usually not included in a standard roof quote. Ask each roofer to list these items, so you know what the price does and does not cover.</p></details>
 <details class="faq"><summary>Does homeowners insurance pay for a new roof?</summary><p>Storm damage is often covered, while wear and age are usually excluded. You pay the deductible first, and the insurer pays the covered cost above it.</p></details>
-<details class="faq"><summary>How much does roof pitch add to the cost?</summary><p>WhatHomeCosts puts a 4:12 to 8:12 pitch at base to 5 to 10% more, 8:12 to 12:12 at about 15 to 25% more, and 12:12 and over at up to about 30% more. On a $9,180 roof, 30% more is $9,180 x 1.30 = $11,934.</p></details>
+<details class="faq"><summary>How much does roof pitch add to the cost?</summary><p>WhatHomeCosts puts a 4:12 to 8:12 pitch at base price to 10% more, 8:12 to 12:12 at about 15 to 25% more, and 12:12 and over at up to about 30% more. On a $9,180 roof, 30% more is $9,180 x 1.30 = $11,934.</p></details>
 <details class="faq"><summary>How much does a roof cost per year?</summary><p>An asphalt roof at $9,180 costs $459 a year over 20 years and $306 a year over 30 years. A metal roof at $17,100 costs about $428 a year over 40 years and about $244 a year over 70 years.</p></details>
 <details class="faq"><summary>How do I know my roof needs replacing?</summary><p>Look for missing, cracked, or curling shingles, granules in the gutters, daylight in the attic, and water stains inside. Replace if the roof is 20 or more years old, or if damage covers more than 20 percent of the roof surface.</p></details>
 <details class="faq"><summary>How much does it cost to replace a roof?</summary><p>A typical 1,800 sq ft asphalt shingle roof costs about $9,180 to replace, with a sample range of $7,528 to $11,475. Metal costs $13,500 to $21,000 with a typical total of $17,100, and clay tile costs $16,000 to $25,000 with a typical total of $21,600.</p></details>
