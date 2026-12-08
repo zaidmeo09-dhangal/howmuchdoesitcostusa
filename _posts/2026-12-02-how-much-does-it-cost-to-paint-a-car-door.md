@@ -305,5 +305,4 @@ schema: |
 
 ## Related guides
 
-- [Paint a Car Cost Calculator](/paint-a-car-cost-calculator/) - $1,500 to $10,000
 - [How Much Does It Cost to Paint a Car?](/blog/how-much-does-it-cost-to-paint-a-car/) - $1,500 to $10,000
