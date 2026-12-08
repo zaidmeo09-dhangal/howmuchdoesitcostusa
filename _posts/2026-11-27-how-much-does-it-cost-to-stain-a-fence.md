@@ -298,7 +298,7 @@ Pros work best in cool, low-wind weather, per Angi, so regions with harsh winter
 </table>
 </div>
 
-<p class="note">Paint lasts longer, but it costs more up front because of the primer and the extra coat, and recoating means stripping the old paint first. Stain is cheaper to apply and easier to refresh, which is why most wood fences are stained rather than painted. A pool fence is a different job again, because it must be at least 4 ft high with a self-closing, self-latching gate. Read <a href="{{ '/blog/how-much-does-a-pool-fence-cost/' | relative_url }}">how much does a pool fence cost</a> before you price one. If you are pricing a full exterior paint job as well, read <a href="{{ '/blog/how-much-does-it-cost-to-paint-a-house/' | relative_url }}">how much it costs to paint a house</a>.</p>
+<p class="note">Paint lasts longer, but it costs more up front because of the primer and the extra coat, and recoating means stripping the old paint first. Stain is cheaper to apply and easier to refresh, which is why most wood fences are stained rather than painted. A <a href="{{ '/blog/how-much-does-a-pool-fence-cost/' | relative_url }}">pool fence</a> is a different job again, because it must be at least 4 ft high with a self-closing, self-latching gate.</p>
 
 ## When to stain a fence
 
@@ -328,18 +328,7 @@ Pros work best in cool, low-wind weather, per Angi, so regions with harsh winter
 <details class="faq"><summary>When should you stain a new fence?</summary><p>Wait about 6 to 8 weeks after installation so the wood dries, per HomeAdvisor. Staining too soon stops the stain from soaking in properly.</p></details>
 <details class="faq"><summary>Should you stain both sides of a fence?</summary><p>Yes, stain both sides when you can, per HomeAdvisor. Both sides cost about 80% more than one side, per Angi, and the extra coat protects the wood from weather on both faces.</p></details>
 
-## Compare with other home projects
+## Related guides
 
-<p>If you are pricing a full exterior refresh, read <a href="{{ '/blog/how-much-does-a-fence-cost/' | relative_url }}">how much a fence costs to install</a> and <a href="{{ '/blog/how-much-does-it-cost-to-replace-a-roof/' | relative_url }}">how much it costs to replace a roof</a>, and price the paintwork with the <a href="{{ '/house-painting-cost-calculator/' | relative_url }}">House Painting Cost Calculator</a>. If the fence is for a new home, see <a href="{{ '/blog/how-much-do-movers-cost/' | relative_url }}">how much movers cost</a>.</p>
-
-## Related links
-
-<div class="grid related-grid">
-<div class="card related-card"><div class="card-art" aria-hidden="true"><svg aria-hidden="true" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 3v18M10 3v18M16 3v18M20 3v18"/><path d="M3 8h18M3 16h18"/></svg></div><div class="card-top"><span class="card-cat">Home</span></div><h3><a href="{{ '/fence-cost-calculator/' | relative_url }}">Fence Cost Calculator</a></h3><p class="price">$3,310 - $8,510</p><a class="card-cta" href="{{ '/fence-cost-calculator/' | relative_url }}">Calculate your price &rarr;</a></div>
-<div class="card related-card"><div class="card-art" aria-hidden="true"><svg aria-hidden="true" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12 12 3l10 9"/><path d="M6 10v10h12V10"/><path d="M9.5 14h2m2 0h2m-6 3h2m2 0h2"/></svg></div><div class="card-top"><span class="card-cat">Guide</span></div><h3><a href="{{ '/blog/how-much-does-a-fence-cost/' | relative_url }}">How Much Does a Fence Cost?</a></h3><p class="price">$3,000 - $7,500</p><a class="card-cta" href="{{ '/blog/how-much-does-a-fence-cost/' | relative_url }}">Read the guide &rarr;</a></div>
-<div class="card related-card"><div class="card-art" aria-hidden="true"><svg aria-hidden="true" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4h13v6H3z"/><path d="M16 7h2a2 2 0 0 1 2 2v2"/><path d="M18 11v7a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-4"/></svg></div><div class="card-top"><span class="card-cat">Home</span></div><h3><a href="{{ '/house-painting-cost-calculator/' | relative_url }}">House Painting Cost Calculator</a></h3><p class="price">$2,800 - $6,800</p><a class="card-cta" href="{{ '/house-painting-cost-calculator/' | relative_url }}">Calculate your price &rarr;</a></div>
-<div class="card related-card"><div class="card-art" aria-hidden="true"><svg aria-hidden="true" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12 12 3l10 9"/><path d="M6 10v10h12V10"/><path d="M9.5 14h2m2 0h2m-6 3h2m2 0h2"/></svg></div><div class="card-top"><span class="card-cat">Guide</span></div><h3><a href="{{ '/blog/how-much-does-it-cost-to-replace-a-roof/' | relative_url }}">How Much Does It Cost to Replace a Roof?</a></h3><p class="price">$7,528 - $11,475</p><a class="card-cta" href="{{ '/blog/how-much-does-it-cost-to-replace-a-roof/' | relative_url }}">Read the guide &rarr;</a></div>
-</div>
-<ul class="chip-list">
-  <li><a href="{{ '/tools/' | relative_url }}">All Cost Calculators <span aria-hidden="true">&rarr;</span></a></li>
-</ul>
+- [Fence Cost Calculator](/fence-cost-calculator/) - $3,310 to $8,510
+- [How Much Does a Fence Cost?](/blog/how-much-does-a-fence-cost/) - $3,000 to $7,500
