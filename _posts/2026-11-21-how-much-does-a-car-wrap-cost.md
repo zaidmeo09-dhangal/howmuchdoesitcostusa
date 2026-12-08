@@ -325,7 +325,7 @@ schema: |
 </table>
 </div>
 
-<p class="note">A repaint costs $1,500 to $10,000 by quality, and a standard repaint for a sedan costs about $3,500, the same as a sedan full wrap. Read the full comparison in <a href="{{ '/blog/how-much-does-it-cost-to-paint-a-car/' | relative_url }}">How Much Does It Cost to Paint a Car?</a> before you decide.</p>
+<p class="note">A repaint costs $1,500 to $10,000 by quality, and a standard repaint for a sedan costs about $3,500, the same as a sedan full wrap. The full comparison is in <a href="{{ '/blog/how-much-does-it-cost-to-paint-a-car/' | relative_url }}">How Much Does It Cost to Paint a Car?</a>.</p>
 
 ## Wrap and resale value
 
@@ -464,14 +464,6 @@ Shop labor rates vary by city and cost of living, the same way any skilled trade
 <details class="faq"><summary>How much does it cost to wrap a car yourself?</summary><p>Standard film costs $2.80 to $3.50 per sq ft, and a car needs about 255 sq ft of film, before tools, prep, and the days the job takes. A DIY wrap costs less in cash than a pro shop and far more in time and risk, and a bad DIY job can cost more to strip and redo than the pro price.</p></details>
 <details class="faq"><summary>Why do quotes for the same car differ?</summary><p>Labor rate, film brand, finish, disassembly, prep, and city all move a quote. One shop may remove mirrors, badges, and handles and wrap the edges, while another wraps around them. Ask each shop for an itemized quote that lists coverage, film brand and series, labor, and prep, then compare the same job.</p></details>
 
-## Related links
+## Related guides
 
-<div class="grid related-grid">
-<div class="card related-card"><div class="card-art" aria-hidden="true"><svg aria-hidden="true" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 11 6 7.2A2 2 0 0 1 7.9 6h8.2a2 2 0 0 1 1.9 1.2L19.5 11"/><rect x="3" y="11" width="18" height="5.5" rx="1.5"/><circle cx="7.5" cy="18" r="1.8"/><circle cx="16.5" cy="18" r="1.8"/></svg></div><div class="card-top"><span class="card-cat">Car</span></div><h3><a href="{{ '/car-wrap-cost-calculator/' | relative_url }}">Car Wrap Cost Calculator</a></h3><p class="price">$2,500 - $5,500</p><a class="card-cta" href="{{ '/car-wrap-cost-calculator/' | relative_url }}">Calculate your price &rarr;</a></div>
-<div class="card related-card"><div class="card-art" aria-hidden="true"><svg aria-hidden="true" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3s6 6.5 6 11a6 6 0 0 1-12 0c0-4.5 6-11 6-11z"/><path d="M9.5 14a2.5 2.5 0 0 0 2.5 2.5"/></svg></div><div class="card-top"><span class="card-cat">Car</span></div><h3><a href="{{ '/oil-change-cost-calculator/' | relative_url }}">Oil Change Cost Calculator</a></h3><p class="price">$45 - $140</p><a class="card-cta" href="{{ '/oil-change-cost-calculator/' | relative_url }}">Calculate your price &rarr;</a></div>
-<div class="card related-card"><div class="card-art" aria-hidden="true"><svg aria-hidden="true" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3s6 6.5 6 11a6 6 0 0 1-12 0c0-4.5 6-11 6-11z"/><path d="M9.5 14a2.5 2.5 0 0 0 2.5 2.5"/></svg></div><div class="card-top"><span class="card-cat">Guide</span></div><h3><a href="{{ '/blog/how-much-does-it-cost-to-paint-a-car/' | relative_url }}">How Much Does It Cost to Paint a Car?</a></h3><p class="price">$1,500 - $10,000</p><a class="card-cta" href="{{ '/blog/how-much-does-it-cost-to-paint-a-car/' | relative_url }}">Read the guide &rarr;</a></div>
-</div>
-<ul class="chip-list">
-  <li><a href="{{ '/blog/how-much-does-an-oil-change-cost/' | relative_url }}">How Much Does an Oil Change Cost? <span aria-hidden="true">&rarr;</span></a></li>
-  <li><a href="{{ '/tools/' | relative_url }}">All Cost Calculators <span aria-hidden="true">&rarr;</span></a></li>
-</ul>
+- [Car Wrap Cost Calculator](/car-wrap-cost-calculator/) - $2,500 to $5,500
