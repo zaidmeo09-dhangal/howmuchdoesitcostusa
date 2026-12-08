@@ -227,7 +227,7 @@ schema: |
 
 ## How much does it cost to paint a house exterior
 
-<p>Exterior cost per square foot depends on the siding material, per Angi. The calculator rate of $2.33 per sq ft of floor area sits inside the ranges below for most siding types.</p>
+<p>Exterior cost per square foot depends on the siding material, per Angi. The calculator rate of $2.33 per sq ft of floor area sits inside the ranges below for every siding type.</p>
 
 <p class="table-hint">Swipe to see the Per sq ft column &rarr;</p>
   <div class="table-wrap">
@@ -247,11 +247,11 @@ schema: |
 </table>
 </div>
 
-<p class="note">Stucco has the widest range, at $1.50 to $4 per sq ft, because rough stucco takes more paint and more prep than smooth siding. Wood is the cheapest per square foot at $1 to $3, but it needs more prep when the paint is peeling. How much does it cost to paint a brick house? Brick costs $1.50 to $2.50 per sq ft, per Angi, and rough brick takes more paint than smooth siding, so ask how the painter prices the brick and the prep before you compare totals.</p>
+<p class="note">Stucco has one of the widest ranges, at $1.50 to $4 per sq ft, because rough stucco takes more paint and more prep than smooth siding. Wood is the cheapest per square foot at $1 to $3, but it needs more prep when the paint is peeling. How much does it cost to paint a brick house? Brick costs $1.50 to $2.50 per sq ft, per Angi, and rough brick takes more paint than smooth siding, so ask how the painter prices the brick and the prep before you compare totals.</p>
 
 ## Cost by stories (exterior)
 
-<p>More stories mean more ladder and scaffolding work, per Angi. Extra stories add up to 50 percent to labor. How much does it cost to paint a house outside rises with height as well as size, so a tall home is not priced like a wide one of the same floor area.</p>
+<p>More stories mean more ladder and scaffolding work, per Angi. Extra stories add up to 50 percent to labor. The cost to paint a house outside rises with height as well as size, so a tall home is not priced like a wide one of the same floor area.</p>
 
 <p class="table-hint">Swipe to see the Sample range column &rarr;</p>
   <div class="table-wrap">
@@ -409,7 +409,7 @@ Two coats cost more than one and usually look better and last longer. A color ch
 
 ## How to hire a painter
 
-<p>How much does it cost to get a house painted is the first question most homeowners ask, and how much does it cost to have a house painted depends on the same job: size, scope, prep, paint, and local labor rates. The steps below keep every quote on the same job, so the prices are comparable.</p>
+<p>How much does it cost to get a house painted? That is the first question most homeowners ask, and the answer depends on the same job: size, scope, prep, paint, and local labor rates. The steps below keep every quote on the same job, so the prices are comparable.</p>
 
 <ol class="steps">
 <li><strong>Measure your home and note the job type.</strong> Use the home floor area as the starting point, and decide exterior, interior, or both before you call.</li>
@@ -470,4 +470,3 @@ Two coats cost more than one and usually look better and last longer. A color ch
 <details class="faq"><summary>How much does it cost to paint a 2,000 sq ft house?</summary><p>A 2,000 sq ft home costs about $4,650 typical exterior, with a sample range of $3,100 to $7,530, and about $3,700 typical interior.</p></details>
 <details class="faq"><summary>What is the best time of year to paint a house?</summary><p>Spring and fall are the best seasons for exterior painting in most of the USA, because the weather is dry and mild.</p></details>
 
-## Other exterior costs
