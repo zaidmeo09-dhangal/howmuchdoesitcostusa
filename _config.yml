@@ -5,7 +5,7 @@ title: How Much Does It Cost USA
 description: "Find what things cost in the USA with free cost calculators and guides for movers, roofing, fences, oil changes, AC, car wraps, and painting."
 url: "https://howmuchdoesitcostusa.com"
 baseurl: ""
-future: true
+future: false
 
 # Blog posts get /blog/slug/ URLs automatically
 defaults:
