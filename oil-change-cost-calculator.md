@@ -152,7 +152,7 @@ schema: |
   </div>
 </section>
 <section class="wrap">
-  <p class="page-byline">By <strong>How Much Does It Cost USA Team</strong> <span class="byline-dot" aria-hidden="true">|</span> Updated November 21, 2026</p>
+  <p class="page-byline">By <strong>Daniel Carter</strong>, Cost researcher <span class="byline-dot" aria-hidden="true">|</span> Updated December 8, 2026</p>
   <div class="answer">
     <p id="answerIntro">A typical full synthetic oil change in the USA costs about $75, with a sample range of $45 to $140.</p>
     <p class="note">All prices on this page are sample estimated USA ranges, not quotes. Read the full <a href="{{ '/blog/how-much-does-an-oil-change-cost/' | relative_url }}">oil change cost guide</a> for prices by oil type, provider, and vehicle.</p>
@@ -285,7 +285,7 @@ schema: |
     <div class="adv-card">
       <div class="adv-icon">&#9873;</div>
       <h3>Engine size and oil amount</h3>
-      <p>Some engines need 6 or more quarts, and each extra quart adds to the bill. An extra quart costs $7 to $12 over 5 quarts, per MotorTriage, so an SUV or truck that needs 7 quarts pays about $14 to $24 more for oil alone. The calculator applies a 1.25 multiplier for SUVs and trucks, which need more oil and a larger filter. Check your manual for the exact amount so you can spot a quote that is missing it.</p>
+      <p>Bigger engines hold more oil. An SUV or truck that needs 7 quarts pays about $14 to $24 more for oil alone than a sedan that needs 5, at $7 to $12 an extra quart, per MotorTriage. The calculator applies a 1.25 multiplier for SUVs and trucks, which need more oil and a larger filter. Check your manual for the exact amount so you can spot a quote that is missing it.</p>
     </div>
     <div class="adv-card">
       <div class="adv-icon">$</div>
@@ -341,7 +341,7 @@ schema: |
     <li>Compare quick lube shops and independent mechanics</li>
     <li>Look for coupons from national chains</li>
     <li>Combine the oil change with a tire rotation when it is due</li>
-      <li>Ask for the oil brand, grade, and filter type in writing before the work starts</li>
+    <li>Ask for the oil brand, grade, and filter type in writing before the work starts</li>
     <li>Keep the receipt with the oil type and grade for your service records</li>
     <li>Ask whether the quoted price includes shop fees and disposal, or adds them at the till</li>
 </ul>
@@ -412,7 +412,7 @@ schema: |
   <p>Ask the shop to confirm the oil brand, the grade, the filter type, and any shop fees in the quote. Ask how long the visit will take: an oil change takes about 30 to 45 minutes. Ask whether fluid top-offs, a tire rotation, and an inspection are included or added as extras, since a tire rotation is not included in the price on this page. Look for a coupon from the chain or the shop before you book, and compare quick lube shops and independent mechanics. For bigger car spending, see the <a href="{{ '/car-wrap-cost-calculator/' | relative_url }}">Car Wrap Cost Calculator</a>, and if the car is part of a move, the <a href="{{ '/movers-cost-calculator/' | relative_url }}">Movers Cost Calculator</a> prices the move itself.</p>
   <div class="eyebrow"><span class="e-icon">&#10003;</span> Where to go</div>
   <h2>Dealer, quick lube, or independent shop</h2>
-  <p>Dealers usually charge more than quick lube shops and independent mechanics, and a dealer may include a full inspection with the change. Quick lube chains such as Jiffy Lube, Valvoline, and Take 5 generally fall within the $45 to $140 range on this page, with $75 typical for a full synthetic change, so ask the shop to confirm the oil type, grade, and filter in the quote rather than trusting a brand name price. A quick lube shop is faster and cheaper, and it suits a standard oil change on a common car. An independent mechanic sits between the two on price, and it suits a car that needs other work at the same visit. The $45 to $140 range on this page covers all three, with $75 typical for a full synthetic change on a sedan.</p>
+  <p>Dealers usually charge more than quick lube shops and independent mechanics, and a dealer may include a full inspection with the change. Quick lube chains such as Jiffy Lube, Valvoline, and Take 5 generally fall within the $45 to $140 range on this page, with $75 typical for a full synthetic change, so ask the shop to confirm the oil type, grade, and filter in the quote rather than trusting a brand name price. A quick lube shop is faster and cheaper, and it suits a standard oil change on a common car. An independent mechanic sits between the two on price, and it suits a car that needs other work at the same visit.</p>
   <p>Wherever you go, ask the same questions: the oil brand and grade, the filter type, the shop fees, and what the quoted price includes. A dealer quote that includes a full inspection is not the same as a quick lube quote that covers oil and filter only, so compare what is included, not just the total.</p>
   <div class="eyebrow"><span class="e-icon">&#10003;</span> Sources</div>
   <h2>References</h2>
