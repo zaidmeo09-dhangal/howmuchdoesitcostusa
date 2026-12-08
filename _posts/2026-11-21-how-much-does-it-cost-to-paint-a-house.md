@@ -471,7 +471,3 @@ Two coats cost more than one and usually look better and last longer. A color ch
 <details class="faq"><summary>What is the best time of year to paint a house?</summary><p>Spring and fall are the best seasons for exterior painting in most of the USA, because the weather is dry and mild.</p></details>
 
 ## Other exterior costs
-
-## Related guides
-
-- [House Painting Cost Calculator](/house-painting-cost-calculator/) - $2,800 to $6,800
