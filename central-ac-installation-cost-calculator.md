@@ -431,7 +431,7 @@ schema: |
       </tbody>
     </table>
   </div>
-  <p>Equipment at $3,600 and labor at $2,100 together are most of the $6,800 total. Labor is 40 to 60 percent of the total, per TrueRepairCost. If a quote is far above the $9,500 high end, ask whether full duct replacement or electrical panel work is in it.</p>
+  <p>Equipment at $3,600 and labor at $2,100 together are most of the $6,800 total. Labor is 40 to 60 percent of the total, per TrueRepairCost, counting the install crew plus the ductwork and electrical work, which this calculator lists as separate lines. If a quote is far above the $9,500 high end, ask whether full duct replacement or electrical panel work is in it.</p>
   <div class="eyebrow"><span class="e-icon">&#10003;</span> Cost by size</div>
   <h2>Cost by system size</h2>
   <p>The calculator prices tons at $2,720 each at 13.4 SEER2, so the typical price by size is the table below. A 16 SEER2 system costs 1.15 times as much, and an 18+ SEER2 system costs 1.3 times as much.</p>
