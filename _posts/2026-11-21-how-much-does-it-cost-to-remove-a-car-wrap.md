@@ -142,7 +142,7 @@ schema: |
 <p class="key-takeaways-title">Key Takeaways</p>
 <ul>
 <li>A typical car costs $500 to $1,500 for professional wrap removal.</li>
-<li>A fresh wrap under 3 years old costs $400 to $800 to remove, while a wrap 5 or more years old costs $1,000 to $2,500.</li>
+<li>A fresh wrap under 3 years old costs $400 to $800 to remove on a typical car, while a wrap 5 or more years old costs $1,000 to $2,500 on the same car.</li>
 <li>Per-panel removal costs $75 to $300, and a partial removal costs $200 to $600 on a car or sedan.</li>
 <li>DIY tools cost $50 to $150, but a first-timer needs 8 to 20 hours or more, against 3 to 8 hours for a pro shop.</li>
 <li>Removal is often discounted to $200 to $500 when the same shop installs the new wrap.</li>
@@ -173,7 +173,7 @@ schema: |
 </table>
 </div>
 
-<p class="note">No shop publishes a cell-by-cell matrix, so each cell above combines the published vehicle-size range with the published wrap-age range. The detailed tables on this page were synthesized from niche wrap sites (APG, WrapPriceGuide, Wrappered, CarWrapHub, and NJ Vinyl Wrapz), which converge on the same ranges. A fresh wrap prices near the low end of its vehicle range, a mid-age wrap spans the full vehicle range, and an old wrap starts at the top of the vehicle range and runs into the age range. Treat every cell as a typical range, not a quote. A wrap in suitable condition costs roughly $500 to $600 to remove, while a severely deteriorated wrap can cost more than $2,500.</p>
+<p class="note">No shop publishes a cell-by-cell matrix, so each cell above combines the published vehicle-size range with the published wrap-age range. The detailed tables on this page were synthesized from niche wrap sites (APG, WrapPriceGuide, Wrappered, CarWrapHub, and NJ Vinyl Wrapz), which converge on the same ranges. A fresh wrap prices near the low end of its vehicle range, a mid-age wrap spans the full vehicle range, and an old wrap starts at the top of the vehicle range and runs into the age range. Treat every cell as a typical range, not a quote. A wrap in good condition costs roughly $500 to $600 to remove, while a severely deteriorated wrap can cost more than $2,500.</p>
 
 <p>Read the matrix by your row first, then your column. A sedan with a 2-year-old wrap sits in the $500 to $700 cell, while the same sedan with a 6-year-old sun-baked wrap sits in the $900 to $1,500 cell, and a chrome wrap of the same age can reach $1,200 to $2,500. The cheapest credible low end anywhere is $300, for a small car with a fresh wrap. The lesson is simple: remove a wrap before it passes 5 years, because every year past that point adds labor, and labor is the whole bill.</p>
 
@@ -208,7 +208,7 @@ schema: |
 <p>Removal is priced by time, and anything that adds time adds cost. Shops usually bill $75 to $150 per hour, so a job that takes twice as long costs roughly twice as much. These are the factors that move a quote up or down.</p>
 
 <ul>
-<li><strong>Wrap age.</strong> The single biggest factor. A wrap under 3 years old usually peels in large sheets and costs $400 to $800 to remove. A wrap 3 to 5 years old costs $600 to $1,200. A wrap 5 or more years old costs $1,000 to $2,500, and a baked-in wrap can pass $2,500.</li>
+<li><strong>Wrap age.</strong> The single biggest factor for a typical car. A wrap under 3 years old usually peels in large sheets and costs $400 to $800 to remove. A wrap 3 to 5 years old costs $600 to $1,200. A wrap 5 or more years old costs $1,000 to $2,500, and a baked-in wrap can pass $2,500.</li>
 <li><strong>Film type.</strong> Quality cast vinyl is made to come off cleanly. Cheap calendered or budget vinyl is thicker and stiffer, cracks at the edges, and leaves far more adhesive behind. Chrome and color-shift films are the hardest to remove, at $1,200 to $2,500.</li>
 <li><strong>Sun and UV exposure.</strong> Sun breaks down vinyl and bonds the adhesive more firmly to the clear coat. A car parked outside in a sunny state ages its wrap far faster than a garaged car in a mild climate. The hood and the roof take the most sun and are usually the hardest to strip.</li>
 <li><strong>Vehicle size and complexity.</strong> More surface means more film and more hours. Deep bumpers, spoilers, mirrors, flares, sharp creases, and recessed sections all slow the work, so a small car with difficult bodywork can cost as much to strip as a larger plain sedan.</li>
