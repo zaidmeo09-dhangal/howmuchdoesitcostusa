@@ -278,11 +278,11 @@ schema: |
     </table>
   </div>
 
-  <p>For a studio apartment, movers cost about $750 typical for a local move. Select Studio in the calculator above to see the low and high sample range for your distance. For the full breakdown, read <a href="{{ '/blog/how-much-do-movers-cost-for-a-studio-apartment/' | relative_url }}">how much do movers cost for a studio apartment</a>.</p>
+  <p>For a <a href="{{ '/blog/how-much-do-movers-cost-for-a-studio-apartment/' | relative_url }}">studio apartment</a>, movers cost about $750 typical for a local move. Select Studio in the calculator above to see the low and high sample range for your distance.</p>
 
-  <p>For a 1 bedroom apartment, movers cost about $950 typical for a local move. Select 1 bedroom in the calculator above to see the low and high sample range for your distance. For the full breakdown, read <a href="{{ '/blog/how-much-do-movers-cost-for-a-1-bedroom-apartment/' | relative_url }}">how much do movers cost for a 1 bedroom apartment</a>.</p>
+  <p>For a <a href="{{ '/blog/how-much-do-movers-cost-for-a-1-bedroom-apartment/' | relative_url }}">1 bedroom apartment</a>, movers cost about $950 typical for a local move. Select 1 bedroom in the calculator above to see the low and high sample range for your distance.</p>
 
-  <p>For a 3-bedroom house, movers cost about $1,750 typical for a local move. Select 3 bedrooms in the calculator above to see the low and high sample range for your distance. For the full breakdown, read <a href="{{ '/blog/how-much-do-movers-cost-for-a-3-bedroom-house/' | relative_url }}">how much do movers cost for a 3 bedroom house</a>.</p>
+  <p>For a <a href="{{ '/blog/how-much-do-movers-cost-for-a-3-bedroom-house/' | relative_url }}">3-bedroom house</a>, movers cost about $1,750 typical for a local move. Select 3 bedrooms in the calculator above to see the low and high sample range for your distance.</p>
 
   <div class="eyebrow"><span class="e-icon">&#10003;</span> Cost by distance</div>
   <h2>Average cost of movers by distance</h2>
@@ -337,7 +337,7 @@ schema: |
     <div class="adv-card">
       <div class="adv-icon">$</div>
       <h3>Extra services</h3>
-      <p>Packing, unpacking, storage, and moving pianos or safes are usually priced separately. Piano movers cost $200 to $1,000, per Angi, with an average of $400, so ask for the piano as its own line item on the quote. For the full breakdown, read <a href="{{ '/blog/how-much-do-piano-movers-cost/' | relative_url }}">how much do piano movers cost</a>. Ask for each extra as its own line item so you can compare quotes fairly. If the move is into a home you just bought, price the roof too with the <a href="{{ '/roof-replacement-cost-calculator/' | relative_url }}">Roof Replacement Cost Calculator</a>, so the move and the roof do not land in the same month unplanned.</p>
+      <p>Packing, unpacking, storage, and moving pianos or safes are usually priced separately. <a href="{{ '/blog/how-much-do-piano-movers-cost/' | relative_url }}">Piano movers</a> cost $200 to $1,000, per Angi, with an average of $400, so ask for the piano as its own line item on the quote. Ask for each extra as its own line item so you can compare quotes fairly. If the move is into a home you just bought, price the roof too with the <a href="{{ '/roof-replacement-cost-calculator/' | relative_url }}">Roof Replacement Cost Calculator</a>, so the move and the roof do not land in the same month unplanned.</p>
     </div>
     <div class="adv-card">
       <div class="adv-icon">&#10003;</div>
@@ -431,21 +431,6 @@ schema: |
   <p>This Old House <span class="ref-note">2025 survey of 1,000 moving customers</span></p>
   </div>
 
-  <div class="eyebrow"><span class="e-icon">&#10003;</span> Keep exploring</div>
-  <h2>Related calculators and guides</h2>
-  <div class="grid related-grid">
-<div class="card related-card"><div class="card-art" aria-hidden="true"><svg aria-hidden="true" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12 12 3l10 9"/><path d="M6 10v10h12V10"/><path d="M9.5 14h2m2 0h2m-6 3h2m2 0h2"/></svg></div><div class="card-top"><span class="card-cat">Home</span></div><h3><a href="{{ '/roof-replacement-cost-calculator/' | relative_url }}">Roof Replacement Cost Calculator</a></h3><p class="price">$7,528 - $11,475</p><a class="card-cta" href="{{ '/roof-replacement-cost-calculator/' | relative_url }}">Calculate your price &rarr;</a></div>
-<div class="card related-card"><div class="card-art" aria-hidden="true"><svg aria-hidden="true" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 3v18M10 3v18M16 3v18M20 3v18"/><path d="M3 8h18M3 16h18"/></svg></div><div class="card-top"><span class="card-cat">Home</span></div><h3><a href="{{ '/fence-cost-calculator/' | relative_url }}">Fence Cost Calculator</a></h3><p class="price">$3,310 - $8,510</p><a class="card-cta" href="{{ '/fence-cost-calculator/' | relative_url }}">Calculate your price &rarr;</a></div>
-<div class="card related-card"><div class="card-art" aria-hidden="true"><svg aria-hidden="true" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3s6 6.5 6 11a6 6 0 0 1-12 0c0-4.5 6-11 6-11z"/><path d="M9.5 14a2.5 2.5 0 0 0 2.5 2.5"/></svg></div><div class="card-top"><span class="card-cat">Car</span></div><h3><a href="{{ '/oil-change-cost-calculator/' | relative_url }}">Oil Change Cost Calculator</a></h3><p class="price">$45 - $140</p><a class="card-cta" href="{{ '/oil-change-cost-calculator/' | relative_url }}">Calculate your price &rarr;</a></div>
-<div class="card related-card"><div class="card-art" aria-hidden="true"><svg aria-hidden="true" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 5h12v11H2z"/><path d="M14 9h4l3 3v4h-7"/><circle cx="6" cy="18" r="1.8"/><circle cx="17" cy="18" r="1.8"/></svg></div><div class="card-top"><span class="card-cat">Guide</span></div><h3><a href="{{ '/blog/how-much-do-movers-cost/' | relative_url }}">How Much Do Movers Cost? Local and Long-Distance Prices</a></h3><p class="price">$843 - $1,637</p><a class="card-cta" href="{{ '/blog/how-much-do-movers-cost/' | relative_url }}">Read the guide &rarr;</a></div>
-</div>
-<ul class="chip-list">
-  <li><a href="{{ '/central-ac-installation-cost-calculator/' | relative_url }}">Central AC Installation Cost Calculator <span aria-hidden="true">&rarr;</span></a></li>
-  <li><a href="{{ '/car-wrap-cost-calculator/' | relative_url }}">Car Wrap Cost Calculator <span aria-hidden="true">&rarr;</span></a></li>
-  <li><a href="{{ '/house-painting-cost-calculator/' | relative_url }}">House Painting Cost Calculator <span aria-hidden="true">&rarr;</span></a></li>
-  <li><a href="{{ '/tools/' | relative_url }}">All calculators <span aria-hidden="true">&rarr;</span></a></li>
-</ul>
-
   <div class="eyebrow"><span class="e-icon">&#10003;</span> FAQ</div>
   <h2>Frequently asked questions</h2>
   <details class="faq">
@@ -510,7 +495,6 @@ schema: |
     </div>
   </div>
 </section>
-
 
 <script>
 (function () {
