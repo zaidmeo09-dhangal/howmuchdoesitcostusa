@@ -106,7 +106,7 @@ schema: |
             "name": "How much does it cost to paint a house?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "A typical exterior paint job for a 1,800 sq ft home costs about $4,200, with a sample range of $2,800 to $6,800, at $2.33 per sq ft of floor area. Exterior painting costs $1.50 to $4 per square foot, per Angi. The same home interior costs about $3,350 typical."
+              "text": "A typical exterior paint job for a 1,800 sq ft home costs about $4,200, with a sample range of $2,800 to $6,800, at $2.33 per sq ft of floor area. Exterior painting costs $1.50 to $4 per square foot, per Angi. The same home interior costs about $3,600 typical."
             }
           },
           {
@@ -114,7 +114,7 @@ schema: |
             "name": "How much does it cost to paint a 1500 sq ft house interior?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Multiply the home floor area by the job rate: $2.33 per sq ft for exterior and $1.85 per sq ft for interior. For a 1,800 sq ft home that is $4,200 typical exterior and $3,350 typical interior."
+              "text": "Multiply the home floor area by the job rate: $2.33 per sq ft for exterior and $2.00 per sq ft for interior. For a 1,800 sq ft home that is $4,200 typical exterior and $3,600 typical interior."
             }
           },
           {
@@ -122,7 +122,7 @@ schema: |
             "name": "How do I calculate cost to paint interior of house?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Multiply the floor area by $1.85 per sq ft. A 1,500 sq ft house interior costs about $2,800 typical, with a sample range of about $1,870 to $4,530."
+              "text": "Multiply the floor area by $2.00 per sq ft. A 1,500 sq ft house interior costs about $3,000 typical, with a sample range of about $2,000 to $4,860."
             }
           },
           {
@@ -130,7 +130,7 @@ schema: |
             "name": "How much do painters charge per square foot?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "This calculator uses $2.33 per sq ft of floor area for exterior work and $1.85 per sq ft for interior work. Exterior painting costs $1.50 to $4 per square foot, per Angi."
+              "text": "This calculator uses $2.33 per sq ft of floor area for exterior work and $2.00 per sq ft for interior work. Exterior painting costs $1.50 to $4 per square foot, per Angi."
             }
           }
         ]
@@ -170,7 +170,7 @@ schema: |
       <label for="jobType">Job type</label>
       <select id="jobType">
         <option value="2.33" selected>Exterior ($2.33 per sq ft)</option>
-        <option value="1.85">Interior ($1.85 per sq ft)</option>
+        <option value="2.00">Interior ($2.00 per sq ft)</option>
       </select>
     </div>
     <div class="calc-field">
@@ -413,12 +413,12 @@ schema: |
 
   <div class="eyebrow"><span class="e-icon">&#10003;</span> Method</div>
   <h2>How we estimate</h2>
-  <p>This paint house cost calculator prices by floor area, not wall area. The typical price is home floor area times the job rate: $2.33 per sq ft for exterior, $1.85 per sq ft for interior. At the default 1,800 sq ft exterior job that is 1,800 x $2.33 = $4,194, rounded to the nearest $50 to $4,200. For the same home interior it is 1,800 x $1.85 = $3,330, rounded to $3,350. Low is 66.7 percent of typical and high is 161.9 percent, so $4,200 gives $2,800 low and $6,800 high after rounding to the nearest $10.</p>
+  <p>This paint house cost calculator prices by floor area, not wall area. The typical price is home floor area times the job rate: $2.33 per sq ft for exterior, $2.00 per sq ft for interior. At the default 1,800 sq ft exterior job that is 1,800 x $2.33 = $4,194, rounded to the nearest $50 to $4,200. For the same home interior it is 1,800 x $2.00 = $3,600. Low is 66.7 percent of typical and high is 161.9 percent, so $4,200 gives $2,800 low and $6,800 high after rounding to the nearest $10.</p>
   <p>Your final price depends on prep needs, paint brand, and local labor rates, so always confirm the price in writing before work starts.</p>
 
   <div class="eyebrow"><span class="e-icon">&#10003;</span> Worked example</div>
   <h2>Worked example: a 2,000 sq ft house</h2>
-  <p>Take a 2,000 sq ft home and run the same formula. Exterior: 2,000 x $2.33 = $4,660, rounded to $4,650 typical, with a sample range of $3,100 low to $7,530 high. Interior: 2,000 x $1.85 = $3,700 typical. The two results differ only because the job rate differs, so a quote that mixes the two job types is not comparable with either one. Check the worked example against the size table in the guide, and use the same steps for your own home size: floor area times the job rate, then the low and high bands around it.</p>
+  <p>Take a 2,000 sq ft home and run the same formula. Exterior: 2,000 x $2.33 = $4,660, rounded to $4,650 typical, with a sample range of $3,100 low to $7,530 high. Interior: 2,000 x $2.00 = $4,000 typical. The two results differ only because the job rate differs, so a quote that mixes the two job types is not comparable with either one. Check the worked example against the size table in the guide, and use the same steps for your own home size: floor area times the job rate, then the low and high bands around it.</p>
 
   <div class="eyebrow"><span class="e-icon">&#10003;</span> Scope</div>
   <h2>Scope: walls only, or walls, ceilings, and trim?</h2>
@@ -476,7 +476,7 @@ schema: |
   <p>Labor at $2,300 is the largest line, and labor is 70 to 90 percent of the total, at $25 to $100 per hour, per Angi. In this sample breakdown, painting labor is $2,300 of the $4,200 total, with $350 of prep and repairs on top, so the labor share here runs below Angi's general range. Doing the interior painting yourself saves $700 to $1,800 in labor, and doing an exterior job yourself costs about $500 to $1,000 total, per Angi.</p>
   <div class="eyebrow"><span class="e-icon">&#10003;</span> Interior vs exterior</div>
   <h2>Interior vs exterior: what changes</h2>
-  <p>Exterior and interior jobs use different paint and prep, so prices differ even for the same home. Exterior work runs $2.33 per sq ft of floor area, and a 1,800 sq ft home costs $4,200 typical. Interior work runs $1.85 per sq ft, and the same home costs $3,350 typical. Exterior paint must stand up to weather, and the job needs ladders and weather-safe days. Interior paint needs more care around furniture and floors, and it needs cutting in around trim, doors, and ceilings.</p>
+  <p>Exterior and interior jobs use different paint and prep, so prices differ even for the same home. Exterior work runs $2.33 per sq ft of floor area, and a 1,800 sq ft home costs $4,200 typical. Interior work runs $2.00 per sq ft, and the same home costs $3,600 typical. Exterior paint must stand up to weather, and the job needs ladders and weather-safe days. Interior paint needs more care around furniture and floors, and it needs cutting in around trim, doors, and ceilings.</p>
   <p>Labor is the largest share of both jobs, at $25 to $100 per hour, per Angi. Do not compare an interior quote with an exterior quote: compare totals for the same job type, and check the paint brand, the number of coats, and the prep items in each one.</p>
   <div class="eyebrow"><span class="e-icon">&#10003;</span> Sources</div>
   <h2>References</h2>
@@ -522,19 +522,19 @@ schema: |
   </details>
   <details class="faq">
     <summary>How much does it cost to paint a house?</summary>
-    <p>A typical exterior paint job for a 1,800 sq ft home costs about $4,200, with a sample range of $2,800 to $6,800, at $2.33 per sq ft of floor area. Exterior painting costs $1.50 to $4 per square foot, per Angi. The same home interior costs about $3,350 typical.</p>
+    <p>A typical exterior paint job for a 1,800 sq ft home costs about $4,200, with a sample range of $2,800 to $6,800, at $2.33 per sq ft of floor area. Exterior painting costs $1.50 to $4 per square foot, per Angi. The same home interior costs about $3,600 typical.</p>
   </details>
   <details class="faq">
     <summary>How much does it cost to paint a 1500 sq ft house interior?</summary>
-    <p>Multiply the home floor area by the job rate: $2.33 per sq ft for exterior and $1.85 per sq ft for interior. For a 1,800 sq ft home that is $4,200 typical exterior and $3,350 typical interior.</p>
+    <p>Multiply the home floor area by the job rate: $2.33 per sq ft for exterior and $2.00 per sq ft for interior. For a 1,800 sq ft home that is $4,200 typical exterior and $3,600 typical interior.</p>
   </details>
   <details class="faq">
     <summary>How do I calculate cost to paint interior of house?</summary>
-    <p>Multiply the floor area by $1.85 per sq ft. A 1,500 sq ft house interior costs about $2,800 typical, with a sample range of about $1,870 to $4,530.</p>
+    <p>Multiply the floor area by $2.00 per sq ft. A 1,500 sq ft house interior costs about $3,000 typical, with a sample range of about $2,000 to $4,860.</p>
   </details>
   <details class="faq">
     <summary>How much do painters charge per square foot?</summary>
-    <p>This calculator uses $2.33 per sq ft of floor area for exterior work and $1.85 per sq ft for interior work. Exterior painting costs $1.50 to $4 per square foot, per Angi.</p>
+    <p>This calculator uses $2.33 per sq ft of floor area for exterior work and $2.00 per sq ft for interior work. Exterior painting costs $1.50 to $4 per square foot, per Angi.</p>
   </details>
 </section>
 <section class="cta-wrap">
@@ -570,7 +570,7 @@ schema: |
     document.getElementById("lowVal").textContent = fmt(low);
     document.getElementById("typVal").textContent = fmt(typ);
     document.getElementById("highVal").textContent = fmt(high);
-    var jobName = rate >= 2 ? "exterior" : "interior";
+    var jobName = jobVal === "2.33" ? "exterior" : "interior";
     var sizeTxt = Math.round(size).toLocaleString("en-US");
     var intro = "A typical " + jobName + " paint job for a " + sizeTxt + " sq ft home in the USA costs about " + fmt(typ) + ", with a sample range of " + fmt(low) + " to " + fmt(high) + ".";
     var days = size <= 1200 ? "2 to 3 days" : size <= 2000 ? "3 to 5 days" : size <= 3000 ? "4 to 6 days" : "5 to 7 days";
