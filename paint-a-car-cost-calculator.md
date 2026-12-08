@@ -435,19 +435,6 @@ schema: |
   <p><a href="https://www.carfax.com/maintenance/car-paint-job-cost" target="_blank" rel="noopener">CARFAX</a> <span class="ref-note">cost to paint a car by tier and finish</span></p>
   </div>
 
-  <div class="eyebrow"><span class="e-icon">&#10003;</span> Keep exploring</div>
-  <h2>Related calculators and guides</h2>
-  <div class="grid related-grid">
-<div class="card related-card"><div class="card-art" aria-hidden="true"><svg aria-hidden="true" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 11 6 7.2A2 2 0 0 1 7.9 6h8.2a2 2 0 0 1 1.9 1.2L19.5 11"/><rect x="3" y="11" width="18" height="5.5" rx="1.5"/><circle cx="7.5" cy="18" r="1.8"/><circle cx="16.5" cy="18" r="1.8"/></svg></div><div class="card-top"><span class="card-cat">Car</span></div><h3><a href="{{ '/car-wrap-cost-calculator/' | relative_url }}">Car Wrap Cost Calculator</a></h3><p class="price">$2,500 - $5,500</p><a class="card-cta" href="{{ '/car-wrap-cost-calculator/' | relative_url }}">Calculate your price &rarr;</a></div>
-<div class="card related-card"><div class="card-art" aria-hidden="true"><svg aria-hidden="true" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3s6 6.5 6 11a6 6 0 0 1-12 0c0-4.5 6-11 6-11z"/><path d="M9.5 14a2.5 2.5 0 0 0 2.5 2.5"/></svg></div><div class="card-top"><span class="card-cat">Car</span></div><h3><a href="{{ '/oil-change-cost-calculator/' | relative_url }}">Oil Change Cost Calculator</a></h3><p class="price">$45 - $140</p><a class="card-cta" href="{{ '/oil-change-cost-calculator/' | relative_url }}">Calculate your price &rarr;</a></div>
-<div class="card related-card"><div class="card-art" aria-hidden="true"><svg aria-hidden="true" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4h13v6H3z"/><path d="M16 7h2a2 2 0 0 1 2 2v2"/><path d="M18 11v7a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-4"/></svg></div><div class="card-top"><span class="card-cat">Home</span></div><h3><a href="{{ '/house-painting-cost-calculator/' | relative_url }}">House Painting Cost Calculator</a></h3><p class="price">$2,800 - $6,800</p><a class="card-cta" href="{{ '/house-painting-cost-calculator/' | relative_url }}">Calculate your price &rarr;</a></div>
-</div>
-<ul class="chip-list">
-  <li><a href="{{ '/blog/how-much-does-it-cost-to-paint-a-car/' | relative_url }}">How Much Does It Cost to Paint a Car? <span aria-hidden="true">&rarr;</span></a></li>
-  <li><a href="{{ '/tools/' | relative_url }}">All calculators <span aria-hidden="true">&rarr;</span></a></li>
-  <li><a href="{{ '/blog/how-much-does-a-car-wrap-cost/' | relative_url }}">How Much Does a Car Wrap Cost? <span aria-hidden="true">&rarr;</span></a></li>
-</ul>
-
   <div class="eyebrow"><span class="e-icon">&#10003;</span> FAQ</div>
   <h2>Frequently asked questions</h2>
   <details class="faq">
@@ -468,7 +455,7 @@ schema: |
   </details>
   <details class="faq">
     <summary>Should I wrap instead of paint?</summary>
-    <p>A wrap costs less and can be removed, while paint lasts longer. A vinyl wrap suits a short term color change, while paint suits a car you plan to keep for many years. See the full comparison in the <a href="{{ '/blog/how-much-does-it-cost-to-paint-a-car/' | relative_url }}">guide</a>.</p>
+    <p>A wrap costs less and can be removed, while paint lasts longer. A vinyl wrap suits a short term color change, while paint suits a car you plan to keep for many years. See the full comparison in the <a href="{{ '/blog/how-much-does-it-cost-to-paint-a-car/' | relative_url }}">paint a car guide</a>.</p>
   </details>
   <details class="faq">
     <summary>How does a car wrap price compare with paint?</summary>
@@ -504,7 +491,6 @@ schema: |
     </div>
   </div>
 </section>
-
 
 <script>
 (function () {
