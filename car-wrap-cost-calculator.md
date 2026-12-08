@@ -144,7 +144,7 @@ schema: |
   </div>
 </section>
 <section class="wrap">
-  <p class="page-byline">By <strong>How Much Does It Cost USA Team</strong> <span class="byline-dot" aria-hidden="true">|</span> Updated November 21, 2026</p>
+  <p class="page-byline">By <strong>Daniel Carter</strong>, Cost researcher <span class="byline-dot" aria-hidden="true">|</span> Updated December 8, 2026</p>
   <div class="answer">
     <p id="answerIntro">For a sedan, a full wrap in the USA runs about $3,500, with most sample estimates between $2,500 and $5,500.</p>
     <p class="note">Every figure here is a sample USA estimate, not a firm quote.</p>
@@ -267,7 +267,7 @@ schema: |
     <div class="adv-card">
       <div class="adv-icon">&#9873;</div>
       <h3>Cast vs calendered vinyl</h3>
-      <p>Cast vinyl is the film most pro shops pick for a full wrap. It goes on thin, bends round curves and complex shapes without pulling back, and it is the choice shops reach for when the finish needs to hold up for years. Calendered vinyl is cheaper and works for flat panels and short-term jobs, yet it is thicker and less flexible, so it may shrink, split at the edges, and peel earlier on a curved car. When a quote comes in well under the usual range, check which film it covers, since the film choice often explains the gap.</p>
+      <p>Cast vinyl is the film most pro shops pick for a full wrap, because it bends round curves and complex shapes without pulling back. Calendered vinyl is cheaper and thicker, so it suits flat panels and short-term jobs, yet it may shrink, split at the edges, and peel earlier on a curved car. When a quote comes in well under the usual range, check which film it covers, since the film choice often explains the gap.</p>
     </div>
     <div class="adv-card">
       <div class="adv-icon">$</div>
@@ -341,7 +341,7 @@ schema: |
       </tbody>
     </table>
   </div>
-  <p class="note">Standard film runs $2.80 to $3.50 per sq ft, while chrome film runs $5 to $8 plus per sq ft, per CostFigure. Plan on about 255 sq ft of film for a car, per TunedRides.</p>
+  <p class="note">Standard film runs $2.80 to $3.50 per sq ft, while chrome film runs $5 to $8 or more per sq ft, per CostFigure. Plan on about 255 sq ft of film for a car, per TunedRides.</p>
 
   <div class="eyebrow"><span class="e-icon">&#10003;</span> Partial wraps</div>
   <h2>Partial wrap prices</h2>
@@ -472,7 +472,6 @@ schema: |
   <h2>Budget tips</h2>
   <ul>
     <li>Choose a solid color instead of custom graphics</li>
-    <li>Fix paint chips before wrapping</li>
     <li>Compare vinyl brands, not just totals</li>
     <li>Wrap in the off season when shops are quieter</li>
     <li>Fix paint chips before wrapping, since vinyl shows flaws underneath</li>
