@@ -364,8 +364,6 @@ Most US cities require a permit for a full roof replacement, and the permit fee 
 
 ## Other exterior costs
 
-<p>A new roof is often one job in a run of exterior work. Price the yard with the <a href="{{ '/blog/how-much-does-a-fence-cost/' | relative_url }}">How Much Does a Fence Cost?</a> guide and the Fence Cost Calculator, and if you are moving into the home, price the move with the <a href="{{ '/movers-cost-calculator/' | relative_url }}">Movers Cost Calculator</a>. Budgeting the roof, the fence, and the move together keeps one big bill from hiding behind another.</p>
-
 ## Roof cost by pitch
 
 <p>Steeper roofs cost more because the crew works slower and needs more safety gear. The percentages below are applied to the calculator default of $9,180 for a 1,800 sq ft asphalt roof.</p>
@@ -440,14 +438,6 @@ Most US cities require a permit for a full roof replacement, and the permit fee 
 <details class="faq"><summary>What does a roof cost per square?</summary><p>One roofing square is 100 sq ft of roof surface. A typical 1,800 sq ft asphalt roof is 18 squares at about $9,180, which works out to about $510 per square. A metal roof at $17,100 typical is about $950 per square.</p></details>
 <details class="faq"><summary>What warranty should a new roof have?</summary><p>A new roof should come with two warranties: a workmanship warranty from the roofer and a manufacturer material warranty. Get both in writing in the contract, with the length and what each one covers, and keep the papers with the permit.</p></details>
 
-## Related links
+## Related guides
 
-<div class="grid related-grid">
-<div class="card related-card"><div class="card-art" aria-hidden="true"><svg aria-hidden="true" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12 12 3l10 9"/><path d="M6 10v10h12V10"/><path d="M9.5 14h2m2 0h2m-6 3h2m2 0h2"/></svg></div><div class="card-top"><span class="card-cat">Home</span></div><h3><a href="{{ '/roof-replacement-cost-calculator/' | relative_url }}">Roof Replacement Cost Calculator</a></h3><p class="price">$7,528 - $11,475</p><a class="card-cta" href="{{ '/roof-replacement-cost-calculator/' | relative_url }}">Calculate your price &rarr;</a></div>
-<div class="card related-card"><div class="card-art" aria-hidden="true"><svg aria-hidden="true" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 3v18M10 3v18M16 3v18M20 3v18"/><path d="M3 8h18M3 16h18"/></svg></div><div class="card-top"><span class="card-cat">Home</span></div><h3><a href="{{ '/fence-cost-calculator/' | relative_url }}">Fence Cost Calculator</a></h3><p class="price">$3,310 - $8,510</p><a class="card-cta" href="{{ '/fence-cost-calculator/' | relative_url }}">Calculate your price &rarr;</a></div>
-<div class="card related-card"><div class="card-art" aria-hidden="true"><svg aria-hidden="true" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 3v18M10 3v18M16 3v18M20 3v18"/><path d="M3 8h18M3 16h18"/></svg></div><div class="card-top"><span class="card-cat">Guide</span></div><h3><a href="{{ '/blog/how-much-does-a-fence-cost/' | relative_url }}">How Much Does a Fence Cost?</a></h3><p class="price">$3,000 - $7,500</p><a class="card-cta" href="{{ '/blog/how-much-does-a-fence-cost/' | relative_url }}">Read the guide &rarr;</a></div>
-</div>
-<ul class="chip-list">
-  <li><a href="{{ '/blog/how-much-does-it-cost-to-install-central-air/' | relative_url }}">How Much Does It Cost to Install Central Air? <span aria-hidden="true">&rarr;</span></a></li>
-  <li><a href="{{ '/tools/' | relative_url }}">All Cost Calculators <span aria-hidden="true">&rarr;</span></a></li>
-</ul>
+- [Roof Replacement Cost Calculator](/roof-replacement-cost-calculator/) - $7,528 to $11,475
