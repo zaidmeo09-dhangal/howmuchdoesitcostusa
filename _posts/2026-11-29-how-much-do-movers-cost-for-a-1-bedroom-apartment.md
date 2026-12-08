@@ -162,7 +162,7 @@ schema: |
 
 <p>A 1 bedroom apartment holds less than a house, but it still fills a truck. A typical load is a bed and mattress, a dresser and nightstands, a sofa and coffee table, a TV and its stand, a small dining set, and the boxes from the kitchen, closet, and shelves. Angi puts a 1 bedroom apartment at 1,800 to 3,500 pounds. Its general movers page lists a 1-bedroom load at 2,000 pounds, inside that same range.</p>
 
-<p>Weight matters because long-distance movers price by weight as well as distance, at $0.50 to $0.80 per pound, per Angi. Use the weight to check a long-distance quote. A 2,500 pound load, the middle of the Angi range, costs $1,250 at $0.50 per pound and $2,000 at $0.80 per pound: 2,500 times $0.50 is $1,250, and 2,500 times $0.80 is $2,000. That matches Angi base cost of $900 to $2,800 before add-ons: 1,800 pounds at $0.50 is $900, and 3,500 pounds at $0.80 is $2,800. If the weight on the quote looks high for a 1 bedroom apartment, ask the mover how it was weighed, because the weight is what sets the final price on a weight-based move.</p>
+<p>Weight matters because long-distance movers price by weight as well as distance, at $0.50 to $0.80 per pound, per Angi. Use the weight to check a long-distance quote. A 2,500 pound load, near the middle of the Angi range, costs $1,250 at $0.50 per pound and $2,000 at $0.80 per pound: 2,500 times $0.50 is $1,250, and 2,500 times $0.80 is $2,000. That matches Angi base cost of $900 to $2,800 before add-ons: 1,800 pounds at $0.50 is $900, and 3,500 pounds at $0.80 is $2,800. If the weight on the quote looks high for a 1 bedroom apartment, ask the mover how it was weighed, because the weight is what sets the final price on a weight-based move.</p>
 
 ## Full-service movers vs container vs rental truck
 
@@ -272,8 +272,6 @@ schema: |
 <li><strong>Get free boxes.</strong> Ask local stores and online neighborhood markets for used moving boxes instead of buying new ones.</li>
 <li><strong>Be ready on moving day.</strong> Have boxes sealed, labeled, and stacked by the door, so the crew does not lose paid time waiting.</li>
 </ul>
-
-## Other costs after a move
 
 ## Frequently asked questions
 
