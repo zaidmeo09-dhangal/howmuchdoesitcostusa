@@ -206,7 +206,7 @@ schema: |
 </table>
 </div>
 
-<p>Take a 500 mile upright move as a worked example. At the middle of the Angi per-mile band, 500 miles times $2 per mile is $1,000. That sits inside HomeGuide's $400 to $1,200 band for a long-distance upright, so the two sources agree on the job even though one quotes a rate and the other quotes a total. At the top of the Angi band the same 500 miles costs $1,500, which is above the HomeGuide upright band, and that is where crating, stairs at both ends, and the fuel surcharge show up as separate lines.</p>
+<p>Take a 500 mile upright move as a worked example. At $2 per mile, inside the Angi per-mile band, 500 miles times $2 per mile is $1,000. That sits inside HomeGuide's $400 to $1,200 band for a long-distance upright, so the two sources agree on the job even though one quotes a rate and the other quotes a total. At the top of the Angi band the same 500 miles costs $1,500, which is above the HomeGuide upright band, and that is where crating, stairs at both ends, and the fuel surcharge show up as separate lines.</p>
 
 <p>Long-distance piano moves also take longer. A consolidated load, where your piano shares a truck with other freight, costs less but can take 2 to 4 weeks for delivery. A dedicated run costs more and arrives in days. Ask which one the quote covers, because the price difference is large and the delivery window matters if the piano is needed for lessons or a performance.</p>
 
@@ -250,13 +250,13 @@ schema: |
 
 ## Piano as part of a household move
 
-<p>Most pianos move as one item inside a bigger household move, and the piano is priced apart from the main move. <a href="https://www.thisoldhouse.com/moving/best-piano-movers" target="_blank" rel="noopener">This Old House</a> puts the piano add-on at $150 to $350 on top of standard moving fees, with concert grands costing more. Our own movers guide lists the same current Angi range of $200 to $1,000, so the figures agree.</p>
+<p>Most pianos move as one item inside a bigger household move, and the piano is priced apart from the main move. <a href="https://www.thisoldhouse.com/moving/best-piano-movers" target="_blank" rel="noopener">This Old House</a> puts the piano add-on at $150 to $350 on top of standard moving fees, with concert grands costing more. That add-on is lower than our own movers guide standalone Angi range of $200 to $1,000, because the crew and the truck are already booked for the household move.</p>
 
 <p>In every case, ask for the piano as its own line item on the written quote, so the piano price and the household price can be compared separately.</p>
 
 ## Insurance, tuning, and after the move
 
-<p>Insurance is where a piano move differs most from a normal household move. Standard mover cover pays by weight, not by value, so it pays little on a light but valuable instrument. Released value cover is included in most quotes and pays $0.60 per pound, which is the federal minimum for interstate moves. Full-value protection pays about 1 percent to 2 percent of the declared value. Angi prices insurance upgrades at $50 to $300, and HomeGuide notes most piano movers include free cover up to $5,000, with extra cover at $15 per $1,000 of value. Before the move, photograph the piano and write down the serial number, and check your homeowner policy too, because it may add limited cover of its own.</p>
+<p>Insurance is where a piano move differs most from a normal household move. Standard mover cover pays by weight, not by value, so it pays little on a light but valuable instrument. Released value cover is included in most quotes and pays $0.60 per pound, which is the federal minimum for interstate moves. Full-value protection costs about 1 percent to 2 percent of the declared value, and it pays repair, replacement, or cash value. Angi prices insurance upgrades at $50 to $300, and HomeGuide notes most piano movers include free cover up to $5,000, with extra cover at $15 per $1,000 of value. Before the move, photograph the piano and write down the serial number, and check your homeowner policy too, because it may add limited cover of its own.</p>
 
 <p>Tuning is not optional after a move. A piano goes out of tune when the temperature and humidity change, and a move changes both. Tuning costs $100 to $200 and should be scheduled within a few weeks of the move, per Angi and HomeGuide, and it takes 60 to 90 minutes, per HomeGuide. Do not tune on moving day. Let the piano settle in the new room first, then tune it, and plan on tuning once or twice a year after that.</p>
 
