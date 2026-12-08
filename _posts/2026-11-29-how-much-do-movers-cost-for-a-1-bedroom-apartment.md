@@ -287,5 +287,4 @@ schema: |
 
 ## Related guides
 
-- [Movers Cost Calculator](/movers-cost-calculator/) - $843 to $1,637
 - [How Much Do Movers Cost?](/blog/how-much-do-movers-cost/) - $843 to $1,637
