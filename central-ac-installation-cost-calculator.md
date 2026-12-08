@@ -486,10 +486,6 @@ schema: |
   <p><a href="https://www.angi.com/articles/how-much-does-installing-new-ac-cost.htm" target="_blank" rel="noopener">Angi</a> <span class="ref-note">central AC installation cost, updated October 22, 2026</span></p>
   </div>
 
-  <div class="eyebrow"><span class="e-icon">&#10003;</span> Keep exploring</div>
-  <h2>Related calculators and guides</h2>
-- [How Much Does It Cost to Install Central Air?](/blog/how-much-does-it-cost-to-install-central-air/) - $5,200 to $9,500
-
   <div class="eyebrow"><span class="e-icon">&#10003;</span> FAQ</div>
   <h2>Frequently asked questions</h2>
   <details class="faq">
