@@ -198,7 +198,7 @@ schema: |
 
 ## Cost by finish
 
-<p>Gloss is the base price. Matte and satin add 5 to 20 percent, and chrome or color-shift film costs far more per square foot. Standard film costs $2.80 to $3.50 per sq ft, while chrome film costs $5 to $8 plus per sq ft. A car needs about 255 sq ft of film.</p>
+<p>Gloss is the base price. Matte and satin add 5 to 20 percent, and chrome or color-shift film costs far more per square foot. Standard film costs $2.80 to $3.50 per sq ft, while chrome film costs $5 to $8 or more per sq ft. A car needs about 255 sq ft of film.</p>
 
 <p>Color itself does not change the price much. How much does it cost to wrap a car black? In gloss, the same as any solid color wrap, a sedan $2,500 to $4,000. What changes the price is the finish, not the color, so a black matte wrap costs more than a black gloss wrap, not because it is black but because it is matte.</p>
 
@@ -263,7 +263,7 @@ schema: |
 </table>
 </div>
 
-<p class="note">Coverage multipliers work the same way: a partial wrap is about 0.55 of a full wrap, and roof and hood only is about 0.35. On a $3,500 sedan full wrap, a partial wrap works out to about $1,925 and roof and hood only to about $1,225, before the panel prices above are applied.</p>
+<p class="note">Coverage multipliers work the same way: a partial wrap is about 0.55 of a full wrap, and roof and hood only is about 0.35. On a $3,500 sedan full wrap, a partial wrap works out to about $1,925 and roof and hood only to about $1,225. A partial wrap covers about half the car, which is why it costs far more than any single panel in the table above.</p>
 
 ## Hidden costs
 
