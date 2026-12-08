@@ -152,7 +152,7 @@ schema: |
   </div>
 </section>
 <section class="wrap">
-  <p class="page-byline">By <strong>How Much Does It Cost USA Team</strong> <span class="byline-dot" aria-hidden="true">|</span> Updated November 21, 2026</p>
+  <p class="page-byline">By <strong>Daniel Carter</strong>, Cost researcher <span class="byline-dot" aria-hidden="true">|</span> Updated December 8, 2026</p>
   <div class="answer">
     <p id="answerIntro">A typical exterior paint job for a 1,800 sq ft home in the USA costs about $4,200, with a sample range of $2,800 to $6,800.</p>
     <p class="note">All prices on this page are sample estimated USA ranges, not quotes.</p>
@@ -379,7 +379,7 @@ schema: |
     <div class="adv-card">
       <div class="adv-icon">&#10003;</div>
       <h3>Color change</h3>
-      <p>A color change almost always needs two coats for full coverage, and two coats cost more than one. Primer is usually included, but ask your painter to confirm, and check the paint brand and number of coats in the quote.</p>
+      <p>A color change almost always needs two coats for full coverage. Primer is usually included, but ask your painter to confirm, and check the paint brand and number of coats in the quote.</p>
     </div>
     <div class="adv-card">
       <div class="adv-icon">&#9733;</div>
@@ -429,7 +429,7 @@ schema: |
   <ul>
     <li><strong>Comparing a per wall square foot price with a per floor square foot price.</strong> Wall area is larger than floor area, so a quote priced per wall square foot shows a lower rate for the same job. Compare totals, not per square foot rates.</li>
     <li><strong>Forgetting the prep.</strong> Cleaning, sanding, caulking, and minor repairs add time before any paint goes on, and homes with peeling paint or cracks need more prep than homes in good shape. Agree on the prep before you agree on the price.</li>
-    <li><strong>Assuming one coat covers a color change.</strong> A color change almost always needs two coats for full coverage, and two coats cost more than one.</li>
+    <li><strong>Assuming one coat covers a color change.</strong> A color change almost always needs two coats for full coverage.</li>
     <li><strong>Comparing quotes with different scopes.</strong> Walls only, walls and ceilings, and walls, ceilings, and trim are three different jobs. Check that each quote lists the same surfaces, the same number of coats, and the same paint brand.</li>
     <li><strong>Taking one bid.</strong> Quotes for the same job vary by prep, paint brand, and local labor rates, so get 3 written quotes and compare them line by line.</li>
   </ul>
@@ -451,7 +451,7 @@ schema: |
   <div class="eyebrow"><span class="e-icon">&#10003;</span> Save money</div>
   <h2>Budget tips</h2>
   <ul>
-      <li>Ask whether the quote prices floor area or wall area, and compare totals, not per square foot rates</li>
+    <li>Ask whether the quote prices floor area or wall area, and compare totals, not per square foot rates</li>
 </ul>
 
   <div class="eyebrow"><span class="e-icon">&#10003;</span> Where the money goes</div>
