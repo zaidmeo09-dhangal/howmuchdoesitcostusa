@@ -144,7 +144,7 @@ schema: |
 </table>
 </div>
 
-<p>Angi's table continues to 250 ft at $3,750 to $6,250 and 300 ft at $4,500 to $7,500. Angi's table runs 100 to 300 ft, because the fence has to enclose the pool and the patio around it, not just the water. Measure the full barrier route, including the space for every gate, before you ask for a quote. For the full fence method and per-foot pricing by height, read <a href="{{ '/blog/how-much-does-a-fence-cost/' | relative_url }}">how much a fence costs</a>.</p>
+<p>Angi's table continues to 250 ft at $3,750 to $6,250 and 300 ft at $4,500 to $7,500. Angi's table runs 100 to 300 ft, because the fence has to enclose the pool and the patio around it, not just the water. Measure the full barrier route, including the space for every gate, before you ask for a quote. The full fence method and per-foot pricing by height are in <a href="{{ '/blog/how-much-does-a-fence-cost/' | relative_url }}">how much a fence costs</a>.</p>
 
 <p class="eyebrow">Price table</p>
 
@@ -175,7 +175,7 @@ schema: |
 
 <p class="note">Angi and HomeGuide disagree on purpose. Angi's table reads as material cost with labor listed separately at $30 to $80 per hour, while HomeGuide labels its figures as installed per linear foot. That is why HomeGuide runs higher, and why its national average is $7,800 against Angi's $4,000. Use Angi for the material comparison and HomeGuide for the installed job. Do not average the two into one number.</p>
 
-<p>Mesh is the cheapest way to enclose a pool, and it is the usual pick for a removable safety fence around a pool with small children, because it is light, hard to climb, and easy to take down when the pool is closed for the season. A 150 ft mesh fence is about $1,050 to $1,500 in material at $7 to $10 per foot, before labor and gates. Black chain link is nearly as cheap and more permanent, but it reads as a utility fence and offers no privacy. Vinyl and wood sit in the middle: vinyl costs more up front and needs almost no care, while wood costs less up front and needs regular staining to last. A wood pool fence needs regular staining to last; read <a href="{{ '/blog/how-much-does-it-cost-to-stain-a-fence/' | relative_url }}">how much it costs to stain a fence</a> for the maintenance prices.</p>
+<p>Mesh is the cheapest way to enclose a pool, and it is the usual pick for a removable safety fence around a pool with small children, because it is light, hard to climb, and easy to take down when the pool is closed for the season. A 150 ft mesh fence is about $1,050 to $1,500 in material at $7 to $10 per foot, before labor and gates. Black chain link is nearly as cheap and more permanent, but it reads as a utility fence and offers no privacy. Vinyl and wood sit in the middle: vinyl costs more up front and needs almost no care, while wood costs less up front and needs regular staining to last. A wood pool fence needs regular staining to last; the maintenance prices are in <a href="{{ '/blog/how-much-does-it-cost-to-stain-a-fence/' | relative_url }}">how much it costs to stain a fence</a>.</p>
 
 <p>Aluminum and wrought iron are the classic pool fence look: vertical bars a child cannot climb, with a clean view of the water. Aluminum costs less than wrought iron and never rusts, which matters next to a pool. Tempered glass is the premium choice by a wide margin. At $100 to $600 per foot, a 150 ft glass fence is $15,000 to $90,000 in material alone, which is why glass sits far above the $1,500 to $10,000 typical project range and usually appears on short runs, such as one side of the pool, rather than a full enclosure.</p>
 
@@ -331,17 +331,6 @@ schema: |
 <details class="faq"><summary>How much does a mesh pool fence cost?</summary><p>Mesh costs $7 to $10 per linear foot for the material, per Angi, so a 150 ft mesh fence is about $1,050 to $1,500 in material before labor and gates. Mesh is the cheapest pool fence material in the Angi table.</p></details>
 <details class="faq"><summary>Is it cheaper to repair or replace a pool fence?</summary><p>Repair is cheaper: fixing a pool fence usually costs $100 to $500, per Angi. Replace the fence when it is old, rotted, rusted, or cannot be brought up to code; a replacement costs $1,500 to $10,000.</p></details>
 
-## Compare with other home projects
+## Related guides
 
-<p>If you are pricing a full exterior refresh, read <a href="{{ '/blog/how-much-does-it-cost-to-replace-a-roof/' | relative_url }}">how much it costs to replace a roof</a> and price the paintwork with the <a href="{{ '/house-painting-cost-calculator/' | relative_url }}">House Painting Cost Calculator</a>. If the fence is for a new home, see <a href="{{ '/blog/how-much-do-movers-cost/' | relative_url }}">how much movers cost</a>.</p>
-
-## Related links
-
-<div class="grid related-grid">
-<div class="card related-card"><div class="card-art" aria-hidden="true"><svg aria-hidden="true" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 3v18M10 3v18M16 3v18M20 3v18"/><path d="M3 8h18M3 16h18"/></svg></div><div class="card-top"><span class="card-cat">Home</span></div><h3><a href="{{ '/fence-cost-calculator/' | relative_url }}">Fence Cost Calculator</a></h3><p class="price">$3,310 - $8,510</p><a class="card-cta" href="{{ '/fence-cost-calculator/' | relative_url }}">Calculate your price &rarr;</a></div>
-<div class="card related-card"><div class="card-art" aria-hidden="true"><svg aria-hidden="true" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12 12 3l10 9"/><path d="M6 10v10h12V10"/><path d="M9.5 14h2m2 0h2m-6 3h2m2 0h2"/></svg></div><div class="card-top"><span class="card-cat">Guide</span></div><h3><a href="{{ '/blog/how-much-does-a-fence-cost/' | relative_url }}">How Much Does a Fence Cost?</a></h3><p class="price">$3,000 - $7,500</p><a class="card-cta" href="{{ '/blog/how-much-does-a-fence-cost/' | relative_url }}">Read the guide &rarr;</a></div>
-<div class="card related-card"><div class="card-art" aria-hidden="true"><svg aria-hidden="true" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12 12 3l10 9"/><path d="M6 10v10h12V10"/><path d="M9.5 14h2m2 0h2m-6 3h2m2 0h2"/></svg></div><div class="card-top"><span class="card-cat">Guide</span></div><h3><a href="{{ '/blog/how-much-does-it-cost-to-stain-a-fence/' | relative_url }}">How Much Does It Cost to Stain a Fence?</a></h3><p class="price">$750 - $4,250</p><a class="card-cta" href="{{ '/blog/how-much-does-it-cost-to-stain-a-fence/' | relative_url }}">Read the guide &rarr;</a></div>
-</div>
-<ul class="chip-list">
-  <li><a href="{{ '/tools/' | relative_url }}">All Cost Calculators <span aria-hidden="true">&rarr;</span></a></li>
-</ul>
+- [Fence Cost Calculator](/fence-cost-calculator/) - $3,310 to $8,510
