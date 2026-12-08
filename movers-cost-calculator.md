@@ -160,7 +160,7 @@ schema: |
   </div>
 </section>
 <section class="wrap">
-  <p class="page-byline">By <strong>How Much Does It Cost USA Team</strong> <span class="byline-dot" aria-hidden="true">|</span> Updated November 21, 2026</p>
+  <p class="page-byline">By <strong>Daniel Carter</strong>, Cost researcher <span class="byline-dot" aria-hidden="true">|</span> Updated December 8, 2026</p>
   <div class="answer">
     <p id="answerIntro">A typical 2-bedroom local move in the USA costs about $1,240, with a sample range of $843 to $1,637.</p>
     <p class="note">All prices on this page are sample estimated USA ranges, not quotes.</p>
@@ -260,7 +260,7 @@ schema: |
 
   <div class="eyebrow"><span class="e-icon">&#10003;</span> Cost by home size</div>
   <h2>Local movers cost by home size</h2>
-  <p>Local move ranges from <a href="https://www.angi.com/articles/how-much-does-it-cost-hire-movers.htm" target="_blank" rel="noopener">Angi</a>, based on 6,434 verified projects and updated September 17, 2026. Angi reports a national average of $1,694, with most people paying $875 to $2,546 for a local move.</p>
+  <p>Local move ranges from Angi, based on 6,434 verified projects and updated September 17, 2026. Angi reports a national average of $1,694, with most people paying $875 to $2,546 for a local move.</p>
   <p class="table-hint">Swipe to see the range &rarr;</p>
   <div class="table-wrap">
     <table class="cost-table">
@@ -286,7 +286,7 @@ schema: |
 
   <div class="eyebrow"><span class="e-icon">&#10003;</span> Cost by distance</div>
   <h2>Average cost of movers by distance</h2>
-  <p>Long distance ranges from <a href="https://www.angi.com/articles/how-much-does-it-cost-hire-movers.htm" target="_blank" rel="noopener">Angi</a>. Angi puts long distance moves at $2,700 to $10,000 and over, while FindMoversNow puts the long distance range at $1,300 to $9,500.</p>
+  <p>Long distance ranges from Angi. Angi puts long distance moves at $2,700 to $10,000 and over, while FindMoversNow puts the long distance range at $1,300 to $9,500.</p>
   <p class="table-hint">Swipe to see the range &rarr;</p>
   <div class="table-wrap">
     <table class="cost-table">
@@ -414,7 +414,7 @@ schema: |
   <div class="eyebrow"><span class="e-icon">&#10003;</span> Your options</div>
   <h2>Full-service, self-service, or DIY</h2>
   <p>Full-service movers load, drive, and unload, and they can pack as well. Self-service means you pack and load while the company supplies the truck and drives it. A moving container sits between the two: you load it and the company drives it, so you save the loading labor but still pay for transport and storage time. DIY means you rent the truck and do it all yourself. Our $1,240 typical price is a full-service local move: labor $600, truck and fuel $250, packing materials $150, insurance and fees $130, and supplies $110. If you pack and load yourself, the labor and packing lines shrink, but truck, fuel, and insurance stay.</p>
-  <p>Choose by time and risk, not by the total alone. A long-distance move, or one with pianos, safes, or antiques, suits full-service. A small local move with few large items suits self-service or DIY. Ask what each option includes before you decide,</p>
+  <p>Choose by time and risk, not by the total alone. A long-distance move, or one with pianos, safes, or antiques, suits full-service. A small local move with few large items suits self-service or DIY. Ask what each option includes before you decide.</p>
 
   <div class="eyebrow"><span class="e-icon">&#10003;</span> Estimates</div>
   <h2>Binding vs non-binding estimates</h2>
@@ -426,7 +426,7 @@ schema: |
   <p><a href="https://www.bls.gov/" target="_blank" rel="noopener">US Bureau of Labor Statistics</a> <span class="ref-note">labor cost data</span></p>
   <p><a href="https://www.homedepot.com/" target="_blank" rel="noopener">Home Depot</a> <span class="ref-note">boxes and packing supply prices</span></p>
   <p><a href="https://www.lowes.com/" target="_blank" rel="noopener">Lowes</a> <span class="ref-note">boxes and packing supply prices</span></p>
-  <p><a href="https://www.angi.com/articles/how-much-does-it-cost-hire-movers.htm" target="_blank" rel="noopener">Angi</a> <span class="ref-note">mover cost averages by home size and distance</span></p>
+  <p>Angi <span class="ref-note">mover cost averages by home size and distance</span></p>
   <p><a href="https://www.freightwaves.com/checkpoint/moving-costs/" target="_blank" rel="noopener">FreightWaves</a> <span class="ref-note">hourly rates, peak season, and storage costs</span></p>
   <p>This Old House <span class="ref-note">2025 survey of 1,000 moving customers</span></p>
   </div>
