@@ -415,7 +415,6 @@ Packing, storage, and specialty items such as pianos, safes, and pool tables add
 
 ## Related guides
 
-- [Movers Cost Calculator](/movers-cost-calculator/) - $843 to $1,637
 - [How Much Do Movers Cost for a Studio Apartment?](/blog/how-much-do-movers-cost-for-a-studio-apartment/) - $510 to $990
 - [How Much Do Movers Cost for a 1 Bedroom Apartment?](/blog/how-much-do-movers-cost-for-a-1-bedroom-apartment/) - $646 to $1,254
 - [How Much Do Movers Cost for a 3 Bedroom House?](/blog/how-much-do-movers-cost-for-a-3-bedroom-house/) - $1,190 to $2,310
