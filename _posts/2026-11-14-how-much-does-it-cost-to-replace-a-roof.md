@@ -46,7 +46,7 @@ schema: |
             "name": "How long does a new roof last?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "An asphalt shingle roof lasts 20 to 30 years, and a metal roof lasts 40 to 70 years. The real life depends on the material grade, the install quality, and the local weather."
+              "text": "An asphalt shingle roof lasts 15 to 30 years, and a metal roof lasts 30 to 100 years. The real life depends on the material grade, the install quality, and the local weather."
             }
           },
           {
@@ -102,7 +102,7 @@ schema: |
             "name": "How much does a roof cost per year?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "An asphalt roof at $9,180 costs $459 a year over 20 years and $306 a year over 30 years. A metal roof at $17,100 costs about $428 a year over 40 years and about $244 a year over 70 years."
+              "text": "An asphalt roof at $9,180 costs $612 a year over 15 years and $306 a year over 30 years. A metal roof at $17,100 costs about $570 a year over 30 years and about $171 a year over 100 years."
             }
           },
           {
@@ -134,7 +134,7 @@ schema: |
             "name": "How much does it cost to replace a metal roof?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "A metal roof costs $13,500 to $21,000 for a 1,800 sq ft roof, with a typical total of $17,100. Metal costs more up front than asphalt, but a metal roof lasts 40 to 70 years."
+              "text": "A metal roof costs $13,500 to $21,000 for a 1,800 sq ft roof, with a typical total of $17,100. Metal costs more up front than asphalt, but a metal roof lasts 30 to 100 years."
             }
           },
           {
@@ -185,7 +185,7 @@ schema: |
 <ul>
 <li>A typical 1,800 sq ft asphalt shingle roof costs about $9,180, with a sample range of $7,528 to $11,475.</li>
 <li>Metal costs $13,500 to $21,000 with a typical total of $17,100, and clay tile costs $16,000 to $25,000 with a typical total of $21,600.</li>
-<li>An asphalt shingle roof lasts 20 to 30 years, and a metal roof lasts 40 to 70 years.</li>
+<li>An asphalt shingle roof lasts 15 to 30 years, and a metal roof lasts 30 to 100 years.</li>
 <li>Replace if the repair costs 50% or more of a full replacement, which is $4,590 on a $9,180 roof.</li>
 <li>Late fall and winter are usually the cheapest times to replace a roof, while summer and the weeks after a big storm are the busiest and the priciest.</li>
 </ul>
@@ -296,7 +296,7 @@ Bigger roofs need more material and more labor, so the price rises with every sq
 
 ### Material choice
 
-Asphalt shingle is the cheapest common material, metal costs more, and clay tile costs the most in these sample ranges. Within each material, thicker and longer lasting grades cost more than the basic grade. Within asphalt, 3-tab shingles cost $3 to $5 per sq ft and architectural shingles cost $4 to $7 per sq ft. Architectural shingles are thicker and longer lasting, so they are usually the better value. Metal costs more up front but lasts 40 to 70 years, and clay tile costs the most and needs a roof frame strong enough to carry its weight.
+Asphalt shingle is the cheapest common material, metal costs more, and clay tile costs the most in these sample ranges. Within each material, thicker and longer lasting grades cost more than the basic grade. Within asphalt, 3-tab shingles cost $3 to $5 per sq ft and architectural shingles cost $4 to $7 per sq ft. Architectural shingles are thicker and longer lasting, so they are usually the better value. Metal costs more up front but lasts 30 to 100 years, and clay tile costs the most and needs a roof frame strong enough to carry its weight.
 
 ### Tear-off and old layers
 
@@ -386,11 +386,11 @@ Most US cities require a permit for a full roof replacement, and the permit fee 
 
 ## Roof cost by material per square foot
 
-<p>Per square foot prices show why material choice matters, and they set the cost to replace a roof as much as the roof size does. 3-tab asphalt runs $3 to $5 per sq ft and architectural asphalt $4 to $7 per sq ft, so the calculator default of $5.10 per sq ft sits inside the architectural range. On a 1,800 sq ft roof, 3-tab asphalt at $3 to $5 per sq ft is $5,400 to $9,000, and architectural asphalt at $4 to $7 per sq ft is $7,200 to $12,600. Metal costs $13,500 to $21,000 with a typical total of $17,100, and clay tile costs $16,000 to $25,000 with a typical total of $21,600. Metal and clay tile cost more up front, but they last much longer: an asphalt shingle roof lasts 20 to 30 years, and a metal roof lasts 40 to 70 years.</p>
+<p>Per square foot prices show why material choice matters, and they set the cost to replace a roof as much as the roof size does. 3-tab asphalt runs $3 to $5 per sq ft and architectural asphalt $4 to $7 per sq ft, so the calculator default of $5.10 per sq ft sits inside the architectural range. On a 1,800 sq ft roof, 3-tab asphalt at $3 to $5 per sq ft is $5,400 to $9,000, and architectural asphalt at $4 to $7 per sq ft is $7,200 to $12,600. Metal costs $13,500 to $21,000 with a typical total of $17,100, and clay tile costs $16,000 to $25,000 with a typical total of $21,600. Metal and clay tile cost more up front, but they last much longer: an asphalt shingle roof lasts 15 to 30 years, and a metal roof lasts 30 to 100 years.</p>
 
 ## Roof cost per year of ownership
 
-<p>The upfront cost of roof replacement is only half the story. An asphalt roof at $9,180 costs $459 a year over 20 years and $306 a year over 30 years. A metal roof at $17,100 costs about $428 a year over 40 years and about $244 a year over 70 years. Metal costs about $7,920 more than asphalt up front, yet it can cost less per year because it lasts about twice as long. The per year math favors the longer lasting material, but only if you plan to stay in the home long enough to use that life. If you plan to sell in a few years, a mid grade architectural shingle often gives the better value.</p>
+<p>The upfront cost of roof replacement is only half the story. An asphalt roof at $9,180 costs $612 a year over 15 years and $306 a year over 30 years. A metal roof at $17,100 costs about $570 a year over 30 years and about $171 a year over 100 years. Metal costs about $7,920 more than asphalt up front, yet it can cost less per year because it lasts about twice as long. The per year math favors the longer lasting material, but only if you plan to stay in the home long enough to use that life. If you plan to sell in a few years, a mid grade architectural shingle often gives the better value.</p>
 
 ## Roof install day and inspection checklist
 
@@ -419,18 +419,18 @@ Most US cities require a permit for a full roof replacement, and the permit fee 
 
 ## Frequently asked questions
 
-<details class="faq"><summary>How long does a new roof last?</summary><p>An asphalt shingle roof lasts 20 to 30 years, and a metal roof lasts 40 to 70 years. The real life depends on the material grade, the install quality, and the local weather.</p></details>
+<details class="faq"><summary>How long does a new roof last?</summary><p>An asphalt shingle roof lasts 15 to 30 years, and a metal roof lasts 30 to 100 years. The real life depends on the material grade, the install quality, and the local weather.</p></details>
 <details class="faq"><summary>Does it need a permit?</summary><p>Most US cities require a permit for a full roof replacement. A good roofer pulls the permit for you, and the permit fee is usually listed in the written quote.</p></details>
 <details class="faq"><summary>Can a new roof go over the old one?</summary><p>Sometimes, but a full tear-off is usually better. A tear-off lets the roofer check the deck, fix hidden damage, and install the new roof on a clean surface.</p></details>
 <details class="faq"><summary>When is it cheapest?</summary><p>Late fall and winter are usually the cheapest times, because roofers have fewer jobs booked. Summer and the weeks after a big storm are the busiest and the priciest.</p></details>
 <details class="faq"><summary>What is not included?</summary><p>Gutters, skylights, and structural repairs are usually not included in a standard roof quote. Ask each roofer to list these items, so you know what the price does and does not cover.</p></details>
 <details class="faq"><summary>Does homeowners insurance pay for a new roof?</summary><p>Storm damage is often covered, while wear and age are usually excluded. You pay the deductible first, and the insurer pays the covered cost above it.</p></details>
 <details class="faq"><summary>How much does roof pitch add to the cost?</summary><p>WhatHomeCosts puts a 4:12 to 8:12 pitch at base price to 10% more, 8:12 to 12:12 at about 15 to 25% more, and 12:12 and over at up to about 30% more. On a $9,180 roof, 30% more is $9,180 x 1.30 = $11,934.</p></details>
-<details class="faq"><summary>How much does a roof cost per year?</summary><p>An asphalt roof at $9,180 costs $459 a year over 20 years and $306 a year over 30 years. A metal roof at $17,100 costs about $428 a year over 40 years and about $244 a year over 70 years.</p></details>
+<details class="faq"><summary>How much does a roof cost per year?</summary><p>An asphalt roof at $9,180 costs $612 a year over 15 years and $306 a year over 30 years. A metal roof at $17,100 costs about $570 a year over 30 years and about $171 a year over 100 years.</p></details>
 <details class="faq"><summary>How do I know my roof needs replacing?</summary><p>Look for missing, cracked, or curling shingles, granules in the gutters, daylight in the attic, and water stains inside. Replace if the roof is 20 or more years old, or if damage covers more than 20 percent of the roof surface.</p></details>
 <details class="faq"><summary>How much does it cost to replace a roof?</summary><p>A typical 1,800 sq ft asphalt shingle roof costs about $9,180 to replace, with a sample range of $7,528 to $11,475. Metal costs $13,500 to $21,000 with a typical total of $17,100, and clay tile costs $16,000 to $25,000 with a typical total of $21,600.</p></details>
 <details class="faq"><summary>How much does it cost to replace a shingle roof?</summary><p>An asphalt shingle roof costs $7,528 to $11,475 for a 1,800 sq ft roof, with a typical total of $9,180. 3-tab asphalt costs $3 to $5 per sq ft and architectural asphalt costs $4 to $7 per sq ft.</p></details>
-<details class="faq"><summary>How much does it cost to replace a metal roof?</summary><p>A metal roof costs $13,500 to $21,000 for a 1,800 sq ft roof, with a typical total of $17,100. Metal costs more up front than asphalt, but a metal roof lasts 40 to 70 years.</p></details>
+<details class="faq"><summary>How much does it cost to replace a metal roof?</summary><p>A metal roof costs $13,500 to $21,000 for a 1,800 sq ft roof, with a typical total of $17,100. Metal costs more up front than asphalt, but a metal roof lasts 30 to 100 years.</p></details>
 <details class="faq"><summary>How much does it cost to replace a commercial, flat, or garage roof?</summary><p>The prices on this page are for pitched residential roofs. Commercial roofs use different materials and systems and are priced per project, so ask a commercial roofer for a separate written quote. Flat roofs use membrane systems and are priced differently, so ask your roofer for a separate written quote. A garage roof is priced by the same per square foot rates as a house roof, so a small garage roof costs less than a full house roof. Architectural asphalt runs $4 to $7 per sq ft, so multiply your garage roof area by that rate for a rough idea, then get a written quote.</p></details>
 <details class="faq"><summary>How long does it take to replace a roof?</summary><p>Most single-family asphalt roofs take 2 to 3 days with a crew of 4 to 6 roofers. Larger, steeper, or more complex roofs, and metal or tile roofs, take longer.</p></details>
 <details class="faq"><summary>What does a roof cost per square?</summary><p>One roofing square is 100 sq ft of roof surface. A typical 1,800 sq ft asphalt roof is 18 squares at about $9,180, which works out to about $510 per square. A metal roof at $17,100 typical is about $950 per square.</p></details>
