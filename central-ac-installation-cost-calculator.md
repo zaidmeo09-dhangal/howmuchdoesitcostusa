@@ -160,7 +160,7 @@ schema: |
   </div>
 </section>
 <section class="wrap">
-  <p class="page-byline">By <strong>How Much Does It Cost USA Team</strong> <span class="byline-dot" aria-hidden="true">|</span> Updated November 21, 2026</p>
+  <p class="page-byline">By <strong>Daniel Carter</strong>, Cost researcher <span class="byline-dot" aria-hidden="true">|</span> Updated December 8, 2026</p>
   <div class="answer">
     <p id="answerIntro">A typical 2.5 ton central air system in the USA costs about $6,800, with a sample range of $5,200 to $9,500.</p>
     <p class="note">All prices on this page are sample estimated USA ranges, not quotes.</p>
@@ -296,7 +296,6 @@ schema: |
       </tbody>
     </table>
   </div>
-  <p class="note">Source: TrueRepairCost, researched November 9, 2026. These are unit-only prices for a 3 ton system; labor, ductwork, and permits are on top.</p>
   <h3>What a 3 ton unit costs by SEER rating</h3>
   <p>Efficiency is where much of the price range comes from. The table below shows unit-only prices for a 3 ton system, per TrueRepairCost.</p>
   <div class="table-wrap">
@@ -314,10 +313,11 @@ schema: |
     </table>
   </div>
   <p>A higher SEER system costs more to buy and less to run. In a hot climate with a long cooling season, the extra cost can pay back through lower power bills. In a cool climate where you run cooling only a few weeks a year, it may never pay back, so compare the extra cost with the yearly saving before you buy.</p>
+  <p class="note">Source: TrueRepairCost, researched November 9, 2026. These are unit-only prices for a 3 ton system; labor, ductwork, and permits are on top.</p>
 
   <div class="eyebrow"><span class="e-icon">&#10003;</span> Refrigerant</div>
   <h2>Refrigerant and the indoor coil</h2>
-  <p>New systems use R-454B or R-32 refrigerant. R-454B has a global warming potential of 466, against 2,088 for the older R-410A, per TrueRepairCost. The indoor coil is replaced with the outdoor condenser because the coil must match the new refrigerant and the new SEER2 rating, so a condenser-only swap that keeps an old coil is a false saving.</p>
+  <p>New systems use R-454B or R-32 refrigerant. R-454B has a global warming potential of 466, against 2,088 for the older R-410A, per TrueRepairCost. The indoor coil is replaced along with the outdoor condenser because the coil must match the new refrigerant and the new SEER2 rating, so a condenser-only swap that keeps an old coil is a false saving.</p>
 
   <div class="eyebrow"><span class="e-icon">&#10003;</span> Replace or install</div>
   <h2>Replacement or new install</h2>
@@ -390,7 +390,7 @@ schema: |
   <div class="eyebrow"><span class="e-icon">&#10003;</span> Method</div>
   <h2>How we estimate</h2>
   <p>We size the system first, then price it. Tons come from home size divided by 600, rounded to the nearest half ton, with a 1.5 ton floor. The typical price is tons times $2,720 times the efficiency multiplier (1.0 for 13.4 SEER2, 1.15 for 16 SEER2, 1.3 for 18+ SEER2). At the default 1,500 sq ft home that is 2.5 tons x $2,720 x 1.0 = $6,800. Low is 76.5 percent of typical and high is 139.7 percent, so $6,800 gives $5,200 low and $9,500 high after rounding to the nearest $10.</p>
-  <p>A pro should confirm the size with a load calculation before you buy, since insulation, windows, and climate change the answer.</p>
+  <p>Get a pro load calculation before you buy, since insulation, windows, and climate change the answer.</p>
 
   <div class="eyebrow"><span class="e-icon">&#10003;</span> Checklist</div>
   <h2>Hiring a pro checklist</h2>
@@ -410,7 +410,6 @@ schema: |
     <li>Seal ducts before sizing a new system</li>
     <li>Schedule installation in spring or fall, when Angi says you can save 10 to 15 percent</li>
     <li>Do not count on the federal 25C tax credit: it ended December 31, 2025, under Public Law 119-21, per TrueRepairCost. Check state and utility rebates instead</li>
-    <li>Check state and utility rebates, since the federal 25C tax credit ended December 31, 2025</li>
 </ul>
 
   <div class="eyebrow"><span class="e-icon">&#10003;</span> Where the money goes</div>
@@ -453,7 +452,7 @@ schema: |
       </tbody>
     </table>
   </div>
-  <p>Size is the biggest driver of equipment cost, but do not pick a size from square feet alone. A pro should confirm the size with a load calculation, since insulation, windows, and climate change the answer. If your home has no ducts, add new ductwork: with new ductwork the job runs $7,500 to $16,000, per TrueRepairCost.</p>
+  <p>Size is the biggest driver of equipment cost, but do not pick a size from square feet alone. If your home has no ducts, add new ductwork: with new ductwork the job runs $7,500 to $16,000, per TrueRepairCost.</p>
 
   <div class="eyebrow"><span class="e-icon">&#10003;</span> Cost by size</div>
   <h2>Central air installation cost by home size</h2>
