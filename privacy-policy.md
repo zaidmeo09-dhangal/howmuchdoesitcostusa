@@ -17,15 +17,9 @@ schema: |
 
 <section class="hero">
   <div class="wrap">
-    <p class="kicker">Privacy Policy</p>
     <h1><span class="accent-u">Privacy</span> Policy</h1>
     <p class="hero-updated">Last updated: November 21, 2026</p>
     <p class="lede">We collect almost nothing. The calculators on this site run entirely in your browser. The numbers you type into a calculator are never sent to our servers, never stored, and never shared.</p>
-    <ul class="trust-row">
-      <li>No sign-up</li>
-      <li>No data selling</li>
-      <li>Calculations in your browser</li>
-    </ul>
   </div>
 </section>
 <section class="wrap">
