@@ -37,5 +37,3 @@ schema: |
     </div>
   </section>
 </div>
-  </section>
-</div>
