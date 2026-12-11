@@ -188,27 +188,46 @@ schema: |
     </div>
   </section>
 
-  <section class="clean-section" aria-labelledby="home-latest">
-    <div class="clean-section-head">
-      <h2 id="home-latest">Latest guides</h2>
-      <a href="{{ '/blog/' | relative_url }}">All guides</a>
+  <section class="clean-section latest-guides" aria-labelledby="home-latest">
+    <div class="mockup-section-head">
+      <div><h2 id="home-latest">Latest price guides</h2><p>Specific jobs, specific numbers. Each guide opens with the direct answer, then the detail behind it.</p></div>
+      <a class="all-guides-btn" href="{{ '/blog/' | relative_url }}">All guides</a>
     </div>
-    <div class="clean-list">
+    <div class="guide-grid">
 {% for post in site.posts limit: 6 %}
-      <a class="clean-row" href="{{ post.url | relative_url }}">
-        <span class="clean-row-main">
-          <span class="clean-row-title">{{ post.title }}</span>
-          <span class="clean-row-meta">{{ post.date | date: "%B %-d, %Y" }}</span>
+      <a class="guide-row" href="{{ post.url | relative_url }}">
+        <span class="guide-thumb"><img src="{{ post.image | relative_url }}" alt="{{ post.image_alt | default: post.title }}" width="1200" height="630" loading="lazy"></span>
+        <span class="guide-row-main">
+          <span class="guide-badge">{{ post.guide_category | default: "Cost Guide" | upcase }}</span>
+          <span class="guide-row-title">{{ post.title }}</span>
+          <span class="guide-row-meta">{{ post.date | date: "%B %-d, %Y" }}</span>
         </span>
-        {% if post.card_price %}<span class="clean-row-price">{{ post.card_price }}</span>{% endif %}
+        {% if post.card_price %}<span class="guide-row-price">{{ post.card_price }}</span>{% endif %}
       </a>
 {% endfor %}
     </div>
   </section>
 
-  <section class="clean-section clean-prose" aria-labelledby="home-method">
-    <h2 id="home-method">How we build our prices</h2>
-    <p>Every price on this site starts with a typical USA job, broken into material, labor, supplies, and equipment, and shown as a low, typical, and high band. The totals are the sum of those parts, so you can check the math line by line on each calculator page. Prices are checked against named public sources such as the US Bureau of Labor Statistics, Home Depot, and Lowes, and every calculator page names its own sources. Read the full method on the <a href="{{ '/about/' | relative_url }}">About page</a>, and always get 3 quotes from local pros before you hire anyone.</p>
+  <section class="clean-section method-section" aria-labelledby="home-method">
+    <div class="method-copy">
+      <p class="mockup-badge">OUR METHOD</p>
+      <h2 id="home-method">Prices you can check, not sales talk</h2>
+      <ul class="method-points">
+        <li>Every price starts with a typical USA job.</li>
+        <li>Each total is broken into material, labor, supplies, and equipment.</li>
+        <li>Low, typical, and high bands add up line by line, so you can check the math.</li>
+        <li>Prices are checked against named public sources, and every calculator page names its own sources.</li>
+        <li>Ranges are estimates, not quotes. Always get 3 quotes from local pros before you hire anyone.</li>
+      </ul>
+      <p class="method-link">Read the full method on the <a href="{{ '/about/' | relative_url }}">About page</a>.</p>
+    </div>
+    <aside class="method-panel" aria-labelledby="method-panel-title">
+      <h3 id="method-panel-title">Where the numbers come from</h3>
+      <div class="method-source"><strong>Public labor data</strong><span>US Bureau of Labor Statistics</span></div>
+      <div class="method-source"><strong>Material prices</strong><span>Home Depot and Lowes</span></div>
+      <div class="method-source"><strong>Page sources</strong><span>Named on every calculator page</span></div>
+      <p>Sample estimated USA ranges, checked against named public sources. Not quotes.</p>
+    </aside>
   </section>
 
   <section class="clean-section" aria-labelledby="home-faq">
