@@ -22,55 +22,96 @@ schema: |
     <p class="clean-lede">Every calculator on this site is free, with no sign-up. Pick a job, answer a few questions, and see your low, typical, and high price. All prices are sample estimated USA ranges. Each calculator shows its own breakdown of material, labor, supplies, and equipment, so you can check the math line by line.</p>
   </header>
   <div id="searchNotice" class="search-notice" role="status" hidden></div>
-  <section class="clean-section" aria-label="All cost calculators">
-    <div class="clean-grid">
-      <a class="clean-card" href="{{ '/movers-cost-calculator/' | relative_url }}">
-        <span class="clean-card-name">Movers Cost Calculator</span>
-        <span class="clean-card-desc">2-bedroom local move</span>
-        <span class="clean-card-price">Typical $1,240</span>
-        <span class="clean-card-range">$843 - $1,637</span>
+  <section class="clean-section mockup-calcs" aria-label="All cost calculators">
+    <div class="mockup-section-head">
+      <div><h2>Cost calculators</h2><p>One tool per job, with a low, typical, and high USA price.</p></div>
+    <div class="filter-chips" role="group" aria-label="Filter calculators by category">
+      <button type="button" class="filter-chip active" data-filter="all" aria-pressed="true">All</button>
+      <button type="button" class="filter-chip" data-filter="home" aria-pressed="false">Home</button>
+      <button type="button" class="filter-chip" data-filter="car" aria-pressed="false">Car</button>
+      <button type="button" class="filter-chip" data-filter="moving" aria-pressed="false">Moving</button>
+    </div>
+    </div>
+    <div class="photo-grid">
+      <a class="photo-card" data-category="moving" href="{{ '/movers-cost-calculator/' | relative_url }}">
+        <span class="photo-card-img"><img src="{{ '/assets/images/movers-card.webp' | relative_url }}" alt="Movers carrying boxes into a home" width="800" height="500" loading="lazy"></span>
+        <span class="photo-card-body">
+          <span class="photo-card-cat">MOVING</span>
+          <span class="photo-card-name">Movers Cost Calculator</span>
+          <span class="photo-card-desc">2-bedroom local move</span>
+          <span class="photo-card-price">Typical $1,240</span>
+          <span class="photo-card-range">$843 - $1,637</span>
+        </span>
       </a>
-      <a class="clean-card" href="{{ '/roof-replacement-cost-calculator/' | relative_url }}">
-        <span class="clean-card-name">Roof Replacement Cost Calculator</span>
-        <span class="clean-card-desc">1,800 sq ft asphalt roof</span>
-        <span class="clean-card-price">Typical $9,180</span>
-        <span class="clean-card-range">$7,528 - $11,475</span>
+      <a class="photo-card" data-category="home" href="{{ '/roof-replacement-cost-calculator/' | relative_url }}">
+        <span class="photo-card-img"><img src="{{ '/assets/images/roof-card.webp' | relative_url }}" alt="Worker installing asphalt roof shingles" width="800" height="500" loading="lazy"></span>
+        <span class="photo-card-body">
+          <span class="photo-card-cat">HOME</span>
+          <span class="photo-card-name">Roof Replacement Cost Calculator</span>
+          <span class="photo-card-desc">1,800 sq ft asphalt roof</span>
+          <span class="photo-card-price">Typical $9,180</span>
+          <span class="photo-card-range">$7,528 - $11,475</span>
+        </span>
       </a>
-      <a class="clean-card" href="{{ '/fence-cost-calculator/' | relative_url }}">
-        <span class="clean-card-name">Fence Cost Calculator</span>
-        <span class="clean-card-desc">150 ft wood privacy fence</span>
-        <span class="clean-card-price">Typical $5,250</span>
-        <span class="clean-card-range">$3,310 - $8,510</span>
+      <a class="photo-card" data-category="home" href="{{ '/fence-cost-calculator/' | relative_url }}">
+        <span class="photo-card-img"><img src="{{ '/assets/images/fence-card.webp' | relative_url }}" alt="Wood privacy fence in a backyard" width="800" height="500" loading="lazy"></span>
+        <span class="photo-card-body">
+          <span class="photo-card-cat">HOME</span>
+          <span class="photo-card-name">Fence Cost Calculator</span>
+          <span class="photo-card-desc">150 ft wood privacy fence</span>
+          <span class="photo-card-price">Typical $5,250</span>
+          <span class="photo-card-range">$3,310 - $8,510</span>
+        </span>
       </a>
-      <a class="clean-card" href="{{ '/oil-change-cost-calculator/' | relative_url }}">
-        <span class="clean-card-name">Oil Change Cost Calculator</span>
-        <span class="clean-card-desc">Full synthetic oil change</span>
-        <span class="clean-card-price">Typical $75</span>
-        <span class="clean-card-range">$45 - $140</span>
+      <a class="photo-card" data-category="car" href="{{ '/oil-change-cost-calculator/' | relative_url }}">
+        <span class="photo-card-img"><img src="{{ '/assets/images/oil-change-card.webp' | relative_url }}" alt="Mechanic changing engine oil in a car" width="800" height="500" loading="lazy"></span>
+        <span class="photo-card-body">
+          <span class="photo-card-cat">CAR</span>
+          <span class="photo-card-name">Oil Change Cost Calculator</span>
+          <span class="photo-card-desc">Full synthetic oil change</span>
+          <span class="photo-card-price">Typical $75</span>
+          <span class="photo-card-range">$45 - $140</span>
+        </span>
       </a>
-      <a class="clean-card" href="{{ '/central-ac-installation-cost-calculator/' | relative_url }}">
-        <span class="clean-card-name">Central AC Installation Cost Calculator</span>
-        <span class="clean-card-desc">2.5 ton system, installed</span>
-        <span class="clean-card-price">Typical $6,800</span>
-        <span class="clean-card-range">$5,200 - $9,500</span>
+      <a class="photo-card" data-category="home" href="{{ '/central-ac-installation-cost-calculator/' | relative_url }}">
+        <span class="photo-card-img"><img src="{{ '/assets/images/central-ac-card.webp' | relative_url }}" alt="Outdoor central air conditioning unit beside a home" width="800" height="500" loading="lazy"></span>
+        <span class="photo-card-body">
+          <span class="photo-card-cat">HOME</span>
+          <span class="photo-card-name">Central AC Installation Cost Calculator</span>
+          <span class="photo-card-desc">2.5 ton system, installed</span>
+          <span class="photo-card-price">Typical $6,800</span>
+          <span class="photo-card-range">$5,200 - $9,500</span>
+        </span>
       </a>
-      <a class="clean-card" href="{{ '/car-wrap-cost-calculator/' | relative_url }}">
-        <span class="clean-card-name">Car Wrap Cost Calculator</span>
-        <span class="clean-card-desc">Sedan full wrap</span>
-        <span class="clean-card-price">Typical $3,500</span>
-        <span class="clean-card-range">$2,500 - $5,500</span>
+      <a class="photo-card" data-category="car" href="{{ '/car-wrap-cost-calculator/' | relative_url }}">
+        <span class="photo-card-img"><img src="{{ '/assets/images/car-wrap-card.webp' | relative_url }}" alt="Car with a full vinyl wrap" width="800" height="500" loading="lazy"></span>
+        <span class="photo-card-body">
+          <span class="photo-card-cat">CAR</span>
+          <span class="photo-card-name">Car Wrap Cost Calculator</span>
+          <span class="photo-card-desc">Sedan full wrap</span>
+          <span class="photo-card-price">Typical $3,500</span>
+          <span class="photo-card-range">$2,500 - $5,500</span>
+        </span>
       </a>
-      <a class="clean-card" href="{{ '/paint-a-car-cost-calculator/' | relative_url }}">
-        <span class="clean-card-name">Paint a Car Cost Calculator</span>
-        <span class="clean-card-desc">Sedan repaint, standard finish</span>
-        <span class="clean-card-price">Typical $3,500</span>
-        <span class="clean-card-range">$2,500 - $4,999</span>
+      <a class="photo-card" data-category="car" href="{{ '/paint-a-car-cost-calculator/' | relative_url }}">
+        <span class="photo-card-img"><img src="{{ '/assets/images/car-paint-card.webp' | relative_url }}" alt="Car being repainted in a paint booth" width="800" height="500" loading="lazy"></span>
+        <span class="photo-card-body">
+          <span class="photo-card-cat">CAR</span>
+          <span class="photo-card-name">Paint a Car Cost Calculator</span>
+          <span class="photo-card-desc">Sedan repaint, standard finish</span>
+          <span class="photo-card-price">Typical $3,500</span>
+          <span class="photo-card-range">$2,500 - $4,999</span>
+        </span>
       </a>
-      <a class="clean-card" href="{{ '/house-painting-cost-calculator/' | relative_url }}">
-        <span class="clean-card-name">House Painting Cost Calculator</span>
-        <span class="clean-card-desc">1,800 sq ft exterior</span>
-        <span class="clean-card-price">Typical $4,200</span>
-        <span class="clean-card-range">$2,800 - $6,800</span>
+      <a class="photo-card" data-category="home" href="{{ '/house-painting-cost-calculator/' | relative_url }}">
+        <span class="photo-card-img"><img src="{{ '/assets/images/house-painting-card.webp' | relative_url }}" alt="Painter painting the exterior of a house" width="800" height="500" loading="lazy"></span>
+        <span class="photo-card-body">
+          <span class="photo-card-cat">HOME</span>
+          <span class="photo-card-name">House Painting Cost Calculator</span>
+          <span class="photo-card-desc">1,800 sq ft exterior</span>
+          <span class="photo-card-price">Typical $4,200</span>
+          <span class="photo-card-range">$2,800 - $6,800</span>
+        </span>
       </a>
     </div>
   </section>
