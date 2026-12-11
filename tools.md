@@ -14,220 +14,94 @@ schema: |
     "description": "All free cost calculators: movers, roof, fence, oil change, central air, car wrap, car painting, and house painting, with low, typical, and high prices."
   }
 ---
-<section class="hero page-hero">
-  <div class="wrap">
+
+<div class="wrap clean-page">
+  <header class="clean-head">
     <nav class="breadcrumb"><a href="/">Home</a> / <span aria-current="page">Tools</span></nav>
-    <div class="hero-badge"><span class="hero-badge-dot"></span>Free Calculators</div>
     <h1>All Cost <span class="accent">Calculators</span></h1>
-    <p class="hero-copy">Every calculator on this site is free, with no sign-up. Pick a job, answer a few questions, and see your low, typical, and high price in seconds. All prices are sample estimated USA ranges. Each calculator shows its own breakdown of material, labor, supplies, and equipment, so you can check the math line by line. Prefer to read first? See the <a href="{{ '/blog/' | relative_url }}">cost guides</a>, where each guide explains what moves the price up or down and links to its calculator.</p>
-    <div class="hero-actions">
-      <a class="btn btn-primary" href="{{ '/blog/' | relative_url }}">Read the Guides</a>
-      <a class="btn btn-secondary" href="{{ '/contact/' | relative_url }}">Contact Us</a>
+    <p class="clean-lede">Every calculator on this site is free, with no sign-up. Pick a job, answer a few questions, and see your low, typical, and high price. All prices are sample estimated USA ranges. Each calculator shows its own breakdown of material, labor, supplies, and equipment, so you can check the math line by line.</p>
+  </header>
+  <div id="searchNotice" class="search-notice" role="status" hidden></div>
+  <section class="clean-section" aria-label="All cost calculators">
+    <div class="clean-grid">
+      <a class="clean-card" href="{{ '/movers-cost-calculator/' | relative_url }}">
+        <span class="clean-card-name">Movers Cost Calculator</span>
+        <span class="clean-card-desc">2-bedroom local move</span>
+        <span class="clean-card-price">Typical $1,240</span>
+        <span class="clean-card-range">$843 - $1,637</span>
+      </a>
+      <a class="clean-card" href="{{ '/roof-replacement-cost-calculator/' | relative_url }}">
+        <span class="clean-card-name">Roof Replacement Cost Calculator</span>
+        <span class="clean-card-desc">1,800 sq ft asphalt roof</span>
+        <span class="clean-card-price">Typical $9,180</span>
+        <span class="clean-card-range">$7,528 - $11,475</span>
+      </a>
+      <a class="clean-card" href="{{ '/fence-cost-calculator/' | relative_url }}">
+        <span class="clean-card-name">Fence Cost Calculator</span>
+        <span class="clean-card-desc">150 ft wood privacy fence</span>
+        <span class="clean-card-price">Typical $5,250</span>
+        <span class="clean-card-range">$3,310 - $8,510</span>
+      </a>
+      <a class="clean-card" href="{{ '/oil-change-cost-calculator/' | relative_url }}">
+        <span class="clean-card-name">Oil Change Cost Calculator</span>
+        <span class="clean-card-desc">Full synthetic oil change</span>
+        <span class="clean-card-price">Typical $75</span>
+        <span class="clean-card-range">$45 - $140</span>
+      </a>
+      <a class="clean-card" href="{{ '/central-ac-installation-cost-calculator/' | relative_url }}">
+        <span class="clean-card-name">Central AC Installation Cost Calculator</span>
+        <span class="clean-card-desc">2.5 ton system, installed</span>
+        <span class="clean-card-price">Typical $6,800</span>
+        <span class="clean-card-range">$5,200 - $9,500</span>
+      </a>
+      <a class="clean-card" href="{{ '/car-wrap-cost-calculator/' | relative_url }}">
+        <span class="clean-card-name">Car Wrap Cost Calculator</span>
+        <span class="clean-card-desc">Sedan full wrap</span>
+        <span class="clean-card-price">Typical $3,500</span>
+        <span class="clean-card-range">$2,500 - $5,500</span>
+      </a>
+      <a class="clean-card" href="{{ '/paint-a-car-cost-calculator/' | relative_url }}">
+        <span class="clean-card-name">Paint a Car Cost Calculator</span>
+        <span class="clean-card-desc">Sedan repaint, standard finish</span>
+        <span class="clean-card-price">Typical $3,500</span>
+        <span class="clean-card-range">$2,500 - $4,999</span>
+      </a>
+      <a class="clean-card" href="{{ '/house-painting-cost-calculator/' | relative_url }}">
+        <span class="clean-card-name">House Painting Cost Calculator</span>
+        <span class="clean-card-desc">1,800 sq ft exterior</span>
+        <span class="clean-card-price">Typical $4,200</span>
+        <span class="clean-card-range">$2,800 - $6,800</span>
+      </a>
     </div>
-    <ul class="trust-row">
-      <li>Free forever</li>
-      <li>No sign-up</li>
-      <li>USA prices</li>
+  </section>
+  <section class="clean-section clean-prose">
+    <h2>How to use the calculators</h2>
+    <ol class="steps">
+      <li><strong>Pick your job.</strong> Movers, roof, fence, oil change, central air, car wrap, car painting, or house painting.</li>
+      <li><strong>Answer a few questions.</strong> A movers price needs your home size and distance, a roof price needs the roof size and material, a fence price needs the length, material, height, and gates, an oil change needs the oil type and vehicle type, central air needs the home size and efficiency, a car wrap needs the vehicle size, wrap type, and finish, a car paint job needs the vehicle size, paint quality, and job scope, and house painting needs the job type and home size.</li>
+      <li><strong>See your low, typical, and high price.</strong> No calculator asks for your name, email, or address, and every calculation happens in your browser.</li>
+    </ol>
+    <h2>How the low, typical, and high ranges work</h2>
+    <div class="table-wrap">
+      <table class="cost-table bands-table">
+        <thead><tr><th>Band</th><th>What it means</th></tr></thead>
+        <tbody>
+          <tr><td>Low</td><td>A smaller job with basic choices.</td></tr>
+          <tr><td>Typical</td><td>The most common result at typical USA rates.</td></tr>
+          <tr><td>High</td><td>A larger job, premium choices, or extra services.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>Below the bands, an itemized breakdown splits the total into material, labor, supplies, and equipment, so you can check the math line by line. The bands update with your choices, so change one input and the range moves with it.</p>
+    <h2>Why prices are ranges, not quotes</h2>
+    <ul class="checklist">
+      <li><strong>Your size and materials.</strong> A bigger job and premium materials cost more than a smaller job with basic choices.</li>
+      <li><strong>Where you live.</strong> A roof in a big city costs more than the same roof in a small town.</li>
+      <li><strong>Premium vs basic choices.</strong> A premium material costs more than a basic one.</li>
     </ul>
-  </div>
-</section>
-
-<section class="summary-section">
-  <div class="summary-grid">
-    <div class="summary-card">
-      <div class="summary-icon" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M8.5 12.5l2.5 2.5 4.5-5"/></svg></div>
-      <h2>Free forever</h2>
-      <p>Every calculator is free, with no paywall and no trial.</p>
-    </div>
-    <div class="summary-card">
-      <div class="summary-icon" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M5 20c0-3.5 3-5.5 7-5.5s7 2 7 5.5"/><line x1="4" y1="4" x2="20" y2="20"/></svg></div>
-      <h2>No sign-up</h2>
-      <p>No account, no email, no sign-up. Just open a page and get your price.</p>
-    </div>
-    <div class="summary-card">
-      <div class="summary-icon" aria-hidden="true"><span style="font-weight:800">$</span></div>
-      <h2>USA prices</h2>
-      <p>Every price is a sample estimated USA range, in plain English.</p>
-    </div>
-  </div>
-</section>
-
-<section class="section alt">
-  <div class="section-wrap">
-    <div class="section-head">
-      <div class="eyebrow">All Calculators</div>
-      <h2 class="section-title">All cost calculators</h2>
-      <p class="section-copy">Pick a job and get your low, typical, and high price in seconds.</p>
-    </div>
-    <div id="searchNotice" class="search-notice" role="status" hidden></div>
-  <div class="tool-cards reveal">
-    <a class="tool-card" href="{{ '/movers-cost-calculator/' | relative_url }}">
-      <img class="tool-photo" src="{{ '/assets/images/movers-card.webp' | relative_url }}" alt="Two professional movers carrying cardboard boxes in a bright room on moving day" loading="lazy">
-      <span class="tool-num">01</span>
-      <div class="tool-body">
-        <h3>Movers Cost Calculator</h3>
-        <p class="tool-price">Typical $1,240</p>
-        <span class="pill-btn">Get your price &rarr;</span>
-      </div>
-    </a>
-    <a class="tool-card" href="{{ '/roof-replacement-cost-calculator/' | relative_url }}">
-      <img class="tool-photo" src="{{ '/assets/images/roof-card.webp' | relative_url }}" alt="Roofer installing asphalt shingles on a residential roof with a nail gun" loading="lazy">
-      <span class="tool-num">02</span>
-      <div class="tool-body">
-        <h3>Roof Replacement Cost Calculator</h3>
-        <p class="tool-price">Typical $9,180</p>
-        <span class="pill-btn">Get your price &rarr;</span>
-      </div>
-    </a>
-    <a class="tool-card" href="{{ '/fence-cost-calculator/' | relative_url }}">
-      <img class="tool-photo" src="{{ '/assets/images/fence-card.webp' | relative_url }}" alt="Wooden fence and gate beside a stone path in a sunny backyard" loading="lazy">
-      <span class="tool-num">03</span>
-      <div class="tool-body">
-        <h3>Fence Cost Calculator</h3>
-        <p class="tool-price">Typical $5,250</p>
-        <span class="pill-btn">Get your price &rarr;</span>
-      </div>
-    </a>
-    <a class="tool-card" href="{{ '/oil-change-cost-calculator/' | relative_url }}">
-      <img class="tool-photo" src="{{ '/assets/images/oil-change-card.webp' | relative_url }}" alt="Mechanic pouring engine oil into a car engine in a garage" loading="lazy">
-      <span class="tool-num">04</span>
-      <div class="tool-body">
-        <h3>Oil Change Cost Calculator</h3>
-        <p class="tool-price">Typical $75</p>
-        <span class="pill-btn">Get your price &rarr;</span>
-      </div>
-    </a>
-    <a class="tool-card" href="{{ '/central-ac-installation-cost-calculator/' | relative_url }}">
-      <img class="tool-photo" src="{{ '/assets/images/central-ac-card.webp' | relative_url }}" alt="HVAC technician servicing an outdoor air conditioner condenser unit with pressure gauges" loading="lazy">
-      <span class="tool-num">05</span>
-      <div class="tool-body">
-        <h3>Central AC Installation Cost Calculator</h3>
-        <p class="tool-price">Typical $6,800</p>
-        <span class="pill-btn">Get your price &rarr;</span>
-      </div>
-    </a>
-    <a class="tool-card" href="{{ '/car-wrap-cost-calculator/' | relative_url }}">
-      <img class="tool-photo" src="{{ '/assets/images/car-wrap-card.webp' | relative_url }}" alt="Worker applying white vinyl wrap to a car hood with a heat gun in a workshop" loading="lazy">
-      <span class="tool-num">06</span>
-      <div class="tool-body">
-        <h3>Car Wrap Cost Calculator</h3>
-        <p class="tool-price">Typical $3,500</p>
-        <span class="pill-btn">Get your price &rarr;</span>
-      </div>
-    </a>
-    <a class="tool-card" href="{{ '/paint-a-car-cost-calculator/' | relative_url }}">
-      <img class="tool-photo" src="{{ '/assets/images/car-paint-card.webp' | relative_url }}" alt="Technician spray painting a car body with a paint spray gun in a spray booth" loading="lazy">
-      <span class="tool-num">07</span>
-      <div class="tool-body">
-        <h3>Paint a Car Cost Calculator</h3>
-        <p class="tool-price">Typical $3,500</p>
-        <span class="pill-btn">Get your price &rarr;</span>
-      </div>
-    </a>
-    <a class="tool-card" href="{{ '/house-painting-cost-calculator/' | relative_url }}">
-      <img class="tool-photo" src="{{ '/assets/images/house-painting-card.webp' | relative_url }}" alt="Man painting the exterior wall of a house with a roller on a ladder" loading="lazy">
-      <span class="tool-num">08</span>
-      <div class="tool-body">
-        <h3>House Painting Cost Calculator</h3>
-        <p class="tool-price">Typical $4,200</p>
-        <span class="pill-btn">Get your price &rarr;</span>
-      </div>
-    </a>
-  </div>
-    <div class="card card-wide"><h3>Not sure where to start?</h3><p>Read the cost guides first. Each guide explains what moves the price up or down, and links to the matching calculator.</p><a class="card-cta" href="{{ '/blog/' | relative_url }}">Read all cost guides &rarr;</a></div>
-  </div>
-</section>
-
-<section class="section">
-  <div class="section-wrap">
-    <div class="section-head">
-      <div class="eyebrow">How It Works</div>
-      <h2 class="section-title">How to use the calculators</h2>
-      <p class="section-copy">Pick a job, answer a few questions, and see your price in seconds.</p>
-    </div>
-<ol class="steps">
-    <li><strong>Pick your job.</strong> Movers, roof, fence, oil change, central air, car wrap, car painting, or house painting.</li>
-    <li><strong>Answer a few questions.</strong> A movers price needs your home size and distance, a roof price needs the roof size and material, a fence price needs the length, material, height, and gates, an oil change needs the oil type and vehicle type, central air needs the home size and efficiency, a car wrap needs the vehicle size, wrap type, and finish, a car paint job needs the vehicle size, paint quality, and job scope, and house painting needs the job type and home size.</li>
-    <li><strong>See your low, typical, and high price in seconds.</strong> No calculator asks for your name, email, or address, and every calculation happens in your browser.</li>
-  </ol>
-  </div>
-</section>
-
-<section class="section alt">
-  <div class="section-wrap">
-    <div class="section-head">
-      <div class="eyebrow">Price Bands</div>
-      <h2 class="section-title">How the low, typical, and high ranges work</h2>
-      <p class="section-copy">Every calculator shows three bands for a typical USA job.</p>
-    </div>
-<div class="table-wrap">
-    <table class="cost-table bands-table">
-      <thead>
-        <tr><th>Band</th><th>What it means</th></tr>
-      </thead>
-      <tbody>
-        <tr><td>Low</td><td>A smaller job with basic choices.</td></tr>
-        <tr><td>Typical</td><td>The most common result at typical USA rates.</td></tr>
-        <tr><td>High</td><td>A larger job, premium choices, or extra services.</td></tr>
-      </tbody>
-    </table>
-  </div>
-<p>Below the bands, an itemized breakdown splits the total into material, labor, supplies, and equipment, so you can check the math line by line. The bands update with your choices, so change one input and the range moves with it.</p>
-  </div>
-</section>
-
-<section class="section">
-  <div class="section-wrap">
-    <div class="section-head">
-      <div class="eyebrow">Why Ranges</div>
-      <h2 class="section-title">Why prices are ranges, not quotes</h2>
-      <p class="section-copy">Your size, your materials, and where you live move every price.</p>
-    </div>
-<ul class="checklist">
-    <li><strong>Your size and materials.</strong> A bigger job and premium materials cost more than a smaller job with basic choices.</li>
-    <li><strong>Where you live.</strong> A roof in a big city costs more than the same roof in a small town.</li>
-    <li><strong>Premium vs basic choices.</strong> A premium material costs more than a basic one.</li>
-  </ul>
-<p>The range shows that spread, and the breakdown shows where it comes from. Use the range to check quotes from local pros: ask each pro for a written quote for the same size and options, compare the quotes line by line against the breakdown, and always get 3 quotes before you hire anyone.</p>
-  </div>
-</section>
-
-<section class="section alt">
-  <div class="section-wrap">
-    <div class="section-head">
-      <div class="eyebrow">Cost Guides</div>
-      <h2 class="section-title">Read the guides</h2>
-      <p class="section-copy">Prefer to read first? Each guide opens with a direct answer, shows a price table, and links to the matching calculator.</p>
-    </div>
-<ul class="link-cols">
-    <li><a href="{{ '/blog/how-much-does-a-car-wrap-cost/' | relative_url }}">How Much Does a Car Wrap Cost?</a> <span>Full and partial wraps by vehicle size and finish.</span></li>
-    <li><a href="{{ '/blog/how-much-does-it-cost-to-paint-a-house/' | relative_url }}">How Much Does It Cost to Paint a House?</a> <span>Interior and exterior painting by home size.</span></li>
-    <li><a href="{{ '/blog/how-much-do-movers-cost/' | relative_url }}">How Much Do Movers Cost?</a> <span>Local and long-distance moves by home size and distance.</span></li>
-    <li><a href="{{ '/blog/how-much-does-it-cost-to-replace-a-roof/' | relative_url }}">How Much Does It Cost to Replace a Roof?</a> <span>By roof size and material.</span></li>
-    <li><a href="{{ '/blog/how-much-does-a-fence-cost/' | relative_url }}">How Much Does a Fence Cost?</a> <span>Wood, vinyl, and chain-link by length.</span></li>
-    <li><a href="{{ '/blog/how-much-does-an-oil-change-cost/' | relative_url }}">How Much Does an Oil Change Cost?</a> <span>By oil type and vehicle type.</span></li>
-    <li><a href="{{ '/blog/how-much-does-it-cost-to-install-central-air/' | relative_url }}">How Much Does It Cost to Install Central Air?</a> <span>By home size and efficiency.</span></li>
-    <li><a href="{{ '/blog/how-much-does-it-cost-to-paint-a-car/' | relative_url }}">How Much Does It Cost to Paint a Car?</a> <span>By vehicle size, quality, and scope.</span></li>
-  </ul>
-    <div class="see-all-cta">
-      <a class="btn btn-orange" href="{{ '/blog/' | relative_url }}">See all cost guides &rarr;</a>
-    </div>
-  </div>
-</section>
-
-<section class="cta-wrap">
-  <div class="wrap">
-    <div class="cta-banner reveal">
-      <div class="eyebrow"><span class="e-icon">&#9733;</span> Free forever</div>
-      <h2>Get your <span class="accent">price</span> in seconds</h2>
-      <p>Free forever, no sign-up, USA prices.</p>
-      <div class="btn-row">
-        <a class="btn btn-orange" href="{{ '/tools/' | relative_url }}">Get a Price &rarr;</a>
-        <a class="btn btn-white" href="{{ '/blog/' | relative_url }}">Read the Guides &rarr;</a>
-      </div>
-    </div>
-  </div>
-</section>
+    <p>The range shows that spread, and the breakdown shows where it comes from. Use the range to check quotes from local pros: ask each pro for a written quote for the same size and options, compare the quotes line by line against the breakdown, and always get 3 quotes before you hire anyone.</p>
+  </section>
+</div>
 
 <script>
 (function () {
