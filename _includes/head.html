@@ -38,7 +38,7 @@ gtag('config', 'G-FDLJY4B9YB');
 <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}?v={{ site.time | date: '%Y%m%d%H%M' }}">
 <script>
 /* Set theme before paint: saved choice wins, otherwise system preference. */
-(function(){try{var t=localStorage.getItem("hm-cost-theme-v2");if(t!=="dark"&&t!=="light"){t=window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";}document.documentElement.setAttribute("data-theme",t);}catch(e){document.documentElement.setAttribute("data-theme","light");}})();
+(function(){try{var t=localStorage.getItem("hm-cost-theme-v2");if(t!=="dark"&&t!=="light"){t=window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";}document.documentElement.setAttribute("data-theme",t);}catch(e){document.documentElement.setAttribute("data-theme","light");}window.hmToggleTheme=function(){var next=document.documentElement.getAttribute("data-theme")==="dark"?"light":"dark";document.documentElement.setAttribute("data-theme",next);try{localStorage.setItem("hm-cost-theme-v2",next);}catch(e){}var b=document.getElementById("themeToggle");if(b){b.setAttribute("aria-label",next==="dark"?"Switch to light theme":"Switch to dark theme");b.setAttribute("aria-pressed",next==="dark"?"true":"false");}};})();
 </script>
 <script>
 /* Live sync for calculator pages: bands, result range bar, the itemized
