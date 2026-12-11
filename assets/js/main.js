@@ -72,7 +72,7 @@
      IntersectionObserver below, so the new .reveal elements are observed.
      Base state stays visible without JavaScript (noscript fallback in
      default.html) and without IntersectionObserver (else branch below). */
-  if (!document.querySelector(".hero-grid")) {
+  if (!document.querySelector(".mockup-hero")) {
     var revealSelectors = [
       "section.hero",
       ".calc",
@@ -257,6 +257,61 @@
       });
     }
   }
+
+
+  /* Header search, theme toggle, and calculator category filters. */
+  var headerSearchBtn = document.getElementById("headerSearchBtn");
+  var headerSearch = document.getElementById("headerSearch");
+  var headerSearchInput = document.getElementById("headerSearchInput");
+  if (headerSearchBtn && headerSearch) {
+    headerSearchBtn.addEventListener("click", function () {
+      var open = headerSearch.hidden;
+      headerSearch.hidden = !open;
+      headerSearchBtn.setAttribute("aria-expanded", open ? "true" : "false");
+      if (open && headerSearchInput) headerSearchInput.focus();
+    });
+    document.addEventListener("keydown", function (ev) {
+      if (ev.key === "Escape" && !headerSearch.hidden) {
+        headerSearch.hidden = true;
+        headerSearchBtn.setAttribute("aria-expanded", "false");
+        headerSearchBtn.focus();
+      }
+    });
+  }
+  var themeToggle = document.getElementById("themeToggle");
+  function syncThemeToggle() {
+    if (!themeToggle) return;
+    var dark = document.documentElement.getAttribute("data-theme") === "dark";
+    themeToggle.setAttribute("aria-label", dark ? "Switch to light theme" : "Switch to dark theme");
+    themeToggle.setAttribute("aria-pressed", dark ? "true" : "false");
+  }
+  if (themeToggle) {
+    syncThemeToggle();
+    themeToggle.addEventListener("click", function () {
+      var next = document.documentElement.getAttribute("data-theme") === "dark" ? "light" : "dark";
+      document.documentElement.setAttribute("data-theme", next);
+      try { localStorage.setItem("hm-cost-theme-v2", next); } catch (e) {}
+      syncThemeToggle();
+    });
+  }
+  document.querySelectorAll(".filter-chips").forEach(function (group) {
+    var section = group.closest("section");
+    if (!section) return;
+    var cards = section.querySelectorAll(".photo-card[data-category]");
+    group.querySelectorAll(".filter-chip").forEach(function (chip) {
+      chip.addEventListener("click", function () {
+        var filter = chip.getAttribute("data-filter");
+        group.querySelectorAll(".filter-chip").forEach(function (c) {
+          var active = c === chip;
+          c.classList.toggle("active", active);
+          c.setAttribute("aria-pressed", active ? "true" : "false");
+        });
+        cards.forEach(function (card) {
+          card.hidden = filter !== "all" && card.getAttribute("data-category") !== filter;
+        });
+      });
+    });
+  });
 
   window.hmCostFmt = fmt;
 
