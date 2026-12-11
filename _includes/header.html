@@ -1,11 +1,22 @@
 <header class="site-header">
   <div class="header-in">
-    <a class="logo" href="{{ '/' | relative_url }}" aria-label="How Much Does It Cost USA, home"><span class="logo-mark" aria-hidden="true">$</span><span class="logo-text">How Much Does It <em>Cost</em></span></a>
+    <a class="logo" href="{{ '/' | relative_url }}" aria-label="How Much Does It Cost USA, home"><span class="logo-mark" aria-hidden="true">$</span><span class="logo-copy"><span class="logo-text">How Much Does It <em>Cost</em></span><span class="logo-sub">USA PRICE GUIDES</span></span></a>
     <nav class="site-nav" id="siteNav" aria-label="Main navigation">
-      <a href="{{ '/tools/' | relative_url }}">Calculators</a>
-      <a href="{{ '/blog/' | relative_url }}">Blog</a>
-      <a href="{{ '/about/' | relative_url }}">About</a>
+      <a href="{{ '/' | relative_url }}"{% if page.url == '/' %} class="active" aria-current="page"{% endif %}>Home</a>
+      <a href="{{ '/tools/' | relative_url }}"{% if page.url == '/tools/' %} class="active" aria-current="page"{% endif %}>Calculators</a>
+      <a href="{{ '/blog/' | relative_url }}"{% if page.url contains '/blog/' %} class="active" aria-current="page"{% endif %}>Blog</a>
+      <a href="{{ '/about/' | relative_url }}"{% if page.url == '/about/' %} class="active" aria-current="page"{% endif %}>About</a>
+      <a href="{{ '/contact/' | relative_url }}"{% if page.url == '/contact/' %} class="active" aria-current="page"{% endif %}>Contact</a>
     </nav>
-    <button class="menu-btn" id="navToggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="siteNav">&#9776;</button>
+    <div class="header-actions">
+      <button class="icon-btn" id="headerSearchBtn" type="button" aria-label="Search calculators and guides" aria-expanded="false" aria-controls="headerSearch"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.5-3.5"></path></svg></button>
+      <button class="icon-btn theme-toggle" id="themeToggle" type="button" aria-label="Switch to dark theme"><svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5Z"></path></svg><svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2m0 16v2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M2 12h2m16 0h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"></path></svg></button>
+      <button class="menu-btn" id="navToggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="siteNav">&#9776;</button>
+    </div>
   </div>
+  <form class="header-search" id="headerSearch" role="search" action="{{ '/tools/' | relative_url }}" method="get" hidden>
+    <label for="headerSearchInput" class="sr-only">Search cost calculators and guides</label>
+    <input type="search" id="headerSearchInput" name="q" placeholder="Try: roof, movers, oil change" autocomplete="off">
+    <button class="btn btn-orange" type="submit">Find my price</button>
+  </form>
 </header>
