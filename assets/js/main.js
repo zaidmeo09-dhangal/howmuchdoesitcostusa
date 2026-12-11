@@ -287,12 +287,6 @@
   }
   if (themeToggle) {
     syncThemeToggle();
-    themeToggle.addEventListener("click", function () {
-      var next = document.documentElement.getAttribute("data-theme") === "dark" ? "light" : "dark";
-      document.documentElement.setAttribute("data-theme", next);
-      try { localStorage.setItem("hm-cost-theme-v2", next); } catch (e) {}
-      syncThemeToggle();
-    });
   }
   document.querySelectorAll(".filter-chips").forEach(function (group) {
     var section = group.closest("section");
